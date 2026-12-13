@@ -613,3 +613,14 @@ body[data-page="branches"] .page-hero{
  .athlete-championship>.team-v2-teaser{padding:10px!important}
  .athlete-roster summary{padding:12px 9px!important}
 }
+
+
+/* Susunan Tim: thin, understated gold accent */
+.achievement-roster-grid .achievement-role{
+  border:1px solid rgba(180,145,75,.24)!important;
+  border-left:2px solid rgba(180,145,75,.58)!important;
+  border-top:1px solid rgba(180,145,75,.24)!important;
+  background:#fff!important;
+  box-shadow:none!important;
+}
+.achievement-roster-grid .achievement-role span{color:#8b754b!important}
