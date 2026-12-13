@@ -42,10 +42,10 @@ document.querySelectorAll('form[data-demo-form]').forEach(form=>form.addEventLis
 })();
 
 
-/* Gallery archive cover slideshow — all 14 event photos */
+/* Gallery archive cover slideshow — seamless crossfade, full-frame photos */
 (()=>{
-  const cover=document.querySelector('[data-gallery-slideshow]');
-  if(!cover)return;
+  const first=document.querySelector('[data-gallery-slideshow]');
+  if(!first)return;
   const photos=[
     'bmw-indo-1.jpg','bmw-indo-2.jpg','bmw-indo-3.jpg','bmw-indo-4.jpg',
     'bmw-indo-5.jpg','bmw-indo-6.jpg','bmw-indo-7.jpg','bmw-indo-8.jpg',
@@ -53,20 +53,35 @@ document.querySelectorAll('form[data-demo-form]').forEach(form=>form.addEventLis
     'assets/images/bmw-indo.jpg','assets/images/bmw-indo2.jpg','assets/images/bmw-indo3.jpg'
   ];
   if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const second=first.cloneNode(false);
+  second.removeAttribute('data-gallery-slideshow');
+  second.removeAttribute('alt');
+  second.classList.add('gallery-slideshow-layer');
+  first.classList.add('gallery-slideshow-layer','is-active');
+  first.parentElement.appendChild(second);
+  let active=first;
+  let inactive=second;
   let index=0;
-  const nextPhoto=()=>{
+  let busy=false;
+  const showNext=()=>{
+    if(busy)return;
     const next=(index+1)%photos.length;
     const preload=new Image();
+    busy=true;
     preload.onload=()=>{
-      cover.classList.add('is-changing');
-      window.setTimeout(()=>{
-        cover.src=photos[next];
-        cover.classList.remove('is-changing');
+      inactive.src=photos[next];
+      requestAnimationFrame(()=>{
+        inactive.classList.add('is-active');
+        active.classList.remove('is-active');
+        const oldActive=active;
+        active=inactive;
+        inactive=oldActive;
         index=next;
-      },420);
+        window.setTimeout(()=>{busy=false;},760);
+      });
     };
-    preload.onerror=()=>{index=next;};
+    preload.onerror=()=>{busy=false;};
     preload.src=photos[next];
   };
-  window.setInterval(nextPhoto,3200);
+  window.setInterval(showNext,3200);
 })();
