@@ -27,3 +27,33 @@ document.querySelectorAll('form[data-demo-form]').forEach(form=>form.addEventLis
   },{threshold:.12,rootMargin:'0px 0px -35px 0px'});
   document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 })();
+
+
+/* Gallery archive cover slideshow — all 14 event photos */
+(()=>{
+  const cover=document.querySelector('[data-gallery-slideshow]');
+  if(!cover)return;
+  const photos=[
+    'bmw-indo-1.jpg','bmw-indo-2.jpg','bmw-indo-3.jpg','bmw-indo-4.jpg',
+    'bmw-indo-5.jpg','bmw-indo-6.jpg','bmw-indo-7.jpg','bmw-indo-8.jpg',
+    'bmw-indo-9.jpg','bmw-indo-10.jpg','bmw-indo-11.jpg',
+    'assets/images/bmw-indo.jpg','assets/images/bmw-indo2.jpg','assets/images/bmw-indo3.jpg'
+  ];
+  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  let index=0;
+  const nextPhoto=()=>{
+    const next=(index+1)%photos.length;
+    const preload=new Image();
+    preload.onload=()=>{
+      cover.classList.add('is-changing');
+      window.setTimeout(()=>{
+        cover.src=photos[next];
+        cover.classList.remove('is-changing');
+        index=next;
+      },420);
+    };
+    preload.onerror=()=>{index=next;};
+    preload.src=photos[next];
+  };
+  window.setInterval(nextPhoto,3200);
+})();
