@@ -11,27 +11,27 @@
 .branch-card:nth-child(1),.branch-card:nth-child(2){grid-column:span 3}
 .branch-card:hover{transform:translateY(-5px);box-shadow:0 16px 35px rgba(17,21,29,.10);border-color:var(--red)}
 .branch-card:before{content:attr(data-index);position:absolute;right:17px;bottom:-35px;font:900 150px/.9 'Barlow Condensed',sans-serif;color:rgba(200,16,46,.055);pointer-events:none}
-.branch-card:nth-child(even){background:#172333;color:#fff;border-color:#172333}
-.branch-card:nth-child(even) .branch-number{color:#f0d28e}
-.branch-card:nth-child(even):before{color:rgba(255,255,255,.055)}
+.branch-card:nth-child(even){background:#fff5f5;color:#151e2d;border-color:#f0d6da}
+.branch-card:nth-child(even) .branch-number{color:var(--red)}
+.branch-card:nth-child(even):before{color:rgba(200,16,46,.055)}
 .branch-card-top{display:flex;align-items:center;justify-content:space-between;gap:15px}
 .branch-number{font-size:10px;font-weight:900;letter-spacing:2px;color:var(--red)}
 .branch-status{font-size:8px;letter-spacing:1px;font-weight:900;padding:6px 9px;border:1px solid rgba(200,16,46,.25);color:var(--red);white-space:nowrap}
-.branch-card:nth-child(even) .branch-status{border-color:rgba(255,255,255,.25);color:#f0d28e}
+.branch-card:nth-child(even) .branch-status{border-color:rgba(200,16,46,.25);color:var(--red)}
 .branch-card h2{font:900 clamp(25px,3vw,37px)/.98 'Barlow Condensed',sans-serif;letter-spacing:.2px;margin:28px 0 0;position:relative;z-index:1;max-width:85%}
 .branch-card-foot{display:flex;align-items:center;gap:9px;margin-top:20px;font-size:9px;font-weight:800;letter-spacing:1px;color:#777e89;position:relative;z-index:1}
-.branch-card:nth-child(even) .branch-card-foot{color:#b9bfca}
+.branch-card:nth-child(even) .branch-card-foot{color:#777e89}
 .branch-card-foot i{width:24px;height:2px;background:var(--red);display:block}
 .branch-map-section{margin-top:76px;position:relative}
 .map-heading{margin-bottom:25px}
 .map-heading .eyebrow{margin-bottom:12px}
-.map-shell{background:#151e2d;padding:12px;box-shadow:0 22px 50px rgba(17,21,29,.13)}
-.map-shell-head{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:17px 18px 20px;color:white}
+.map-shell{background:#fff;padding:12px;border:1px solid #eadde0;border-top:4px solid var(--red);box-shadow:0 22px 50px rgba(17,21,29,.08)}
+.map-shell-head{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:17px 18px 20px;color:#151e2d}
 .map-shell-head strong{font:800 21px 'Barlow Condensed';letter-spacing:1px}
-.map-shell-head span{font-size:9px;letter-spacing:1.4px;color:#e7c879;font-weight:900}
+.map-shell-head span{font-size:9px;letter-spacing:1.4px;color:var(--red);font-weight:900}
 .branch-map{height:480px;width:100%;border:0;overflow:hidden;background:#e8e8e8;z-index:1}
-.map-shell-foot{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px 18px 7px;color:#c2c8d1;font-size:10px;line-height:1.7}
-.map-legend{display:flex;align-items:center;gap:8px;color:#f2d58f;font-weight:800;letter-spacing:.7px;white-space:nowrap}
+.map-shell-foot{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px 18px 7px;color:#6f7480;font-size:10px;line-height:1.7}
+.map-legend{display:flex;align-items:center;gap:8px;color:var(--red);font-weight:800;letter-spacing:.7px;white-space:nowrap}
 .map-dot{width:9px;height:9px;border-radius:50%;background:#e11d3e;box-shadow:0 0 0 4px rgba(225,29,62,.18)}
 .branch-pin-wrap{background:transparent;border:0}
 .branch-pin{display:block;width:19px;height:19px;border-radius:50% 50% 50% 0;background:#c8102e;border:3px solid #fff;box-shadow:0 2px 12px rgba(0,0,0,.4);transform:rotate(-45deg)}
@@ -51,7 +51,7 @@
 </div>
 <div class="branch-map-section">
   <div class="section-heading map-heading"><div><p class="eyebrow">JANGKAUAN ORGANISASI</p><h2>JEJAK CABANG<br><em>DI NUSANTARA.</em></h2></div><p>Jaringan BMW TEAM INDONESIA terus berkembang. Penanda pada peta merupakan gambaran wilayah sementara, bukan alamat sekretariat resmi.</p></div>
-  <div class="map-shell"><div class="map-shell-head"><strong>BMW TEAM INDONESIA <span style="color:#e7c879">/ NETWORK MAP</span></strong><span>INDONESIA • SEBARAN SEMENTARA</span></div><div id="branchMap" class="branch-map" role="application" aria-label="Peta persebaran sementara cabang BMW Team Indonesia"></div><div class="map-shell-foot"><span>Titik penanda menunjukkan perkiraan pusat wilayah dan dapat berubah setelah lokasi resmi dikonfirmasi.</span><span class="map-legend"><i class="map-dot"></i> CABANG SEMENTARA</span></div></div>
+  <div class="map-shell"><div class="map-shell-head"><strong>BMW TEAM INDONESIA <span style="color:var(--red)">/ NETWORK MAP</span></strong><span>INDONESIA • SEBARAN SEMENTARA</span></div><div id="branchMap" class="branch-map" role="application" aria-label="Peta persebaran sementara cabang BMW Team Indonesia"></div><div class="map-shell-foot"><span>Titik penanda menunjukkan perkiraan pusat wilayah dan dapat berubah setelah lokasi resmi dikonfirmasi.</span><span class="map-legend"><i class="map-dot"></i> CABANG SEMENTARA</span></div></div>
 </div>
 </div></section></main><div id="site-footer"></div>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
