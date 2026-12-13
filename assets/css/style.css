@@ -573,3 +573,43 @@ body[data-page="branches"] .page-hero{
  .athlete-championship>.team-v2-teaser,
  .achievement-archive-section .team-v2-teaser{grid-template-columns:1fr}
 }
+
+
+/* CORRECTION: V1 & V2 side-by-side on mobile; restore event logo size */
+.athlete-championship{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:14px!important;
+  max-width:100%!important;
+}
+.athlete-championship>.eyebrow{grid-column:1/-1!important}
+.athlete-championship-card,
+.athlete-championship>.team-v2-teaser{min-width:0!important;height:100%;margin:0!important}
+.athlete-championship-title{display:flex;flex-direction:column;align-items:stretch;gap:12px;padding:20px 16px!important}
+.athlete-championship-copy{width:100%;flex:0 0 auto}
+.athlete-championship-title h2{font-size:clamp(18px,3.5vw,30px)!important;overflow-wrap:anywhere}
+.athlete-championship-logo{
+  width:100%!important;max-width:100%!important;height:auto!important;
+  max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;
+  align-self:center;padding:0!important;background:transparent!important;
+}
+.athlete-roster summary{padding:15px 13px!important;display:flex;flex-wrap:wrap;font-size:11px!important;gap:7px}
+.athlete-roster-content{padding:0 13px 16px!important}
+.athlete-roster-list li{grid-template-columns:22px minmax(0,1fr)!important;gap:6px!important}
+.athlete-roster-list li span{font-size:10px!important;overflow-wrap:anywhere}
+.athlete-roster-list li small{grid-column:2;text-align:left;font-size:9px!important}
+.athlete-championship>.team-v2-teaser{
+  display:flex!important;flex-direction:column;justify-content:flex-start;
+  gap:12px!important;padding:14px!important;
+}
+.athlete-championship>.team-v2-teaser .team-v2-art{width:100%}
+.athlete-championship>.team-v2-teaser .team-v2-art img{width:100%;max-height:180px;object-fit:contain}
+.athlete-championship>.team-v2-teaser .team-v2-copy{padding:0!important}
+.athlete-championship>.team-v2-teaser .team-v2-copy h2{font-size:clamp(18px,3.5vw,29px)!important;line-height:1}
+.athlete-championship>.team-v2-teaser .team-v2-status{font-size:9px;padding:7px 8px;letter-spacing:1px}
+@media(max-width:360px){
+ .athlete-championship{gap:9px!important}
+ .athlete-championship-title{padding:15px 10px!important}
+ .athlete-championship>.team-v2-teaser{padding:10px!important}
+ .athlete-roster summary{padding:12px 9px!important}
+}
