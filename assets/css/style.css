@@ -685,3 +685,22 @@ body[data-page="branches"] .page-hero{
  .achievement-archive-section .achievement-event-info{padding:9px 7px!important}
  .achievement-archive-section .achievement-event-info h3{font-size:14px!important}
 }
+
+
+/* FIX: keep the original Piala Cekak logo visible inside the 3:4 archive card */
+.achievement-archive-section .achievement-event-image.achievement-event-logo{
+  flex:1 1 auto!important;
+  min-height:0!important;
+  background:linear-gradient(145deg,#f7f5ef,#e9e5dc)!important;
+  padding:10px!important;
+}
+.achievement-archive-section .achievement-event-image.achievement-event-logo img{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  max-width:100%!important;
+  max-height:100%!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  flex:0 1 auto!important;
+}
