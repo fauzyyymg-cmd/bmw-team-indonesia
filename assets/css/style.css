@@ -523,3 +523,53 @@ body[data-page="branches"] .page-hero{
  .team-v2-copy{padding:0 6px 8px}
  .team-v2-copy h2{font-size:38px}
 }
+
+
+/* V1 + V2 — TWO COMPACT CARDS PER ROW */
+.athlete-championship{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:stretch;
+  gap:22px;
+}
+.athlete-championship>.eyebrow{grid-column:1/-1;margin-bottom:0}
+.athlete-championship-card,
+.athlete-championship>.team-v2-teaser{min-width:0;height:100%;margin:0}
+.athlete-championship-title{flex-wrap:wrap}
+.athlete-championship-logo{width:clamp(110px,38%,190px)!important}
+.athlete-championship>.team-v2-teaser{
+  grid-template-columns:1fr;
+  align-content:start;
+  gap:14px;
+  padding:18px;
+}
+.athlete-championship>.team-v2-teaser .team-v2-art img{max-height:190px}
+.athlete-championship>.team-v2-teaser .team-v2-copy h2{font-size:clamp(27px,3vw,40px)}
+.achievement-archive-section .achievement-archive-heading{grid-column:1/-1}
+.achievement-archive-section .container{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:stretch;
+  gap:22px;
+}
+.achievement-archive-section .achievement-archive-heading,
+.achievement-archive-section .achievement-archive-note{grid-column:1/-1}
+.achievement-archive-section .achievement-event-card,
+.achievement-archive-section .team-v2-teaser{min-width:0;height:100%;margin:0}
+.achievement-archive-section .team-v2-teaser{
+  grid-template-columns:1fr;
+  align-content:start;
+  gap:14px;
+  padding:18px;
+}
+.achievement-archive-section .team-v2-art img{max-height:220px}
+.achievement-archive-section .team-v2-copy h2{font-size:clamp(27px,3vw,40px)}
+@media(max-width:700px){
+ .athlete-championship,
+ .achievement-archive-section .container{grid-template-columns:1fr}
+ .athlete-championship>.eyebrow,
+ .achievement-archive-section .achievement-archive-heading,
+ .achievement-archive-section .achievement-archive-note{grid-column:1}
+ .athlete-championship>.team-v2-teaser,
+ .achievement-archive-section .team-v2-teaser{grid-template-columns:1fr}
+}
