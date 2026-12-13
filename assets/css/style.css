@@ -47,9 +47,9 @@
 
 
 /* Official BMW TEAM INDONESIA logo — original colors preserved */
-.brand-logo{width:52px;height:52px;flex:0 0 52px;object-fit:contain;display:block;filter:none!important;mix-blend-mode:normal}
-.site-footer .brand-logo{width:58px;height:58px;flex-basis:58px}
-@media(max-width:650px){.brand-logo{width:46px;height:46px;flex-basis:46px}.site-footer .brand-logo{width:52px;height:52px;flex-basis:52px}}
+.brand-logo{width:70px;height:70px;flex:0 0 70px;object-fit:contain;display:block;opacity:1!important;visibility:visible!important;filter:none!important;-webkit-filter:none!important;mix-blend-mode:normal!important;background:transparent}
+.site-footer .brand-logo{width:70px;height:70px;flex-basis:70px}
+@media(max-width:650px){.brand-logo{width:64px;height:64px;flex-basis:64px}.site-footer .brand-logo{width:64px;height:64px;flex-basis:64px}}
 /* Official photo gallery */
 .gallery-photo{margin:0;position:relative;overflow:hidden;background:#171d27;border:1px solid rgba(20,25,34,.12);aspect-ratio:4/3}
 .gallery-photo img{width:100%;height:100%;object-fit:cover;transition:transform .55s cubic-bezier(.2,.7,.25,1)}
