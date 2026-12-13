@@ -158,3 +158,9 @@
 .gallery-back-link{margin-top:32px;font-size:10px;font-weight:900;letter-spacing:1px}
 .gallery-back-link a{color:#a5122c;text-decoration:none}
 @media(max-width:650px){.gallery-archive-heading{align-items:center}.gallery-event-card{grid-template-columns:1fr}.gallery-event-image{min-height:230px}.gallery-event-info{padding:25px 22px}.gallery-event-info h3{margin-bottom:24px}.gallery-event-meta{font-size:8px}.gallery-archive-note{align-items:flex-start}.gallery-archive-total strong{font-size:35px}}
+
+
+/* Smooth crossfade for the rotating event cover */
+.gallery-event-image img[data-gallery-slideshow]{opacity:1;transition:opacity .42s ease,transform .6s ease}
+.gallery-event-image img[data-gallery-slideshow].is-changing{opacity:0}
+@media(prefers-reduced-motion:reduce){.gallery-event-image img[data-gallery-slideshow]{transition:none}}
