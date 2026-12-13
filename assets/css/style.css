@@ -191,3 +191,24 @@ body[data-page="contact"] .page-hero{
 body[data-page="branches"] .page-hero{
   background-image:linear-gradient(105deg,rgba(12,16,23,.94),rgba(113,13,35,.78)),url('../../bmw-indo-8.jpg');
 }
+
+
+/* Gallery slideshow refinement: show the complete photo and blend layers continuously */
+.gallery-event-image{background:#111923}
+.gallery-event-image img.gallery-slideshow-layer{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center center;
+  opacity:0;
+  transform:none;
+  transition:opacity .72s ease;
+  will-change:opacity;
+}
+.gallery-event-image img.gallery-slideshow-layer.is-active{opacity:1}
+.gallery-event-card:hover .gallery-event-image img.gallery-slideshow-layer{transform:none}
+@media(prefers-reduced-motion:reduce){
+  .gallery-event-image img.gallery-slideshow-layer{transition:none}
+}
