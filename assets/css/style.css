@@ -624,3 +624,33 @@ body[data-page="branches"] .page-hero{
   box-shadow:none!important;
 }
 .achievement-roster-grid .achievement-role span{color:#8b754b!important}
+
+
+/* Athlete & medal tables: restrained premium framing */
+.achievement-detail-section .achievement-table-wrap{
+  border:1px solid rgba(180,145,75,.24)!important;
+  border-radius:9px!important;
+  background:#fff!important;
+  box-shadow:0 3px 14px rgba(21,30,45,.035)!important;
+  overflow:hidden!important;
+}
+.achievement-detail-section .achievement-table th{
+  background:#192538!important;
+  border-bottom:1px solid rgba(201,169,105,.55)!important;
+  padding:13px 16px!important;
+  font-size:9px!important;
+  letter-spacing:1.2px!important;
+}
+.achievement-detail-section .achievement-table td{
+  border-bottom:1px solid #f0ede7!important;
+  padding:13px 16px!important;
+  background:transparent;
+}
+.achievement-detail-section .achievement-table tbody tr:nth-child(even){background:#fbfaf7!important}
+.achievement-detail-section .achievement-table tbody tr:hover{background:#f7f4ed!important}
+.achievement-detail-section .achievement-table tbody tr:last-child td{border-bottom:0!important}
+.achievement-detail-section .achievement-total-row{
+  border-top:1px solid rgba(180,145,75,.55)!important;
+  border-radius:0 0 9px 9px!important;
+  box-shadow:none!important;
+}
