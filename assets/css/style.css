@@ -686,3 +686,30 @@ body[data-page="branches"] .page-hero{
   white-space:normal!important;text-align:center!important;overflow-wrap:anywhere!important;
  }
 }
+
+
+/* Compact total-medals summary on mobile */
+@media(max-width:600px){
+ .achievement-detail-section .achievement-total-row{
+  display:grid!important;
+  grid-template-columns:1fr auto!important;
+  align-items:center!important;
+  gap:7px 10px!important;
+  margin-top:-32px!important;
+  margin-bottom:28px!important;
+  padding:11px 12px!important;
+  min-height:0!important;
+  border-radius:0 0 7px 7px!important;
+ }
+ .achievement-detail-section .achievement-total-row>strong{
+  font-size:9px!important;letter-spacing:.8px!important;
+ }
+ .achievement-detail-section .achievement-total-row>b{
+  margin:0!important;font-size:17px!important;line-height:1!important;
+ }
+ .achievement-detail-section .achievement-total-row>div{
+  grid-column:1/-1!important;order:initial!important;
+  width:100%!important;display:flex!important;justify-content:flex-start!important;
+  gap:12px!important;flex-wrap:wrap!important;font-size:8px!important;
+ }
+}
