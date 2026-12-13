@@ -430,3 +430,69 @@ body[data-page="branches"] .page-hero{
     padding:0;
   }
 }
+
+
+/* FINAL MOBILE FIX — SHOW THE COMPLETE PIALA CEKAK ARTWORK */
+.achievement-event-image.achievement-event-logo{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:100%;
+  min-height:0!important;
+  height:auto!important;
+  aspect-ratio:auto!important;
+  padding:clamp(12px,2.5vw,28px);
+  overflow:visible;
+}
+.achievement-event-image.achievement-event-logo img{
+  display:block;
+  width:100%!important;
+  max-width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  aspect-ratio:auto!important;
+  object-fit:contain!important;
+  object-position:center!important;
+}
+.athlete-championship-title{
+  align-items:center;
+}
+.athlete-championship-logo{
+  display:block;
+  width:clamp(210px,38%,390px)!important;
+  max-width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  aspect-ratio:auto!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  flex:0 1 auto!important;
+}
+@media(max-width:600px){
+  .athlete-championship-title{
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    gap:18px;
+    padding:23px 20px 22px;
+  }
+  .athlete-championship-copy{width:100%;flex:0 0 auto}
+  .athlete-championship-logo{
+    width:100%!important;
+    max-width:100%!important;
+    height:auto!important;
+    max-height:none!important;
+    align-self:stretch;
+    margin:0;
+  }
+  .achievement-event-image.achievement-event-logo{
+    min-height:0!important;
+    padding:10px;
+  }
+  .achievement-event-image.achievement-event-logo img{
+    min-height:0!important;
+    height:auto!important;
+  }
+}
