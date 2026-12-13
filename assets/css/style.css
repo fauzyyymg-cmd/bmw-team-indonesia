@@ -44,3 +44,16 @@
 @keyframes tickerMove{to{transform:translateX(-50%)}}
 @media(max-width:650px){.ticker{padding:13px 0}.ticker-group{gap:18px;padding-right:18px}.ticker-brand{font-size:12px;letter-spacing:1.4px}.ticker-slogan{font-size:10px;letter-spacing:.45px}.ticker-road{font-size:11px;letter-spacing:1px}}
 @media(prefers-reduced-motion:reduce){.ticker-track{animation:none;transform:none}}
+
+
+/* Official BMW TEAM INDONESIA logo — original colors preserved */
+.brand-logo{width:52px;height:52px;flex:0 0 52px;object-fit:contain;display:block;filter:none!important;mix-blend-mode:normal}
+.site-footer .brand-logo{width:58px;height:58px;flex-basis:58px}
+@media(max-width:650px){.brand-logo{width:46px;height:46px;flex-basis:46px}.site-footer .brand-logo{width:52px;height:52px;flex-basis:52px}}
+/* Official photo gallery */
+.gallery-photo{margin:0;position:relative;overflow:hidden;background:#171d27;border:1px solid rgba(20,25,34,.12);aspect-ratio:4/3}
+.gallery-photo img{width:100%;height:100%;object-fit:cover;transition:transform .55s cubic-bezier(.2,.7,.25,1)}
+.gallery-photo:hover img{transform:scale(1.045)}
+.gallery-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 15px 13px;color:#fff;font:800 16px 'Barlow Condensed',sans-serif;letter-spacing:1.3px;background:linear-gradient(transparent,rgba(0,0,0,.78))}
+.gallery-photo:after{content:"";position:absolute;inset:8px;border:1px solid rgba(255,255,255,.42);pointer-events:none}
+@media(max-width:650px){.gallery-photo figcaption{font-size:14px;padding:24px 10px 10px}.gallery-photo:after{inset:6px}}
