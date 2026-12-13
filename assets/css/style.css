@@ -297,3 +297,30 @@ body[data-page="branches"] .page-hero{
 @media(prefers-reduced-motion:reduce){
  .gallery-event-image img.gallery-slideshow-layer,.gallery-event-image img.gallery-slideshow-backdrop{transition:none!important;}
 }
+
+
+/* Achievement roster and medal tables — Cekak Harimau 2026 */
+.achievement-roster-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 44px}
+.achievement-role{background:#fff;border:1px solid #e5e1da;border-top:3px solid var(--gold);padding:20px;display:flex;flex-direction:column;gap:9px;min-width:0}
+.achievement-role span{font-size:10px;font-weight:900;letter-spacing:1.3px;color:#8b6d31}
+.achievement-role strong{font-size:13px;line-height:1.55;color:#202b3d;overflow-wrap:anywhere}
+.achievement-athlete-heading{margin-top:8px}
+.achievement-table-wrap{width:100%;overflow-x:auto;background:#fff;border:1px solid #e5e1da;margin-bottom:42px;-webkit-overflow-scrolling:touch}
+.achievement-table{width:100%;border-collapse:collapse;min-width:620px;text-align:left}
+.achievement-table th{background:#151e2d;color:#fff;padding:14px 16px;font-size:10px;letter-spacing:1.1px;font-weight:900;white-space:nowrap}
+.achievement-table td{padding:13px 16px;border-bottom:1px solid #eeeae3;font-size:11px;line-height:1.5;font-weight:700;color:#263142}
+.achievement-table tbody tr:last-child td{border-bottom:0}
+.achievement-table tbody tr:nth-child(even){background:#faf9f6}
+.achievement-table td:first-child{width:54px;color:#9b7a3c;font-weight:900;font-variant-numeric:tabular-nums}
+.achievement-medal-heading{margin-top:4px}
+.achievement-medal-table{min-width:760px}
+.achievement-medal-label{display:inline-flex;align-items:center;padding:6px 9px;font-size:9px;font-weight:900;letter-spacing:.55px;white-space:nowrap;border-radius:2px}
+.achievement-medal-label.gold{background:#f5edda;color:#8a6721}
+.achievement-medal-label.silver{background:#edf0f3;color:#596574}
+.achievement-medal-label.bronze{background:#f3e8df;color:#8a5734}
+.achievement-total-row{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:-42px;margin-bottom:42px;padding:18px 20px;background:#151e2d;color:#fff;border-top:2px solid var(--gold)}
+.achievement-total-row>strong{font-size:11px;letter-spacing:1.1px;white-space:nowrap}
+.achievement-total-row>div{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:10px;font-weight:900}
+.achievement-total-row .total-gold{color:#e5c77d}.achievement-total-row .total-silver{color:#d5dce4}.achievement-total-row .total-bronze{color:#d9a47d}
+.achievement-total-row>b{font:900 21px/1 'Barlow Condensed',sans-serif;letter-spacing:.5px;color:#fff;white-space:nowrap}
+@media(max-width:760px){.achievement-roster-grid{grid-template-columns:1fr;gap:10px}.achievement-role{padding:16px}.achievement-total-row{align-items:flex-start;flex-wrap:wrap;padding:16px}.achievement-total-row>div{order:3;width:100%;gap:12px}.achievement-total-row>b{margin-left:auto}.achievement-table-wrap{margin-bottom:32px}}
