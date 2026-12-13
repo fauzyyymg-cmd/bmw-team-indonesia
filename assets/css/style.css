@@ -496,3 +496,30 @@ body[data-page="branches"] .page-hero{
     height:auto!important;
   }
 }
+
+
+/* BMW TEAM INDONESIA V2 — COMING SOON teaser */
+.team-v2-teaser{
+  display:grid;
+  grid-template-columns:minmax(0,1.1fr) minmax(240px,.9fr);
+  align-items:center;
+  gap:clamp(22px,4vw,48px);
+  margin:34px 0 0;
+  padding:clamp(18px,3vw,30px);
+  overflow:hidden;
+  background:linear-gradient(115deg,#101722 0%,#182337 58%,#641329 100%);
+  border:1px solid rgba(200,167,94,.38);
+  box-shadow:0 16px 38px rgba(8,13,22,.18);
+}
+.team-v2-art{min-width:0;background:#0b1018;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.team-v2-art img{display:block;width:100%;height:auto;max-height:340px;object-fit:contain;object-position:center}
+.team-v2-copy{padding:10px 0;color:#fff}
+.team-v2-copy .eyebrow{color:#e5c77d;margin-bottom:12px}
+.team-v2-copy h2{margin:0 0 14px;font:900 clamp(32px,5vw,58px)/.94 'Barlow Condensed',sans-serif;letter-spacing:.3px;color:#fff}
+.team-v2-status{display:inline-flex;align-items:center;padding:9px 13px;border:1px solid #e5c77d;color:#f0d38d;font-size:11px;font-weight:900;letter-spacing:2px}
+@media(max-width:650px){
+ .team-v2-teaser{grid-template-columns:1fr;gap:18px;margin-top:26px;padding:14px}
+ .team-v2-art img{max-height:none;width:100%}
+ .team-v2-copy{padding:0 6px 8px}
+ .team-v2-copy h2{font-size:38px}
+}
