@@ -42,7 +42,7 @@ document.querySelectorAll('form[data-demo-form]').forEach(form=>form.addEventLis
 })();
 
 
-/* Gallery archive cover slideshow — seamless crossfade, full-frame photos */
+/* Gallery archive cover slideshow — full subject visible, seamless crossfade */
 (()=>{
   const first=document.querySelector('[data-gallery-slideshow]');
   if(!first)return;
@@ -53,16 +53,21 @@ document.querySelectorAll('form[data-demo-form]').forEach(form=>form.addEventLis
     'assets/images/bmw-indo.jpg','assets/images/bmw-indo2.jpg','assets/images/bmw-indo3.jpg'
   ];
   if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  const second=first.cloneNode(false);
-  second.removeAttribute('data-gallery-slideshow');
-  second.removeAttribute('alt');
-  second.classList.add('gallery-slideshow-layer');
+  const makeLayer=(source,kind)=>{
+    const layer=source.cloneNode(false);
+    layer.removeAttribute('data-gallery-slideshow');
+    layer.removeAttribute('alt');
+    layer.className='gallery-slideshow-'+kind;
+    return layer;
+  };
+  const firstBackdrop=makeLayer(first,'backdrop is-active');
+  const second=makeLayer(first,'layer');
+  const secondBackdrop=makeLayer(first,'backdrop');
   first.classList.add('gallery-slideshow-layer','is-active');
-  first.parentElement.appendChild(second);
-  let active=first;
-  let inactive=second;
-  let index=0;
-  let busy=false;
+  first.parentElement.append(firstBackdrop,secondBackdrop,second);
+  let active=first,inactive=second;
+  let activeBackdrop=firstBackdrop,inactiveBackdrop=secondBackdrop;
+  let index=0,busy=false;
   const showNext=()=>{
     if(busy)return;
     const next=(index+1)%photos.length;
@@ -70,18 +75,20 @@ document.querySelectorAll('form[data-demo-form]').forEach(form=>form.addEventLis
     busy=true;
     preload.onload=()=>{
       inactive.src=photos[next];
+      inactiveBackdrop.src=photos[next];
       requestAnimationFrame(()=>{
         inactive.classList.add('is-active');
+        inactiveBackdrop.classList.add('is-active');
         active.classList.remove('is-active');
-        const oldActive=active;
-        active=inactive;
-        inactive=oldActive;
+        activeBackdrop.classList.remove('is-active');
+        [active,inactive]=[inactive,active];
+        [activeBackdrop,inactiveBackdrop]=[inactiveBackdrop,activeBackdrop];
         index=next;
-        window.setTimeout(()=>{busy=false;},760);
+        window.setTimeout(()=>{busy=false;},900);
       });
     };
     preload.onerror=()=>{busy=false;};
     preload.src=photos[next];
   };
-  window.setInterval(showNext,3200);
+  window.setInterval(showNext,3600);
 })();
