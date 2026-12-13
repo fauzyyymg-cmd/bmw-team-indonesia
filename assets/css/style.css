@@ -704,3 +704,41 @@ body[data-page="branches"] .page-hero{
   object-position:center!important;
   flex:0 1 auto!important;
 }
+
+
+/* FINAL OVERRIDE: logo must occupy the available portrait-card image area */
+.achievement-archive-section .achievement-event-card{
+  display:flex!important;
+  flex-direction:column!important;
+  min-height:0!important;
+}
+.achievement-archive-section .achievement-event-image.achievement-event-logo{
+  position:relative!important;
+  display:grid!important;
+  place-items:center!important;
+  flex:1 1 0!important;
+  width:100%!important;
+  min-width:0!important;
+  min-height:0!important;
+  height:auto!important;
+  overflow:hidden!important;
+  padding:12px!important;
+  background:#f2efe8!important;
+}
+.achievement-archive-section .achievement-event-image.achievement-event-logo img{
+  position:relative!important;
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  min-width:0!important;
+  min-height:0!important;
+  max-width:100%!important;
+  max-height:100%!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  opacity:1!important;
+  visibility:visible!important;
+}
+.achievement-archive-section .achievement-event-image.achievement-event-logo .achievement-event-tag{
+  z-index:2!important;
+}
