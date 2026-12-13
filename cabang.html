@@ -8,4 +8,49 @@
 .branch-card span:last-child{height:3px;width:42px;background:#c8102e;margin-top:17px}
 @media(max-width:760px){.branch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.branch-grid{grid-template-columns:1fr}.branch-card{min-height:140px}}
-</style></head><body data-page="branches"><div id="site-header"></div><main><section class="page-hero"><div class="container"><div class="breadcrumb">BMW TEAM INDONESIA　/　CABANG</div><p class="eyebrow light">JARINGAN BMW TEAM INDONESIA</p><h1>CABANG BMW TEAM INDONESIA</h1><p>Wilayah cabang BMW TEAM INDONESIA yang menjadi bagian dari semangat pembinaan dan prestasi pencak silat.</p></div></section><section class="content-wrap"><div class="container"><div class="section-heading"><div><p class="eyebrow">JARINGAN ORGANISASI</p><h2>TERHUBUNG DALAM<br><em>SEMANGAT PRESTASI.</em></h2></div><p>BMW TEAM INDONESIA hadir melalui jaringan cabang di berbagai wilayah Indonesia.</p></div><div class="branch-grid"><article class="branch-card"><span class="branch-number">CABANG 01</span><h2>SULAWESI SELATAN</h2><span></span></article><article class="branch-card"><span class="branch-number">CABANG 02</span><h2>BANGKA BELITUNG</h2><span></span></article><article class="branch-card"><span class="branch-number">CABANG 03</span><h2>PURWAKARTA</h2><span></span></article><article class="branch-card"><span class="branch-number">CABANG 04</span><h2>JAKARTA TIMUR</h2><span></span></article><article class="branch-card"><span class="branch-number">CABANG 05</span><h2>JAWA BARAT</h2><span></span></article></div></div></section></main><div id="site-footer"></div><script src="assets/js/site.js"></script></body></html>
+
+.branch-map-section{margin-top:64px}
+.map-heading{margin-bottom:22px}
+.branch-map{height:470px;width:100%;border:1px solid rgba(181,18,42,.22);border-radius:18px;overflow:hidden;background:#e8e8e8;z-index:1}
+.map-note{display:flex;align-items:flex-start;gap:10px;margin-top:14px;color:#69717c;font-size:12px;line-height:1.7}
+.map-dot{flex:0 0 10px;height:10px;border-radius:50%;background:#c8102e;margin-top:5px;box-shadow:0 0 0 4px rgba(200,16,46,.12)}
+.branch-pin-wrap{background:transparent;border:0}
+.branch-pin{display:block;width:18px;height:18px;border-radius:50% 50% 50% 0;background:#c8102e;border:3px solid #fff;box-shadow:0 2px 10px rgba(0,0,0,.35);transform:rotate(-45deg)}
+.leaflet-popup-content-wrapper{border-radius:10px}
+.leaflet-popup-content{font-family:Manrope,sans-serif;font-size:12px;line-height:1.7}
+.leaflet-popup-content strong{font-weight:800;color:#172333}
+.map-fallback{padding:24px;text-align:center;color:#172333}
+@media(max-width:600px){.branch-map-section{margin-top:46px}.branch-map{height:380px;border-radius:12px}}
+</style></head><body data-page="branches"><div id="site-header"></div><main><section class="page-hero"><div class="container"><div class="breadcrumb">BMW TEAM INDONESIA　/　CABANG</div><p class="eyebrow light">JARINGAN BMW TEAM INDONESIA</p><h1>CABANG BMW TEAM INDONESIA</h1><p>Wilayah cabang BMW TEAM INDONESIA yang menjadi bagian dari semangat pembinaan dan prestasi pencak silat.</p></div></section><section class="content-wrap"><div class="container"><div class="section-heading"><div><p class="eyebrow">JARINGAN ORGANISASI</p><h2>TERHUBUNG DALAM<br><em>SEMANGAT PRESTASI.</em></h2></div><p>BMW TEAM INDONESIA hadir melalui jaringan cabang di berbagai wilayah Indonesia.</p></div><div class="branch-grid"><article class="branch-card"><span class="branch-number">CABANG 01</span><h2>SULAWESI SELATAN</h2><span></span></article><article class="branch-card"><span class="branch-number">CABANG 02</span><h2>BANGKA BELITUNG</h2><span></span></article><article class="branch-card"><span class="branch-number">CABANG 03</span><h2>PURWAKARTA</h2><span></span></article><article class="branch-card"><span class="branch-number">CABANG 04</span><h2>JAKARTA TIMUR</h2><span></span></article><article class="branch-card"><span class="branch-number">CABANG 05</span><h2>JAWA BARAT</h2><span></span></article></div>
+<div class="branch-map-section">
+  <div class="section-heading map-heading"><div><p class="eyebrow">SEBARAN WILAYAH</p><h2>PETA PERSEBARAN<br><em>CABANG SEMENTARA.</em></h2></div><p>Peta ini menunjukkan perkiraan wilayah cabang berdasarkan daftar sementara, bukan alamat sekretariat atau titik kantor resmi.</p></div>
+  <div id="branchMap" class="branch-map" role="application" aria-label="Peta persebaran sementara cabang BMW Team Indonesia"></div>
+  <div class="map-note"><span class="map-dot"></span> Titik penanda hanya perkiraan pusat wilayah. Lokasi resmi akan diperbarui setelah alamat masing-masing cabang dikonfirmasi.</div>
+</div>
+</div></section></main><div id="site-footer"></div>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script>
+(function(){
+  const mapElement=document.getElementById('branchMap');
+  if(!mapElement || !window.L) { if(mapElement) mapElement.innerHTML='<p class="map-fallback">Peta interaktif tidak dapat dimuat. Silakan periksa koneksi internet.</p>'; return; }
+  const map=L.map(mapElement,{scrollWheelZoom:false}).setView([-2.5,117.5],4.6);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+  const branches=[
+    {name:'SULAWESI SELATAN',place:'Perkiraan wilayah Makassar',coords:[-5.1477,119.4327]},
+    {name:'BANGKA BELITUNG',place:'Perkiraan wilayah Pangkalpinang',coords:[-2.1291,106.1138]},
+    {name:'PURWAKARTA',place:'Wilayah Kabupaten Purwakarta',coords:[-6.5569,107.4431]},
+    {name:'JAKARTA TIMUR',place:'Wilayah Jakarta Timur',coords:[-6.2250,106.9000]},
+    {name:'JAWA BARAT',place:'Penanda wilayah di sekitar Bandung',coords:[-6.9175,107.6191]}
+  ];
+  const icon=L.divIcon({className:'branch-pin-wrap',html:'<span class="branch-pin"></span>',iconSize:[22,22],iconAnchor:[11,11]});
+  const bounds=[];
+  branches.forEach(branch=>{
+    const marker=L.marker(branch.coords,{icon}).addTo(map);
+    marker.bindPopup('<strong>'+branch.name+'</strong><br><span>'+branch.place+'</span><br><small>Lokasi penanda sementara</small>');
+    bounds.push(branch.coords);
+  });
+  map.fitBounds(bounds,{padding:[35,35]});
+  setTimeout(()=>map.invalidateSize(),150);
+})();
+</script><script src="assets/js/site.js"></script></body></html>
