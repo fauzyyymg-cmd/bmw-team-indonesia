@@ -82,3 +82,8 @@
     transform:none!important;
   }
 }
+
+
+/* Official emblem for the home-page spirit statement card */
+.statement-logo{width:124px;height:124px;flex:0 0 124px;display:block;object-fit:contain;object-position:center;border-radius:50%;margin:0 0 26px;filter:none!important;-webkit-filter:none!important;mix-blend-mode:normal!important;opacity:1!important;}
+@media(max-width:650px){.statement-logo{width:112px;height:112px;flex-basis:112px;margin-bottom:24px;}}
