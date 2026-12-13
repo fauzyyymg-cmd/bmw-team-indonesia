@@ -324,3 +324,27 @@ body[data-page="branches"] .page-hero{
 .achievement-total-row .total-gold{color:#e5c77d}.achievement-total-row .total-silver{color:#d5dce4}.achievement-total-row .total-bronze{color:#d9a47d}
 .achievement-total-row>b{font:900 21px/1 'Barlow Condensed',sans-serif;letter-spacing:.5px;color:#fff;white-space:nowrap}
 @media(max-width:760px){.achievement-roster-grid{grid-template-columns:1fr;gap:10px}.achievement-role{padding:16px}.achievement-total-row{align-items:flex-start;flex-wrap:wrap;padding:16px}.achievement-total-row>div{order:3;width:100%;gap:12px}.achievement-total-row>b{margin-left:auto}.achievement-table-wrap{margin-bottom:32px}}
+
+
+/* Athlete championship > team roster */
+.athlete-championship{max-width:980px;margin:0 auto}
+.athlete-championship>.eyebrow{margin:0 0 14px;color:#b5122a;font-weight:900;letter-spacing:.16em}
+.athlete-championship-card{overflow:hidden;border:1px solid rgba(18,34,56,.13);border-radius:18px;background:#fff;box-shadow:0 16px 42px rgba(17,30,48,.08)}
+.athlete-championship-title{position:relative;padding:28px 30px 24px;background:linear-gradient(115deg,#971126,#c51d35);color:#fff}
+.athlete-championship-title h2{max-width:760px;margin:7px 0 5px;font-family:'Barlow Condensed',sans-serif;font-size:clamp(27px,4vw,42px);line-height:1.04;font-weight:900}
+.athlete-championship-title p{margin:0;font-size:12px;font-weight:800;letter-spacing:.16em;color:rgba(255,255,255,.82)}
+.athlete-year{font-size:12px;font-weight:900;letter-spacing:.18em;color:#f3d58c}
+.athlete-roster{margin:0;background:#fff}
+.athlete-roster summary{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:21px 26px;cursor:pointer;list-style:none;color:#15243a;font-weight:900;letter-spacing:.06em}
+.athlete-roster summary::-webkit-details-marker{display:none}
+.athlete-roster summary:after{content:'+';font-size:24px;color:#b5122a}
+.athlete-roster[open] summary:after{content:'−'}
+.roster-count{margin-left:auto;color:#a87922;font-size:11px;letter-spacing:.1em;white-space:nowrap}
+.athlete-roster-content{padding:0 26px 24px;border-top:1px solid #edf0f3}
+.athlete-roster-note{margin:17px 0 10px;color:#647084;font-size:13px}
+.athlete-roster-list{margin:0;padding:0;list-style:none;counter-reset:athlete}
+.athlete-roster-list li{counter-increment:athlete;display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #edf0f3}
+.athlete-roster-list li:before{content:counter(athlete,decimal-leading-zero);color:#b5122a;font-size:12px;font-weight:900}
+.athlete-roster-list li span{color:#18263b;font-size:13px;font-weight:800}
+.athlete-roster-list li small{color:#8a6a2d;font-size:11px;font-weight:800;text-align:right}
+@media(max-width:600px){.athlete-championship-title{padding:23px 20px}.athlete-roster summary{padding:18px 20px;font-size:13px}.athlete-roster-content{padding:0 20px 20px}.athlete-roster-list li{grid-template-columns:27px minmax(0,1fr);gap:9px}.athlete-roster-list li small{grid-column:2;text-align:left;margin-top:-6px}}
