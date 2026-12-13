@@ -164,3 +164,30 @@
 .gallery-event-image img[data-gallery-slideshow]{opacity:1;transition:opacity .42s ease,transform .6s ease}
 .gallery-event-image img[data-gallery-slideshow].is-changing{opacity:0}
 @media(prefers-reduced-motion:reduce){.gallery-event-image img[data-gallery-slideshow]{transition:none}}
+
+
+/* UNIQUE HERO PHOTOS — BMW TEAM INDONESIA MENU PAGES */
+body[data-page="about"] .page-hero{
+  background-image:linear-gradient(105deg,rgba(12,16,23,.94),rgba(113,13,35,.78)),url('../../bmw-indo-1.jpg');
+}
+body[data-page="athletes"] .page-hero{
+  background-image:linear-gradient(105deg,rgba(12,16,23,.94),rgba(113,13,35,.78)),url('../../bmw-indo-2.jpg');
+}
+body[data-page="achievements"] .page-hero{
+  background-image:linear-gradient(105deg,rgba(12,16,23,.94),rgba(113,13,35,.78)),url('../../bmw-indo-3.jpg');
+}
+body[data-page="team"] .page-hero{
+  background-image:linear-gradient(105deg,rgba(12,16,23,.94),rgba(113,13,35,.78)),url('../../bmw-indo-4.jpg');
+}
+body[data-page="news"] .page-hero{
+  background-image:linear-gradient(105deg,rgba(12,16,23,.94),rgba(113,13,35,.78)),url('../../bmw-indo-5.jpg');
+}
+body[data-page="gallery"] .page-hero{
+  background-image:linear-gradient(105deg,rgba(12,16,23,.94),rgba(113,13,35,.78)),url('../../bmw-indo-6.jpg');
+}
+body[data-page="contact"] .page-hero{
+  background-image:linear-gradient(105deg,rgba(12,16,23,.94),rgba(113,13,35,.78)),url('../../bmw-indo-7.jpg');
+}
+body[data-page="branches"] .page-hero{
+  background-image:linear-gradient(105deg,rgba(12,16,23,.94),rgba(113,13,35,.78)),url('../../bmw-indo-8.jpg');
+}
