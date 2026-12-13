@@ -87,3 +87,22 @@
 /* Official emblem for the home-page spirit statement card */
 .statement-logo{width:124px;height:124px;flex:0 0 124px;display:block;object-fit:contain;object-position:center;border-radius:50%;margin:0 0 26px;filter:none!important;-webkit-filter:none!important;mix-blend-mode:normal!important;opacity:1!important;}
 @media(max-width:650px){.statement-logo{width:112px;height:112px;flex-basis:112px;margin-bottom:24px;}}
+
+
+/* Hybrid navigation: five top-level destinations with compact submenus */
+.main-nav{gap:clamp(13px,1.8vw,23px)}
+.nav-group{position:relative;font-size:11px;font-weight:800;letter-spacing:.04em}
+.nav-group>summary{list-style:none;cursor:pointer;padding:12px 0;border-bottom:2px solid transparent;white-space:nowrap}
+.nav-group>summary::-webkit-details-marker{display:none}
+.nav-group>summary:after{content:'⌄';font-size:12px;margin-left:6px;color:var(--red)}
+.nav-group:hover>summary,.nav-group[open]>summary,.nav-group[data-active="true"]>summary{color:var(--red);border-color:var(--red)}
+.nav-submenu{position:absolute;top:calc(100% + 8px);left:-16px;z-index:60;min-width:190px;padding:8px;background:#fff;border:1px solid var(--line);box-shadow:0 14px 34px rgba(15,20,30,.14);display:grid;gap:2px}
+.nav-submenu a{display:block;padding:11px 12px;font-size:11px;font-weight:700;letter-spacing:0;color:var(--ink);white-space:nowrap}
+.nav-submenu a:hover,.nav-submenu a.active{background:#f8eef0;color:var(--red)}
+@media(max-width:850px){.main-nav{gap:12px}.nav-group{font-size:10px}}
+@media(max-width:650px){
+ .nav-group{width:100%;font-size:11px}
+ .nav-group>summary{padding:13px 5px;border-bottom:1px solid var(--line)}
+ .nav-submenu{position:static;min-width:0;padding:4px 0 7px 14px;border:0;box-shadow:none;background:#faf9f6}
+ .nav-submenu a{padding:11px 12px;white-space:normal}
+}
