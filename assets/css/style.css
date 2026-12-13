@@ -106,3 +106,29 @@
  .nav-submenu{position:static;min-width:0;padding:4px 0 7px 14px;border:0;box-shadow:none;background:#faf9f6}
  .nav-submenu a{padding:11px 12px;white-space:normal}
 }
+
+
+/* Malaysia Open 2026 event gallery */
+.event-gallery-hero{background:linear-gradient(105deg,rgba(10,14,22,.96),rgba(126,12,39,.86)),url('../images/bmw-indo-1.jpg') center 42%/cover}
+.event-gallery-hero h1{max-width:900px}
+.event-gallery-subtitle{font:800 clamp(18px,2.7vw,27px)/1.1 'Barlow Condensed',sans-serif!important;letter-spacing:3px;color:#f0d18a!important;margin:18px 0 8px!important}
+.event-gallery-section{background:#f6f4ef}
+.event-gallery-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid #ded8ce}
+.event-gallery-heading .eyebrow{margin-bottom:8px}
+.event-gallery-heading h2{font:900 clamp(30px,4vw,43px)/1 'Barlow Condensed',sans-serif;margin:0;letter-spacing:.3px}
+.event-gallery-count{display:flex;align-items:center;gap:11px;color:#707681}
+.event-gallery-count strong{font:900 42px/.9 'Barlow Condensed',sans-serif;color:#c8102e}
+.event-gallery-count span{max-width:90px;font-size:9px;line-height:1.45;font-weight:900;letter-spacing:1px}
+.event-gallery-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.event-gallery-grid .gallery-photo{aspect-ratio:4/3;box-shadow:0 8px 22px rgba(20,25,34,.07)}
+.event-gallery-grid .gallery-photo figcaption{font-size:14px;letter-spacing:1px}
+@media(max-width:900px){.event-gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){
+ .event-gallery-heading{align-items:center}
+ .event-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .event-gallery-grid .gallery-photo{aspect-ratio:3/4}
+ .event-gallery-grid .gallery-photo figcaption{font-size:12px;padding:25px 9px 10px}
+ .event-gallery-count strong{font-size:35px}
+ .event-gallery-count span{font-size:8px}
+ .event-gallery-subtitle{letter-spacing:2px}
+}
