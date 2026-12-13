@@ -713,3 +713,53 @@ body[data-page="branches"] .page-hero{
   gap:12px!important;flex-wrap:wrap!important;font-size:8px!important;
  }
 }
+
+
+/* TOTAL MEDALS — SINGLE COMPACT HORIZONTAL STRIP ON MOBILE */
+@media(max-width:600px){
+ .achievement-detail-section .achievement-total-row{
+  display:flex!important;
+  flex-direction:row!important;
+  flex-wrap:nowrap!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  gap:6px!important;
+  width:100%!important;
+  min-height:0!important;
+  margin:0 0 24px!important;
+  padding:9px 10px!important;
+  border-radius:0 0 7px 7px!important;
+ }
+ .achievement-detail-section .achievement-total-row>strong{
+  flex:0 0 auto!important;
+  margin:0!important;
+  font-size:8px!important;
+  line-height:1!important;
+  letter-spacing:.45px!important;
+  white-space:nowrap!important;
+ }
+ .achievement-detail-section .achievement-total-row>div{
+  display:flex!important;
+  flex:1 1 auto!important;
+  align-items:center!important;
+  justify-content:center!important;
+  flex-wrap:nowrap!important;
+  gap:5px!important;
+  width:auto!important;
+  min-width:0!important;
+  margin:0!important;
+  font-size:7px!important;
+  line-height:1!important;
+  white-space:nowrap!important;
+ }
+ .achievement-detail-section .achievement-total-row>div span{
+  white-space:nowrap!important;
+ }
+ .achievement-detail-section .achievement-total-row>b{
+  flex:0 0 auto!important;
+  margin:0!important;
+  font-size:12px!important;
+  line-height:1!important;
+  white-space:nowrap!important;
+ }
+}
