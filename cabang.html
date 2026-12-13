@@ -1,31 +1,57 @@
 <!doctype html>
 <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#b5122a"><meta name="description" content="Daftar cabang BMW TEAM INDONESIA."><title>CABANG | BMW TEAM INDONESIA</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/css/style.css"><style>
-.branch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
-.branch-card{position:relative;min-height:170px;padding:25px;background:linear-gradient(145deg,#172333,#222d3d);border:1px solid rgba(200,167,94,.55);color:#fff;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
-.branch-card:after{content:"";position:absolute;width:120px;height:120px;border:1px solid rgba(255,255,255,.1);border-radius:50%;right:-35px;bottom:-55px;box-shadow:0 0 0 12px rgba(255,255,255,.025),0 0 0 25px rgba(255,255,255,.02)}
-.branch-number{font-size:10px;font-weight:900;letter-spacing:2px;color:#e5c77f}
-.branch-card h2{font:800 clamp(23px,3vw,30px)/1.05 'Barlow Condensed',sans-serif;margin:25px 0 0;position:relative;z-index:1}
-.branch-card span:last-child{height:3px;width:42px;background:#c8102e;margin-top:17px}
-@media(max-width:760px){.branch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:480px){.branch-grid{grid-template-columns:1fr}.branch-card{min-height:140px}}
-
-.branch-map-section{margin-top:64px}
-.map-heading{margin-bottom:22px}
-.branch-map{height:470px;width:100%;border:1px solid rgba(181,18,42,.22);border-radius:18px;overflow:hidden;background:#e8e8e8;z-index:1}
-.map-note{display:flex;align-items:flex-start;gap:10px;margin-top:14px;color:#69717c;font-size:12px;line-height:1.7}
-.map-dot{flex:0 0 10px;height:10px;border-radius:50%;background:#c8102e;margin-top:5px;box-shadow:0 0 0 4px rgba(200,16,46,.12)}
+.branch-intro{position:relative;margin-top:-28px;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border:1px solid #e7e2da;box-shadow:0 18px 45px rgba(17,21,29,.08)}
+.branch-stat{padding:21px 25px;border-right:1px solid #eee8df;position:relative}
+.branch-stat:last-child{border-right:0}
+.branch-stat b{display:block;font:900 32px/.95 'Barlow Condensed',sans-serif;color:var(--red)}
+.branch-stat span{display:block;margin-top:8px;font-size:9px;font-weight:900;letter-spacing:1.5px;color:#747b86}
+.branch-section{padding-top:58px}
+.branch-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:28px}
+.branch-card{grid-column:span 2;position:relative;min-height:190px;padding:25px;background:#fff;border:1px solid #e5e1da;color:#151e2d;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;transition:transform .25s,box-shadow .25s,border-color .25s}
+.branch-card:nth-child(1),.branch-card:nth-child(2){grid-column:span 3}
+.branch-card:hover{transform:translateY(-5px);box-shadow:0 16px 35px rgba(17,21,29,.10);border-color:var(--red)}
+.branch-card:before{content:attr(data-index);position:absolute;right:17px;bottom:-35px;font:900 150px/.9 'Barlow Condensed',sans-serif;color:rgba(200,16,46,.055);pointer-events:none}
+.branch-card:nth-child(even){background:#172333;color:#fff;border-color:#172333}
+.branch-card:nth-child(even) .branch-number{color:#f0d28e}
+.branch-card:nth-child(even):before{color:rgba(255,255,255,.055)}
+.branch-card-top{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.branch-number{font-size:10px;font-weight:900;letter-spacing:2px;color:var(--red)}
+.branch-status{font-size:8px;letter-spacing:1px;font-weight:900;padding:6px 9px;border:1px solid rgba(200,16,46,.25);color:var(--red);white-space:nowrap}
+.branch-card:nth-child(even) .branch-status{border-color:rgba(255,255,255,.25);color:#f0d28e}
+.branch-card h2{font:900 clamp(25px,3vw,37px)/.98 'Barlow Condensed',sans-serif;letter-spacing:.2px;margin:28px 0 0;position:relative;z-index:1;max-width:85%}
+.branch-card-foot{display:flex;align-items:center;gap:9px;margin-top:20px;font-size:9px;font-weight:800;letter-spacing:1px;color:#777e89;position:relative;z-index:1}
+.branch-card:nth-child(even) .branch-card-foot{color:#b9bfca}
+.branch-card-foot i{width:24px;height:2px;background:var(--red);display:block}
+.branch-map-section{margin-top:76px;position:relative}
+.map-heading{margin-bottom:25px}
+.map-heading .eyebrow{margin-bottom:12px}
+.map-shell{background:#151e2d;padding:12px;box-shadow:0 22px 50px rgba(17,21,29,.13)}
+.map-shell-head{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:17px 18px 20px;color:white}
+.map-shell-head strong{font:800 21px 'Barlow Condensed';letter-spacing:1px}
+.map-shell-head span{font-size:9px;letter-spacing:1.4px;color:#e7c879;font-weight:900}
+.branch-map{height:480px;width:100%;border:0;overflow:hidden;background:#e8e8e8;z-index:1}
+.map-shell-foot{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px 18px 7px;color:#c2c8d1;font-size:10px;line-height:1.7}
+.map-legend{display:flex;align-items:center;gap:8px;color:#f2d58f;font-weight:800;letter-spacing:.7px;white-space:nowrap}
+.map-dot{width:9px;height:9px;border-radius:50%;background:#e11d3e;box-shadow:0 0 0 4px rgba(225,29,62,.18)}
 .branch-pin-wrap{background:transparent;border:0}
-.branch-pin{display:block;width:18px;height:18px;border-radius:50% 50% 50% 0;background:#c8102e;border:3px solid #fff;box-shadow:0 2px 10px rgba(0,0,0,.35);transform:rotate(-45deg)}
-.leaflet-popup-content-wrapper{border-radius:10px}
+.branch-pin{display:block;width:19px;height:19px;border-radius:50% 50% 50% 0;background:#c8102e;border:3px solid #fff;box-shadow:0 2px 12px rgba(0,0,0,.4);transform:rotate(-45deg)}
+.leaflet-popup-content-wrapper{border-radius:5px}
 .leaflet-popup-content{font-family:Manrope,sans-serif;font-size:12px;line-height:1.7}
-.leaflet-popup-content strong{font-weight:800;color:#172333}
+.leaflet-popup-content strong{font-weight:900;color:#172333}
 .map-fallback{padding:24px;text-align:center;color:#172333}
-@media(max-width:600px){.branch-map-section{margin-top:46px}.branch-map{height:380px;border-radius:12px}}
-</style></head><body data-page="branches"><div id="site-header"></div><main><section class="page-hero"><div class="container"><div class="breadcrumb">BMW TEAM INDONESIA　/　CABANG</div><p class="eyebrow light">JARINGAN BMW TEAM INDONESIA</p><h1>CABANG BMW TEAM INDONESIA</h1><p>Wilayah cabang BMW TEAM INDONESIA yang menjadi bagian dari semangat pembinaan dan prestasi pencak silat.</p></div></section><section class="content-wrap"><div class="container"><div class="section-heading"><div><p class="eyebrow">JARINGAN ORGANISASI</p><h2>TERHUBUNG DALAM<br><em>SEMANGAT PRESTASI.</em></h2></div><p>BMW TEAM INDONESIA hadir melalui jaringan cabang di berbagai wilayah Indonesia.</p></div><div class="branch-grid"><article class="branch-card"><span class="branch-number">CABANG 01</span><h2>SULAWESI SELATAN</h2><span></span></article><article class="branch-card"><span class="branch-number">CABANG 02</span><h2>BANGKA BELITUNG</h2><span></span></article><article class="branch-card"><span class="branch-number">CABANG 03</span><h2>PURWAKARTA</h2><span></span></article><article class="branch-card"><span class="branch-number">CABANG 04</span><h2>JAKARTA TIMUR</h2><span></span></article><article class="branch-card"><span class="branch-number">CABANG 05</span><h2>JAWA BARAT</h2><span></span></article></div>
+@media(max-width:760px){.branch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.branch-card,.branch-card:nth-child(1),.branch-card:nth-child(2){grid-column:span 1}.branch-card h2{font-size:29px}.branch-map-section{margin-top:58px}}
+@media(max-width:520px){.branch-intro{grid-template-columns:1fr 1fr}.branch-stat{padding:16px}.branch-stat:last-child{grid-column:1/-1;border-top:1px solid #eee8df}.branch-grid{grid-template-columns:1fr 1fr;gap:9px}.branch-card,.branch-card:nth-child(1),.branch-card:nth-child(2){min-height:165px;padding:16px}.branch-card h2{font-size:25px;max-width:100%}.branch-number{font-size:8px}.branch-status{font-size:7px;padding:5px}.branch-card:before{font-size:110px}.map-shell{padding:7px}.map-shell-head{padding:13px 10px 16px;align-items:flex-start;flex-direction:column;gap:6px}.map-shell-foot{padding:12px 10px 5px;align-items:flex-start;flex-direction:column}.branch-map{height:390px}.branch-map-section{margin-top:48px}}
+</style></head><body data-page="branches"><div id="site-header"></div><main><section class="page-hero"><div class="container"><div class="breadcrumb">BMW TEAM INDONESIA　/　CABANG</div><p class="eyebrow light">JARINGAN BMW TEAM INDONESIA</p><h1>CABANG BMW TEAM INDONESIA</h1><p>Wilayah cabang BMW TEAM INDONESIA yang menjadi bagian dari semangat pembinaan dan prestasi pencak silat.</p></div></section><section class="content-wrap"><div class="container"><div class="branch-intro"><div class="branch-stat"><b>05</b><span>WILAYAH TERCATAT</span></div><div class="branch-stat"><b>INDONESIA</b><span>JARINGAN NASIONAL</span></div><div class="branch-stat"><b>BERKEMBANG</b><span>DAFTAR CABANG SEMENTARA</span></div></div><div class="branch-section"><div class="section-heading"><div><p class="eyebrow">JARINGAN ORGANISASI</p><h2>TERHUBUNG DALAM<br><em>SEMANGAT PRESTASI.</em></h2></div><p>BMW TEAM INDONESIA hadir melalui jaringan cabang di berbagai wilayah Indonesia.</p></div><div class="branch-grid">
+<article class="branch-card" data-index="01"><div class="branch-card-top"><span class="branch-number">CABANG 01</span><span class="branch-status">SEMENTARA</span></div><h2>SULAWESI SELATAN</h2><div class="branch-card-foot"><i></i> WILAYAH CABANG</div></article>
+<article class="branch-card" data-index="02"><div class="branch-card-top"><span class="branch-number">CABANG 02</span><span class="branch-status">SEMENTARA</span></div><h2>BANGKA BELITUNG</h2><div class="branch-card-foot"><i></i> WILAYAH CABANG</div></article>
+<article class="branch-card" data-index="03"><div class="branch-card-top"><span class="branch-number">CABANG 03</span><span class="branch-status">SEMENTARA</span></div><h2>PURWAKARTA</h2><div class="branch-card-foot"><i></i> WILAYAH CABANG</div></article>
+<article class="branch-card" data-index="04"><div class="branch-card-top"><span class="branch-number">CABANG 04</span><span class="branch-status">SEMENTARA</span></div><h2>JAKARTA TIMUR</h2><div class="branch-card-foot"><i></i> WILAYAH CABANG</div></article>
+<article class="branch-card" data-index="05"><div class="branch-card-top"><span class="branch-number">CABANG 05</span><span class="branch-status">SEMENTARA</span></div><h2>JAWA BARAT</h2><div class="branch-card-foot"><i></i> WILAYAH CABANG</div></article>
+</div>
+</div>
 <div class="branch-map-section">
-  <div class="section-heading map-heading"><div><p class="eyebrow">SEBARAN WILAYAH</p><h2>PETA PERSEBARAN<br><em>CABANG SEMENTARA.</em></h2></div><p>Peta ini menunjukkan perkiraan wilayah cabang berdasarkan daftar sementara, bukan alamat sekretariat atau titik kantor resmi.</p></div>
-  <div id="branchMap" class="branch-map" role="application" aria-label="Peta persebaran sementara cabang BMW Team Indonesia"></div>
-  <div class="map-note"><span class="map-dot"></span> Titik penanda hanya perkiraan pusat wilayah. Lokasi resmi akan diperbarui setelah alamat masing-masing cabang dikonfirmasi.</div>
+  <div class="section-heading map-heading"><div><p class="eyebrow">JANGKAUAN ORGANISASI</p><h2>JEJAK CABANG<br><em>DI NUSANTARA.</em></h2></div><p>Jaringan BMW TEAM INDONESIA terus berkembang. Penanda pada peta merupakan gambaran wilayah sementara, bukan alamat sekretariat resmi.</p></div>
+  <div class="map-shell"><div class="map-shell-head"><strong>BMW TEAM INDONESIA <span style="color:#e7c879">/ NETWORK MAP</span></strong><span>INDONESIA • SEBARAN SEMENTARA</span></div><div id="branchMap" class="branch-map" role="application" aria-label="Peta persebaran sementara cabang BMW Team Indonesia"></div><div class="map-shell-foot"><span>Titik penanda menunjukkan perkiraan pusat wilayah dan dapat berubah setelah lokasi resmi dikonfirmasi.</span><span class="map-legend"><i class="map-dot"></i> CABANG SEMENTARA</span></div></div>
 </div>
 </div></section></main><div id="site-footer"></div>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
