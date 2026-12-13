@@ -8,12 +8,6 @@ document.querySelectorAll('form[data-demo-form]').forEach(form=>form.addEventLis
 /* Progressive motion: ticker, reveal, and image framing */
 (()=>{
   const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const ticker=document.querySelector('.ticker');
-  if(ticker&&!ticker.dataset.motionReady){
-    const original=ticker.innerHTML;
-    ticker.innerHTML='<div class="ticker-track"><span>'+original+'</span><span aria-hidden="true">'+original+'</span></div>';
-    ticker.dataset.motionReady='true';
-  }
   document.querySelectorAll('.hero-content,.section-heading,.two-col>div,.roadmap-inner>*,.cta-inner>*,.content-card,.contact-item,.gallery-placeholder>div,.empty-state,.branch-card,.branch-map').forEach(el=>el.classList.add('reveal'));
   document.querySelectorAll('.content-card img,.contact-item img,.gallery-placeholder img,.athlete-photo img,.profile-photo img').forEach(img=>img.parentElement.classList.add('photo-motion'));
   if(reduce||!('IntersectionObserver' in window)){
