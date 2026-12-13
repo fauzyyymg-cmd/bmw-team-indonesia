@@ -29,3 +29,18 @@
 .photo-motion:hover:after{inset:7px;border-width:2px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Refined slogan ticker */
+.ticker{display:block;overflow:hidden;padding:15px 0;background:var(--red);color:#fff;text-align:left}
+.ticker-track{display:flex;align-items:center;width:max-content;white-space:nowrap;animation:tickerMove 42s linear infinite;will-change:transform}
+.ticker-group{display:flex;align-items:center;flex:0 0 auto;gap:clamp(18px,3vw,42px);padding-right:clamp(18px,3vw,42px)}
+.ticker-group span{display:inline-block;flex:0 0 auto}
+.ticker-brand{font:900 14px/1 'Barlow Condensed',sans-serif;letter-spacing:2px}
+.ticker-slogan{font:800 12px/1.2 'Manrope',sans-serif;letter-spacing:1px}
+.ticker-road{font:900 13px/1 'Barlow Condensed',sans-serif;letter-spacing:1.8px}
+.ticker-separator{font-size:13px;color:#f4d68e}
+.ticker:hover .ticker-track{animation-play-state:paused}
+@keyframes tickerMove{to{transform:translateX(-50%)}}
+@media(max-width:650px){.ticker{padding:13px 0}.ticker-group{gap:18px;padding-right:18px}.ticker-brand{font-size:12px;letter-spacing:1.4px}.ticker-slogan{font-size:10px;letter-spacing:.45px}.ticker-road{font-size:11px;letter-spacing:1px}}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none;transform:none}}
