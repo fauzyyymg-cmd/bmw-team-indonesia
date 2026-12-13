@@ -652,3 +652,36 @@ body[data-page="branches"] .page-hero{
  .athlete-v1-page>.athlete-roster-list{padding:0 12px}
 }
 @media(max-width:350px){.athlete-championship{gap:7px!important}.athlete-team-card .athlete-championship-title{padding:9px 7px!important}}
+
+
+/* Prestasi archive: same two-column portrait card grid as Atlet */
+.achievement-archive-section .container{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:16px!important}
+.achievement-archive-section .achievement-archive-heading,.achievement-archive-section .achievement-archive-note{grid-column:1/-1!important}
+.achievement-archive-section .achievement-event-card,.achievement-archive-section>.container>.team-v2-teaser{aspect-ratio:3/4!important;min-width:0!important;min-height:0!important;height:auto!important;margin:0!important;overflow:hidden!important;display:flex!important;flex-direction:column!important;justify-content:space-between!important}
+.achievement-archive-section .achievement-event-image{flex:1 1 auto!important;min-height:0!important;width:100%!important;display:flex!important;align-items:center!important;justify-content:center!important;padding:12px!important}
+.achievement-archive-section .achievement-event-image img{width:100%!important;height:100%!important;max-height:none!important;object-fit:contain!important;object-position:center!important}
+.achievement-archive-section .achievement-event-info{flex:0 0 auto!important;padding:14px!important}
+.achievement-archive-section .achievement-event-info h3{font-size:clamp(16px,2.2vw,25px)!important;line-height:1.02!important}
+.achievement-archive-section .achievement-event-desc{font-size:11px!important}
+.achievement-archive-section .achievement-event-meta{gap:8px!important;flex-wrap:wrap;font-size:9px!important}
+.achievement-archive-section>.container>.team-v2-teaser{display:flex!important;flex-direction:column!important;justify-content:space-between!important;gap:12px!important;padding:14px!important}
+.achievement-archive-section>.container>.team-v2-teaser .team-v2-art{width:100%!important;min-height:0!important;flex:1 1 auto!important}
+.achievement-archive-section>.container>.team-v2-teaser .team-v2-art img{width:100%!important;height:100%!important;max-height:none!important;object-fit:contain!important}
+.achievement-archive-section>.container>.team-v2-teaser .team-v2-copy{padding:0!important}
+.achievement-archive-section>.container>.team-v2-teaser .team-v2-copy h2{font-size:clamp(17px,2.5vw,28px)!important;line-height:1!important}
+.achievement-archive-section>.container>.team-v2-teaser .team-v2-status{font-size:9px!important;padding:7px 9px!important;letter-spacing:1px!important}
+@media(max-width:600px){
+ .achievement-archive-section .container{gap:10px!important}
+ .achievement-archive-section .achievement-event-info{padding:11px 9px!important}
+ .achievement-archive-section .achievement-event-info h3{font-size:16px!important}
+ .achievement-archive-section .achievement-event-desc{font-size:9px!important}
+ .achievement-archive-section .achievement-event-meta{font-size:8px!important}
+ .achievement-archive-section .achievement-event-image{padding:8px!important}
+ .achievement-archive-section>.container>.team-v2-teaser{padding:10px!important}
+ .achievement-archive-section>.container>.team-v2-teaser .team-v2-copy h2{font-size:18px!important}
+}
+@media(max-width:350px){
+ .achievement-archive-section .container{gap:7px!important}
+ .achievement-archive-section .achievement-event-info{padding:9px 7px!important}
+ .achievement-archive-section .achievement-event-info h3{font-size:14px!important}
+}
