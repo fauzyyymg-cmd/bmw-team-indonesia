@@ -212,3 +212,38 @@ body[data-page="branches"] .page-hero{
 @media(prefers-reduced-motion:reduce){
   .gallery-event-image img.gallery-slideshow-layer{transition:none}
 }
+
+/* BMW TEAM INDONESIA — PRESTASI ARCHIVE */
+.achievement-archive-hero,.achievement-detail-hero{background:linear-gradient(105deg,rgba(10,14,22,.96),rgba(126,12,39,.86)),url('../images/bmw-indo-1.jpg') center 42%/cover}
+.achievement-archive-section,.achievement-detail-section{background:#f6f4ef}
+.achievement-archive-heading,.achievement-section-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid #ded8ce}
+.achievement-archive-heading h2,.achievement-section-heading h2{font:900 clamp(30px,4vw,43px)/1 'Barlow Condensed',sans-serif;margin:0;letter-spacing:.3px}
+.achievement-archive-heading>div:first-child>p:last-child,.achievement-section-heading>div>p:last-child{color:#737985;font-size:13px;line-height:1.7;margin:10px 0 0;max-width:650px}
+.achievement-archive-total{display:flex;align-items:center;gap:11px;color:#707681}
+.achievement-archive-total strong{font:900 42px/.9 'Barlow Condensed',sans-serif;color:#c8102e}
+.achievement-archive-total span{max-width:90px;font-size:9px;line-height:1.45;font-weight:900;letter-spacing:1px}
+.achievement-event-card{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);background:#fff;border:1px solid #e5e1da;box-shadow:0 15px 40px rgba(20,25,34,.07);transition:transform .25s,box-shadow .25s}
+.achievement-event-card:hover{transform:translateY(-3px);box-shadow:0 20px 48px rgba(20,25,34,.12)}
+.achievement-event-image{position:relative;min-height:300px;overflow:hidden;background:#151e2d}
+.achievement-event-image img{width:100%;height:100%;min-height:300px;object-fit:cover;object-position:center}
+.achievement-event-tag{position:absolute;left:20px;bottom:20px;background:#c8a75e;color:#11151d;padding:9px 12px;font-size:9px;font-weight:900;letter-spacing:1.3px}
+.achievement-event-info{padding:clamp(24px,4vw,44px);display:flex;flex-direction:column;justify-content:center}
+.achievement-event-info h3{font:900 clamp(30px,4vw,44px)/.98 'Barlow Condensed',sans-serif;margin:10px 0 14px;letter-spacing:.3px}
+.achievement-event-desc{color:#737985;font-size:13px;line-height:1.7}
+.achievement-event-meta{display:flex;justify-content:space-between;gap:12px;margin-top:25px;padding-top:16px;border-top:1px solid #e5e1da;font-size:9px;font-weight:900;letter-spacing:1px;color:#991329}
+.achievement-archive-note{display:flex;align-items:center;gap:14px;margin-top:26px;color:#737985;font-size:12px;line-height:1.7}
+.achievement-archive-note span{width:34px;height:2px;background:#c8a75e;flex-shrink:0}
+.achievement-detail-subtitle{font:800 clamp(18px,2.7vw,27px)/1.1 'Barlow Condensed',sans-serif!important;letter-spacing:3px;color:#f0d18a!important;margin:18px 0 8px!important}
+.achievement-index{font-size:9px;font-weight:900;letter-spacing:1.5px;color:#991329;white-space:nowrap}
+.achievement-empty{display:flex;gap:20px;align-items:flex-start;background:#fff;border:1px solid #e5e1da;padding:24px;margin:0 0 44px}
+.achievement-empty-mark{font:900 32px/1 'Barlow Condensed',sans-serif;color:#c8a75e}
+.achievement-empty strong{font-size:12px;letter-spacing:1px}
+.achievement-empty p,.achievement-medal-card p{font-size:12px;line-height:1.7;color:#737985;margin:8px 0 0}
+.achievement-medal-heading{margin-top:10px}
+.achievement-medal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.achievement-medal-card{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid #e5e1da;padding:22px;min-height:145px}
+.medal-symbol{font:900 30px/1 'Barlow Condensed',sans-serif;color:#c8a75e}
+.achievement-medal-card strong{font:900 20px/1 'Barlow Condensed',sans-serif;letter-spacing:1px}
+.medal-silver .medal-symbol{color:#8d969f}.medal-bronze .medal-symbol{color:#ad7958}
+.achievement-back-link{margin:30px 0 0;font-size:10px;font-weight:900;letter-spacing:1px;color:#991329}
+@media(max-width:760px){.achievement-event-card{grid-template-columns:1fr}.achievement-event-image,.achievement-event-image img{min-height:230px}.achievement-archive-heading,.achievement-section-heading{align-items:center}.achievement-medal-grid{grid-template-columns:1fr}.achievement-empty{padding:18px;gap:14px}.achievement-event-meta{font-size:8px}.achievement-detail-subtitle{letter-spacing:2px}}
