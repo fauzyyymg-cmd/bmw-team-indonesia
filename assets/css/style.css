@@ -2273,3 +2273,17 @@ body[data-page="news-piala-cekak"] .news-detail-logo img{max-width:min(100%,420p
   .sequential-divider{width:90px}
   .sequential-loading span{width:100%}
 }
+
+
+/* VIDEO SPLASH — ROOT MP4 */
+.video-splash{background:#000!important;background-image:none!important;display:flex;align-items:center;justify-content:center;padding:24px 18px}
+.video-splash-content{width:min(100%,520px);max-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(12px,2.4vh,22px)}
+.video-splash-movie{display:block;width:auto;height:min(64vh,680px);max-width:min(88vw,430px);aspect-ratio:9/16;object-fit:contain;background:#000;border:0;outline:0}
+.video-splash-slogans{text-align:center;width:100%;padding:0 8px}
+.video-splash-slogans p{margin:0;text-transform:uppercase;font-family:Manrope,Arial,sans-serif;letter-spacing:clamp(1px,.55vw,2.5px)}
+.video-splash-main{font-size:clamp(15px,3.8vw,22px);line-height:1.2;font-weight:900;color:#d8b76e}
+.video-splash-second{margin-top:5px!important;font-size:clamp(13px,3.2vw,18px);line-height:1.25;font-weight:800;color:#fff}
+.video-splash-road{margin-top:8px!important;font-size:clamp(10px,2.5vw,13px);line-height:1.25;font-weight:700;letter-spacing:clamp(1px,.45vw,2px)!important;color:rgba(255,255,255,.82)}
+.video-splash .splash-skip{z-index:5}
+@media(max-height:700px){.video-splash-content{gap:9px}.video-splash-movie{height:58vh}.video-splash-road{margin-top:5px!important}}
+@media(prefers-reduced-motion:reduce){.video-splash{display:none!important}}
