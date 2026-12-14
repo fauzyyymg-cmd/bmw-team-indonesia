@@ -1917,3 +1917,16 @@ body[data-page="achievements"] .achievement-total-row>b{
  .site-footer .footer-grid>div:nth-child(2){grid-column:1}
  .site-footer .footer-grid>div:nth-child(3){grid-column:2}
 }
+
+
+/* FOOTER BRAND SLOGAN — THREE TIGHT, BOLD LINES */
+.site-footer .footer-grid>div:first-child .brand{margin-bottom:0}
+.site-footer .footer-grid>div:first-child .footer-copy{
+  margin:4px 0 0!important;
+  padding:0!important;
+  color:#fff!important;
+  font-size:11px!important;
+  font-weight:900!important;
+  line-height:1.15!important;
+  letter-spacing:.45px!important;
+}
