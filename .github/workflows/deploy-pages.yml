@@ -25,6 +25,8 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      - name: Refresh shared stylesheet cache in all pages
+        run: find . -type f -name '*.html' -exec sed -i 's|assets/css/style.css?v=[^" ]*|assets/css/style.css?v=bmw-footer-columns-all-pages-20261214-v1|g' {} +
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
