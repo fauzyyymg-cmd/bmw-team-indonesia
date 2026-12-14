@@ -31,6 +31,31 @@
     body[data-page="team"] .team-period strong{font-family:"Barlow Condensed",sans-serif;font-size:21px;letter-spacing:.04em}
     body[data-page="team"] .team-period span{color:#e7d7b4;font-size:12px;text-align:right}
     @media(max-width:650px){body[data-page="team"] .team-groups{grid-template-columns:1fr}body[data-page="team"] .team-group{min-height:0;padding:20px}body[data-page="team"] .team-period{align-items:flex-start;flex-direction:column;gap:5px}body[data-page="team"] .team-period span{text-align:left}}
+    body[data-page="team"] .branch-tree{margin:42px 0 30px;position:relative}
+    body[data-page="team"] .branch-tree-heading{text-align:center;margin-bottom:24px}
+    body[data-page="team"] .branch-tree-heading h3{margin:0;color:#b5122a;font:800 clamp(27px,4vw,38px)/1 "Barlow Condensed",sans-serif}
+    body[data-page="team"] .branch-tree-heading p{margin:9px auto 0;color:#716b70;font-size:12px;line-height:1.7}
+    body[data-page="team"] .branch-tree-root{position:relative;width:min(100%,520px);margin:0 auto 48px;padding:23px 20px;text-align:center;color:#fff;background:linear-gradient(135deg,#a90f27,#cf243b);border:1px solid #c49a43;box-shadow:0 12px 28px rgba(181,18,42,.16)}
+    body[data-page="team"] .branch-tree-root:after{content:"";position:absolute;left:50%;top:100%;height:49px;border-left:2px solid #c49a43}
+    body[data-page="team"] .branch-tree-root small{display:block;color:#f0dba9;font-size:9px;font-weight:900;letter-spacing:.18em}
+    body[data-page="team"] .branch-tree-root h3{margin:8px 0 9px;color:#fff;font:900 clamp(25px,4vw,34px)/1 "Barlow Condensed",sans-serif}
+    body[data-page="team"] .branch-tree-root p{margin:0;color:#fff;font-size:10px;line-height:1.7}
+    body[data-page="team"] .branch-tree-grid{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 17px;padding-top:18px}
+    body[data-page="team"] .branch-tree-grid:before{content:"";position:absolute;top:0;left:16.66%;right:16.66%;border-top:2px solid #c49a43}
+    body[data-page="team"] .branch-tree-card{position:relative;min-width:0;padding:20px 16px 17px;border:1px solid #e8d7b0;background:linear-gradient(160deg,#fff 0%,#fffafa 100%);box-shadow:0 9px 22px rgba(36,25,25,.055);text-align:center}
+    body[data-page="team"] .branch-tree-card:before{content:"";position:absolute;left:50%;bottom:100%;height:20px;border-left:2px solid #c49a43}
+    body[data-page="team"] .branch-tree-card:after{content:"";position:absolute;inset:5px;border:1px solid rgba(196,154,67,.18);pointer-events:none}
+    body[data-page="team"] .branch-tree-card .branch-level{display:block;color:#a17b32;font-size:9px;font-weight:900;letter-spacing:.14em}
+    body[data-page="team"] .branch-tree-card h4{margin:8px 0 13px;color:#a9152b;font:900 clamp(19px,2.5vw,25px)/1 "Barlow Condensed",sans-serif}
+    body[data-page="team"] .branch-tree-role{padding:10px 8px;background:#a9152b;color:#fff;font-size:9px;font-weight:900;letter-spacing:.08em}
+    body[data-page="team"] .branch-tree-person{margin:8px 0 0;color:#625d62;font-size:11px;font-weight:700}
+    body[data-page="team"] .branch-tree-sub{margin:15px 0 0;padding-top:11px;border-top:1px solid #eadfc8;text-align:left}
+    body[data-page="team"] .branch-tree-sub b{display:block;margin-bottom:7px;color:#98732b;font-size:8px;letter-spacing:.13em}
+    body[data-page="team"] .branch-tree-sub span{display:block;padding:5px 0;color:#4f4a50;font-size:10px;border-bottom:1px dashed #eee5d7}
+    body[data-page="team"] .branch-tree-sub span:last-child{border-bottom:0}
+    body[data-page="team"] .branch-tree-note{margin:20px auto 0;max-width:700px;color:#777078;font-size:10px;line-height:1.7;text-align:center}
+    @media(max-width:760px){body[data-page="team"] .branch-tree-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 12px}body[data-page="team"] .branch-tree-grid:before{left:25%;right:25%}}
+    @media(max-width:520px){body[data-page="team"] .branch-tree-root{padding:20px 13px;margin-bottom:45px}body[data-page="team"] .branch-tree-grid{grid-template-columns:1fr;gap:27px;padding-top:14px}body[data-page="team"] .branch-tree-grid:before{display:none}body[data-page="team"] .branch-tree-card{padding:18px 15px}body[data-page="team"] .branch-tree-card:before{height:15px}body[data-page="team"] .branch-tree-card h4{font-size:23px}}
   </style>
 </head>
 <body data-page="team">
@@ -59,26 +84,65 @@
           </div>
           <p>Memegang keempat peran kepemimpinan BMW TEAM INDONESIA.</p>
         </article>
+        <section class="branch-tree" aria-labelledby="branchTreeTitle">
+          <div class="branch-tree-heading">
+            <h3 id="branchTreeTitle">HIERARKI KEPENGURUSAN CABANG</h3>
+            <p>Hubungan kepemimpinan nasional dengan ketua cabang wilayah dan subcabang.</p>
+          </div>
+          <div class="branch-tree-root">
+            <small>PIMPINAN NASIONAL BMW TEAM INDONESIA</small>
+            <h3>M FAISAL ALFAYADL</h3>
+            <p>FOUNDER • MANAGER • HEAD COACH • KETUA</p>
+          </div>
+          <div class="branch-tree-grid">
+            <article class="branch-tree-card">
+              <span class="branch-level">CABANG 01</span><h4>JAWA BARAT</h4>
+              <div class="branch-tree-role">KETUA CABANG</div><p class="branch-tree-person">Nama menunggu konfirmasi</p>
+              <div class="branch-tree-sub"><b>SUBCABANG</b><span>Cimahi — Ketua menunggu konfirmasi</span><span>Purwakarta — Ketua menunggu konfirmasi</span></div>
+            </article>
+            <article class="branch-tree-card">
+              <span class="branch-level">CABANG 02</span><h4>SUMATERA UTARA</h4>
+              <div class="branch-tree-role">KETUA CABANG</div><p class="branch-tree-person">Nama menunggu konfirmasi</p>
+              <div class="branch-tree-sub"><b>SUBCABANG</b><span>Belum ada data subcabang</span></div>
+            </article>
+            <article class="branch-tree-card">
+              <span class="branch-level">CABANG 03</span><h4>BANGKA BELITUNG</h4>
+              <div class="branch-tree-role">KETUA CABANG</div><p class="branch-tree-person">Nama menunggu konfirmasi</p>
+              <div class="branch-tree-sub"><b>SUBCABANG</b><span>Bangka Tengah — Ketua menunggu konfirmasi</span><span>Bangka Barat — Ketua menunggu konfirmasi</span><span>Pangkalpinang — Ketua menunggu konfirmasi</span></div>
+            </article>
+            <article class="branch-tree-card">
+              <span class="branch-level">CABANG 04</span><h4>JAKARTA TIMUR</h4>
+              <div class="branch-tree-role">KETUA CABANG</div><p class="branch-tree-person">Nama menunggu konfirmasi</p>
+              <div class="branch-tree-sub"><b>SUBCABANG</b><span>Belum ada data subcabang</span></div>
+            </article>
+            <article class="branch-tree-card">
+              <span class="branch-level">CABANG 05</span><h4>SULAWESI SELATAN</h4>
+              <div class="branch-tree-role">KETUA CABANG</div><p class="branch-tree-person">Nama menunggu konfirmasi</p>
+              <div class="branch-tree-sub"><b>SUBCABANG</b><span>Belum ada data subcabang</span></div>
+            </article>
+          </div>
+          <p class="branch-tree-note">Nama ketua cabang dan ketua subcabang akan ditampilkan setelah dikonfirmasi. Daftar wilayah mengikuti halaman Cabang BMW TEAM INDONESIA.</p>
+        </section>
         <div class="team-groups">
           <article class="team-group">
-            <h3>PENGURUS INTI</h3>
-            <p>Bagian ini memuat fungsi administrasi dan pengelolaan organisasi. Penanggung jawab lain hanya akan dicantumkan jika memang ada dalam susunan resmi.</p>
-            <span class="team-pending">Susunan menunggu pengesahan</span>
+            <h3>PENGURUS INTI PUSAT</h3>
+            <p>Unsur administrasi dan pengelolaan organisasi tingkat nasional. Nama personel dicantumkan setelah susunan resmi disetujui.</p>
+            <span class="team-pending">Menunggu konfirmasi</span>
           </article>
           <article class="team-group">
-            <h3>PEMBINAAN &amp; PRESTASI</h3>
-            <p>Bagian pembinaan atlet dan teknis kepelatihan berada dalam koordinasi Head Coach. Personel pendukung akan dicantumkan setelah dikonfirmasi.</p>
-            <span class="team-pending">Susunan menunggu pengesahan</span>
+            <h3>PEMBINAAN &amp; PRESTASI PUSAT</h3>
+            <p>Koordinasi pembinaan atlet dan teknis kepelatihan di tingkat nasional.</p>
+            <span class="team-pending">Menunggu konfirmasi</span>
           </article>
           <article class="team-group">
-            <h3>ORGANISASI &amp; KELEMBAGAAN</h3>
-            <p>Memuat fungsi koordinasi organisasi dan hubungan kelembagaan sesuai kebutuhan dan susunan yang telah disetujui.</p>
-            <span class="team-pending">Susunan menunggu pengesahan</span>
+            <h3>ORGANISASI &amp; KELEMBAGAAN PUSAT</h3>
+            <p>Koordinasi organisasi dan hubungan kelembagaan sesuai susunan yang ditetapkan.</p>
+            <span class="team-pending">Menunggu konfirmasi</span>
           </article>
           <article class="team-group">
-            <h3>MEDIA &amp; OPERASIONAL</h3>
-            <p>Memuat fungsi media, dokumentasi, perlengkapan, dan operasional. Nama personel tidak akan ditampilkan sebelum dikonfirmasi.</p>
-            <span class="team-pending">Susunan menunggu pengesahan</span>
+            <h3>MEDIA &amp; OPERASIONAL PUSAT</h3>
+            <p>Fungsi media, dokumentasi, perlengkapan, dan operasional tingkat nasional.</p>
+            <span class="team-pending">Menunggu konfirmasi</span>
           </article>
         </div>
         <div class="team-period">
