@@ -1964,3 +1964,40 @@ body[data-page="contact"] .contact-social-link>svg{width:20px;height:20px;flex:0
 /* PIALA CEKAK 2026 — LOGO KEJUARAAN DIPERBESAR */
 body[data-page="news-piala-cekak"] .news-detail-logo img{max-width:min(100%,420px);max-height:250px}
 @media(max-width:600px){body[data-page="news-piala-cekak"] .news-detail-logo img{max-height:200px}}
+
+
+/* PREMIUM NAVIGATION MOTION — BMW TEAM INDONESIA */
+.site-header{transition:box-shadow .3s ease,background-color .3s ease}
+.site-header:has(.main-nav.open){box-shadow:0 16px 38px rgba(12,18,28,.14)}
+.main-nav>a,.nav-group>summary{position:relative;transition:color .25s ease,background-color .25s ease}
+.main-nav>a:not(.nav-contact):before,.nav-group>summary:before{content:"";position:absolute;left:0;right:100%;bottom:5px;height:2px;background:linear-gradient(90deg,var(--red),var(--gold));transition:right .32s var(--motion-ease)}
+.main-nav>a:hover:before,.main-nav>a.active:before,.nav-group:hover>summary:before,.nav-group[open]>summary:before,.nav-group[data-active="true"]>summary:before{right:0}
+.nav-group>summary:after{display:inline-block;transition:transform .28s ease,color .28s ease}
+.nav-group[open]>summary:after{transform:rotate(180deg);color:var(--gold)}
+.nav-submenu{opacity:0;visibility:hidden;transform:translateY(10px) scale(.98);transform-origin:top center;transition:opacity .22s ease,transform .28s var(--motion-ease),visibility .22s}
+.nav-group[open]>.nav-submenu{opacity:1;visibility:visible;transform:translateY(0) scale(1)}
+.nav-submenu a{position:relative;transition:background .2s ease,color .2s ease,padding-left .2s ease}
+.nav-submenu a:hover{padding-left:18px}
+.menu-toggle{position:relative;display:none;align-items:center;justify-content:center;gap:10px;min-width:48px;min-height:46px;padding:10px 13px;border:1px solid rgba(200,167,94,.8);border-radius:5px;background:linear-gradient(135deg,#c8102e,#971128);color:#fff;font:800 10px Manrope,Arial,sans-serif;letter-spacing:1.4px;box-shadow:0 5px 14px rgba(150,12,38,.18);transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+.menu-toggle:hover{transform:translateY(-2px);box-shadow:0 9px 20px rgba(150,12,38,.25)}
+.menu-toggle .menu-icon{width:20px;height:16px;display:inline-flex;flex-direction:column;justify-content:space-between}
+.menu-toggle .menu-icon i{height:2px;width:100%;display:block;border-radius:2px;background:#fff;transform-origin:center;transition:transform .28s ease,opacity .2s ease,width .25s ease}
+.menu-toggle .menu-icon i:nth-child(2){width:72%;margin-left:auto}
+.menu-toggle[aria-expanded="true"] .menu-icon i:first-child{transform:translateY(7px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] .menu-icon i:nth-child(2){opacity:0;width:0}
+.menu-toggle[aria-expanded="true"] .menu-icon i:last-child{transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:650px){
+ .nav-wrap{position:relative;row-gap:8px}
+ .menu-toggle{display:inline-flex}
+ .main-nav{display:flex;flex-direction:column;align-items:stretch;gap:0;width:100%;max-height:0;overflow:hidden;opacity:0;visibility:hidden;transform:translateY(-8px);padding:0;margin:0;border-top:0 solid transparent;transition:max-height .42s var(--motion-ease),opacity .25s ease,transform .3s ease,padding .3s ease,visibility .3s}
+ .main-nav.open{max-height:min(72vh,560px);overflow-y:auto;opacity:1;visibility:visible;transform:translateY(0);padding:9px 0 12px;border-top:1px solid rgba(200,167,94,.42)}
+ .main-nav>a,.nav-group>summary{padding:13px 12px!important;border-bottom:1px solid rgba(17,21,29,.08);border-radius:3px}
+ .main-nav>a:hover,.main-nav>a.active,.nav-group[open]>summary{background:linear-gradient(90deg,rgba(200,16,46,.08),rgba(200,167,94,.08))}
+ .main-nav>a:before,.nav-group>summary:before{display:none}
+ .nav-contact{margin-top:9px;border:1px solid rgba(200,167,94,.75)!important;text-align:center}
+ .nav-group{width:100%}
+ .nav-submenu{display:grid;gap:3px;max-height:0;overflow:hidden;opacity:0;visibility:hidden;transform:translateY(-5px);padding:0 0 0 12px!important;background:#faf8f3!important;transition:max-height .32s ease,opacity .22s ease,transform .25s ease,padding .25s ease}
+ .nav-group[open]>.nav-submenu{max-height:240px;opacity:1;visibility:visible;transform:translateY(0);padding:5px 0 8px 12px!important}
+ .nav-submenu a{border-left:2px solid rgba(200,167,94,.6);padding:10px 12px!important}
+}
+@media(prefers-reduced-motion:reduce){.main-nav,.nav-submenu,.menu-toggle,.menu-toggle .menu-icon i,.nav-group>summary:after{transition:none!important}}
