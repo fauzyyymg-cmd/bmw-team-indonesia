@@ -1930,3 +1930,9 @@ body[data-page="achievements"] .achievement-total-row>b{
   line-height:1.15!important;
   letter-spacing:.45px!important;
 }
+
+
+/* FOOTER COPYRIGHT EMPHASIS */
+.site-footer .footer-bottom>span:first-child{
+  font-weight:800!important;
+}
