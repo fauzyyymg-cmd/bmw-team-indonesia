@@ -1945,3 +1945,14 @@ body[data-page="achievements"] .achievement-total-row>b{
 
 /* FOOTER SLOGAN — THIRD LINE REGULAR WEIGHT */
 .site-footer .footer-grid>div:first-child>.footer-copy>span{font-size:9px!important;font-weight:400!important;letter-spacing:.35px!important}
+
+
+/* CONTACT PAGE — CLEAR, CLICKABLE SOCIAL PROFILE LINKS */
+body[data-page="contact"] .contact-social-links{display:grid;gap:9px;margin-top:12px}
+body[data-page="contact"] .contact-social-link{display:flex;align-items:center;gap:13px;min-height:62px;padding:11px 13px;border:1px solid #e5e1da;background:#fbfaf8;color:var(--ink);transition:background .2s ease,border-color .2s ease,transform .2s ease,box-shadow .2s ease}
+body[data-page="contact"] .contact-social-link:hover{background:#fff;border-color:var(--red);transform:translateY(-2px);box-shadow:0 8px 20px rgba(20,25,35,.09)}
+body[data-page="contact"] .contact-social-link>svg{width:27px;height:27px;flex:0 0 27px;fill:none;stroke:var(--red);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+body[data-page="contact"] .contact-social-link>span{display:grid;gap:3px;min-width:0}
+body[data-page="contact"] .contact-social-link small{font-size:9px;font-weight:900;letter-spacing:1.2px;color:var(--muted)}
+body[data-page="contact"] .contact-social-link strong{font-size:12px;font-weight:800;overflow-wrap:anywhere}
+body[data-page="contact"] .contact-social-link>em{font-style:normal;margin-left:auto;color:var(--red);font-size:19px;font-weight:900}
