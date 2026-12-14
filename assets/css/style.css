@@ -1509,3 +1509,61 @@ body[data-page="achievements"] .achievement-detail-hero .achievement-championshi
   line-height:1.2!important;
  }
 }
+
+
+/* CEKAK 2026 — SUSUNAN TIM TANPA KOTAK, HANYA GARIS PEMISAH */
+body[data-page="achievements"] .achievement-roster-grid{
+ display:grid!important;
+ grid-template-columns:minmax(0,1fr)!important;
+ gap:0!important;
+ margin:0 0 44px!important;
+}
+body[data-page="achievements"] .achievement-roster-grid .achievement-role{
+ display:flex!important;
+ flex-direction:row!important;
+ align-items:center!important;
+ justify-content:space-between!important;
+ gap:20px!important;
+ min-width:0!important;
+ padding:14px 4px!important;
+ background:transparent!important;
+ border:0!important;
+ border-bottom:1px solid #dedbd4!important;
+ border-radius:0!important;
+ box-shadow:none!important;
+}
+body[data-page="achievements"] .achievement-roster-grid .achievement-role strong{
+ order:1!important;
+ flex:1 1 auto!important;
+ min-width:0!important;
+ font-size:13px!important;
+ line-height:1.35!important;
+ font-weight:800!important;
+ color:#202b3d!important;
+ text-align:left!important;
+}
+body[data-page="achievements"] .achievement-roster-grid .achievement-role span{
+ order:2!important;
+ flex:0 0 auto!important;
+ margin:0!important;
+ font-size:10px!important;
+ line-height:1.3!important;
+ font-weight:900!important;
+ letter-spacing:.8px!important;
+ color:#8b6d31!important;
+ text-align:right!important;
+ white-space:nowrap!important;
+}
+@media(max-width:520px){
+ body[data-page="achievements"] .achievement-roster-grid .achievement-role{
+  gap:10px!important;
+  padding:13px 2px!important;
+ }
+ body[data-page="achievements"] .achievement-roster-grid .achievement-role strong{
+  font-size:11px!important;
+ }
+ body[data-page="achievements"] .achievement-roster-grid .achievement-role span{
+  font-size:9px!important;
+  letter-spacing:.4px!important;
+ }
+}
