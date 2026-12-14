@@ -32,6 +32,31 @@
     body[data-page="team"] .team-panel-empty p{margin:5px 0 0;color:#716b70;font-size:12px;line-height:1.6}
     @keyframes teamPanelIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
     @media(max-width:520px){body[data-page="team"] .team-submenu{gap:5px;padding:5px;margin:26px auto 22px}body[data-page="team"] .team-submenu-btn{min-height:54px;padding:9px 6px;font-size:10px}body[data-page="team"] .team-panel-empty{margin:20px 8px 0;padding:17px;gap:12px}body[data-page="team"] .team-panel-mark{flex-basis:50px;height:50px}}
+
+    body[data-page="team"] .central-tree{max-width:1000px;margin:32px auto 24px}
+    body[data-page="team"] .central-root{position:relative;max-width:460px;margin:0 auto 48px;padding:23px 18px;text-align:center;color:#fff;background:linear-gradient(135deg,#a90f27,#cf243b);border:1px solid #c49a43;box-shadow:0 12px 28px rgba(181,18,42,.16)}
+    body[data-page="team"] .central-root:after{content:"";position:absolute;left:50%;top:100%;height:48px;border-left:2px solid #c49a43}
+    body[data-page="team"] .central-root small{display:block;color:#f0dba9;font-size:9px;font-weight:900;letter-spacing:.18em}
+    body[data-page="team"] .central-root h4{margin:8px 0 0;color:#fff;font:900 clamp(25px,4vw,34px)/1 "Barlow Condensed",sans-serif}
+    body[data-page="team"] .central-leads{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:650px;margin:0 auto 44px;padding-top:18px}
+    body[data-page="team"] .central-leads:before{content:"";position:absolute;top:0;left:25%;right:25%;border-top:2px solid #c49a43}
+    body[data-page="team"] .central-lead{position:relative;padding:17px 12px;text-align:center;color:#fff;background:#a9152b;border:1px solid #c49a43;box-shadow:0 8px 20px rgba(36,25,25,.07)}
+    body[data-page="team"] .central-lead:before{content:"";position:absolute;left:50%;bottom:100%;height:18px;border-left:2px solid #c49a43}
+    body[data-page="team"] .central-lead strong{display:block;font:900 22px/1.1 "Barlow Condensed",sans-serif}
+    body[data-page="team"] .central-lead small{display:block;margin-top:6px;color:#f4dfb1;font-size:9px;font-weight:800;letter-spacing:.1em}
+    body[data-page="team"] .central-coordination{position:relative;margin:0 auto 28px;padding-top:20px}
+    body[data-page="team"] .central-coordination:before{content:"";position:absolute;left:50%;bottom:100%;height:22px;border-left:2px solid #c49a43}
+    body[data-page="team"] .central-coordination-title{width:max-content;max-width:100%;margin:0 auto 18px;padding:9px 18px;border:1px solid #c49a43;background:#fff8ed;color:#94172a;font-size:10px;font-weight:900;letter-spacing:.13em;text-align:center}
+    body[data-page="team"] .central-units{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+    body[data-page="team"] .central-unit{position:relative;min-width:0;padding:17px 13px 15px;border:1px solid #e8d7b0;background:linear-gradient(160deg,#fff 0%,#fffafa 100%);box-shadow:0 8px 20px rgba(36,25,25,.05);text-align:center}
+    body[data-page="team"] .central-unit:before{content:"";position:absolute;left:50%;bottom:100%;height:20px;border-left:2px solid #c49a43}
+    body[data-page="team"] .central-unit h4{margin:0 0 10px;color:#a9152b;font:900 19px/1.05 "Barlow Condensed",sans-serif}
+    body[data-page="team"] .central-unit p{margin:5px 0 0;color:#625d62;font-size:10px;font-weight:700;line-height:1.5}
+    body[data-page="team"] .central-unit .central-unit-tag{display:block;margin-bottom:7px;color:#a17b32;font-size:8px;font-weight:900;letter-spacing:.13em}
+    body[data-page="team"] .central-unit-feature{background:linear-gradient(160deg,#fffaf0,#f7edda);border-color:#d8bd80}
+    body[data-page="team"] .central-note{margin:22px auto 0;max-width:760px;color:#777078;font-size:10px;line-height:1.7;text-align:center}
+    @media(max-width:760px){body[data-page="team"] .central-units{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px}body[data-page="team"] .central-leads{gap:12px}}
+    @media(max-width:420px){body[data-page="team"] .central-lead strong{font-size:19px}body[data-page="team"] .central-unit{padding:14px 8px}body[data-page="team"] .central-unit h4{font-size:17px}}
     body[data-page="team"] .branch-tree{margin:42px 0 30px;position:relative}
     body[data-page="team"] .branch-tree-heading{text-align:center;margin-bottom:24px}
     body[data-page="team"] .branch-tree-heading h3{margin:0;color:#b5122a;font:800 clamp(27px,4vw,38px)/1 "Barlow Condensed",sans-serif}
@@ -84,11 +109,28 @@
           <div class="team-panel-heading">
             <span>BMW TEAM INDONESIA</span>
             <h3>KEPENGURUSAN PUSAT</h3>
-            <p>Susunan pengurus pusat akan ditampilkan berdasarkan struktur resmi yang telah disetujui.</p>
+            <p>Bagan pohon kepengurusan pusat dan unsur pendukung organisasi BMW TEAM INDONESIA.</p>
           </div>
-          <div class="team-panel-empty">
-            <span class="team-panel-mark">BMW</span>
-            <div><strong>Susunan pengurus pusat</strong><p>Data nama, jabatan, dan masa bakti menunggu konfirmasi resmi.</p></div>
+          <div class="central-tree" aria-label="Bagan pohon kepengurusan pusat">
+            <div class="central-root"><small>PIMPINAN TERTINGGI</small><h4>KETUA UMUM</h4><p>Nama menunggu konfirmasi resmi</p></div>
+            <div class="central-leads">
+              <article class="central-lead"><strong>KETUA HARIAN 1</strong><small>NAMA MENUNGGU KONFIRMASI</small></article>
+              <article class="central-lead"><strong>KETUA HARIAN 2</strong><small>NAMA MENUNGGU KONFIRMASI</small></article>
+            </div>
+            <div class="central-coordination">
+              <div class="central-coordination-title">KOORDINASI KETUA HARIAN</div>
+              <div class="central-units">
+                <article class="central-unit"><span class="central-unit-tag">ADMINISTRASI</span><h4>SEKRETARIAT</h4><p>Sekretaris</p><p>Wakil Sekretaris</p></article>
+                <article class="central-unit"><span class="central-unit-tag">KEUANGAN</span><h4>BENDAHARA</h4><p>Bendahara</p><p>Wakil Bendahara</p></article>
+                <article class="central-unit"><span class="central-unit-tag">BIDANG ORGANISASI</span><h4>ORGANISASI &amp; KELEMBAGAAN</h4><p>Nama pengurus menunggu konfirmasi</p></article>
+                <article class="central-unit central-unit-feature"><span class="central-unit-tag">BIDANG PEMBINAAN</span><h4>PEMBINAAN &amp; PRESTASI</h4><p>Head Coach</p><p>Sport Terapis</p></article>
+                <article class="central-unit"><span class="central-unit-tag">BIDANG KOMPETISI</span><h4>KOMPETISI</h4><p>Nama pengurus menunggu konfirmasi</p></article>
+                <article class="central-unit"><span class="central-unit-tag">BIDANG KOMUNIKASI</span><h4>HUMAS &amp; MEDIA</h4><p>Nama pengurus menunggu konfirmasi</p></article>
+                <article class="central-unit"><span class="central-unit-tag">BIDANG OPERASIONAL</span><h4>PERLENGKAPAN</h4><p>Nama pengurus menunggu konfirmasi</p></article>
+                <article class="central-unit"><span class="central-unit-tag">BIDANG TATA KELOLA</span><h4>HUKUM &amp; DISIPLIN</h4><p>Nama pengurus menunggu konfirmasi</p></article>
+              </div>
+            </div>
+            <p class="central-note">Bagan ini merupakan rancangan susunan. Penetapan nama, personel, dan pembagian kewenangan mengikuti keputusan resmi BMW TEAM INDONESIA.</p>
           </div>
         </section>
         <section class="team-tab-panel" id="team-panel-cabang" data-team-panel="cabang" hidden>
