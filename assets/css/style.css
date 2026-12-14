@@ -1290,3 +1290,63 @@ body[data-page="branches"] .page-hero{
  .athlete-v1-page .athlete-v1-championship-info h2{font-size:clamp(15px,4.1vw,19px)!important;line-height:1.08!important}
  .athlete-v1-page .athlete-v1-generation{font-size:9px!important;letter-spacing:.2px!important;padding-top:6px!important}
 }
+
+
+/* PRESTASI PIALA CEKAK 2026 — HEADER IDENTITAS KEJUARAAN 4:3 */
+.achievement-detail-hero .achievement-championship-panel{
+ display:flex!important;flex-direction:row!important;align-items:center!important;
+ justify-content:flex-start!important;gap:clamp(14px,3vw,28px)!important;
+ width:100%!important;max-width:850px!important;margin:22px 0 18px!important;
+ padding:clamp(14px,2.5vw,24px)!important;
+ border:1px solid rgba(224,194,126,.8)!important;border-left:3px solid #c8a75e!important;
+ border-radius:12px!important;background:linear-gradient(112deg,#fffdf8 0%,#f4eedf 100%)!important;
+ box-shadow:0 7px 20px rgba(0,0,0,.18)!important;
+}
+.achievement-detail-hero .achievement-championship-logo{
+ flex:0 0 38%!important;width:38%!important;max-width:260px!important;
+ aspect-ratio:4/3!important;min-width:0!important;overflow:hidden!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ padding:7px!important;border:1px solid #c5a35d!important;border-radius:10px!important;
+ background:#fff!important;box-shadow:inset 0 0 0 3px rgba(197,163,93,.13)!important;
+}
+.achievement-detail-hero .achievement-championship-logo img{
+ display:block!important;width:100%!important;height:100%!important;max-width:none!important;
+ object-fit:contain!important;object-position:center!important;margin:0!important;padding:0!important;
+ border:0!important;border-radius:4px!important;background:transparent!important;box-shadow:none!important;
+}
+.achievement-detail-hero .achievement-championship-info{
+ flex:1 1 0!important;min-width:0!important;width:auto!important;
+ display:flex!important;flex-direction:column!important;align-items:flex-start!important;
+ justify-content:center!important;gap:clamp(5px,1vw,10px)!important;
+}
+.achievement-detail-hero .achievement-championship-year{
+ margin:0!important;color:#192b45!important;font-family:'Barlow Condensed',sans-serif!important;
+ font-size:clamp(30px,5vw,54px)!important;font-weight:900!important;line-height:.95!important;
+}
+.achievement-detail-hero .achievement-championship-info h1{
+ margin:0!important;max-width:none!important;color:#192b45!important;
+ font-family:'Barlow Condensed',sans-serif!important;font-size:clamp(17px,2.4vw,29px)!important;
+ font-weight:900!important;letter-spacing:.2px!important;line-height:1.05!important;
+ text-align:left!important;overflow-wrap:anywhere!important;
+}
+.achievement-detail-hero .achievement-championship-generation{
+ margin:3px 0 0!important;padding-top:8px!important;width:100%!important;
+ border-top:1px solid rgba(184,149,80,.55)!important;color:#8b6b31!important;
+ font-family:'Manrope',sans-serif!important;font-size:clamp(10px,1.4vw,14px)!important;
+ font-weight:900!important;letter-spacing:.55px!important;line-height:1.25!important;
+}
+.achievement-detail-hero .achievement-detail-intro{
+ max-width:650px!important;margin:0!important;color:#d5d7dc!important;
+ font-size:13px!important;line-height:1.8!important;
+}
+@media(max-width:600px){
+ .achievement-detail-hero .achievement-championship-panel{
+  gap:12px!important;margin:17px 0 15px!important;padding:12px!important;
+ }
+ .achievement-detail-hero .achievement-championship-logo{
+  flex-basis:40%!important;width:40%!important;max-width:none!important;padding:5px!important;
+ }
+ .achievement-detail-hero .achievement-championship-year{font-size:clamp(27px,8vw,38px)!important}
+ .achievement-detail-hero .achievement-championship-info h1{font-size:clamp(15px,4.1vw,19px)!important;line-height:1.08!important}
+ .achievement-detail-hero .achievement-championship-generation{font-size:9px!important;letter-spacing:.2px!important;padding-top:6px!important}
+}
