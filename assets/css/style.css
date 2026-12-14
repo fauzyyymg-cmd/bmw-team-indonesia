@@ -1078,3 +1078,47 @@ body[data-page="branches"] .page-hero{
  .athlete-v1-table td:nth-child(3){font-size:8px}
  .athlete-v1-table td:nth-child(4){min-width:92px;font-size:8px}
 }
+
+
+/* BMW V1 ROSTER HEADING — COMPACT, CLEAR TYPOGRAPHY */
+.athlete-v1-heading{
+ display:flex!important;align-items:center!important;justify-content:flex-start!important;
+ gap:18px!important;margin:0 0 22px!important;padding:18px 20px!important;
+ border:1px solid rgba(180,145,75,.38)!important;border-left:3px solid #b5122a!important;
+ border-radius:9px!important;background:linear-gradient(110deg,#fff 0%,#f8f6f0 100%)!important;
+ box-shadow:0 5px 16px rgba(25,37,56,.055)!important;
+}
+.athlete-v1-heading>img{
+ display:block!important;flex:0 0 104px!important;width:104px!important;height:104px!important;
+ max-width:104px!important;object-fit:contain!important;object-position:center!important;
+ margin:0!important;padding:5px!important;border:1px solid rgba(180,145,75,.42)!important;
+ border-radius:12px!important;background:#fff!important;
+}
+.athlete-v1-heading>div{
+ min-width:0!important;display:flex!important;flex-direction:column!important;
+ align-items:flex-start!important;justify-content:center!important;gap:4px!important;
+}
+.athlete-v1-heading .eyebrow{
+ margin:0!important;color:#9b7838!important;font-family:'Manrope',sans-serif!important;
+ font-size:10px!important;font-weight:900!important;letter-spacing:1.15px!important;
+ line-height:1.25!important;
+}
+.athlete-v1-heading h2{
+ margin:0!important;color:#192538!important;font-family:'Barlow Condensed',sans-serif!important;
+ font-size:clamp(25px,3.4vw,34px)!important;font-weight:900!important;
+ letter-spacing:.45px!important;line-height:.98!important;
+}
+.athlete-v1-heading span{
+ display:inline-flex!important;align-items:center!important;margin:3px 0 0!important;
+ padding:5px 9px!important;border-radius:4px!important;
+ background:#192538!important;color:#fff!important;
+ font-family:'Manrope',sans-serif!important;font-size:9px!important;
+ font-weight:800!important;letter-spacing:.85px!important;line-height:1!important;
+}
+@media(max-width:600px){
+ .athlete-v1-heading{gap:12px!important;margin-bottom:16px!important;padding:13px!important}
+ .athlete-v1-heading>img{flex-basis:82px!important;width:82px!important;height:82px!important;max-width:82px!important}
+ .athlete-v1-heading .eyebrow{font-size:8px!important;letter-spacing:.7px!important}
+ .athlete-v1-heading h2{font-size:25px!important;line-height:1!important}
+ .athlete-v1-heading span{font-size:8px!important;padding:5px 7px!important}
+}
