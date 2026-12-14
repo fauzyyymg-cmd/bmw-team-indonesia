@@ -77,6 +77,39 @@
   <div class="map-shell"><div class="map-shell-head"><strong>BMW TEAM INDONESIA <span style="color:var(--red)">/ NETWORK MAP</span></strong><span>INDONESIA • SEBARAN SEMENTARA</span></div><div id="branchMap" class="branch-map" role="application" aria-label="Peta persebaran sementara cabang BMW Team Indonesia"></div><div class="map-shell-foot"><span>Titik penanda menunjukkan perkiraan pusat wilayah dan dapat berubah setelah lokasi resmi dikonfirmasi.</span><span class="map-legend"><i class="map-dot"></i> CABANG SEMENTARA</span></div></div>
 </div>
 </div></section></main><div class="branch-modal" id="branchModal" hidden aria-hidden="true"><section class="branch-modal-panel" role="dialog" aria-modal="true" aria-labelledby="branchModalTitle"><button class="branch-modal-close" id="branchModalClose" type="button" aria-label="Tutup">&times;</button><div class="branch-modal-head"><div><p class="branch-modal-kicker">DAFTAR SUBCABANG</p><h2 class="branch-modal-title" id="branchModalTitle"></h2></div><img class="branch-modal-logo" id="branchModalLogo" alt="" hidden></div><div class="branch-modal-divider"></div><div class="branch-modal-list" id="branchModalList"></div></section></div><div id="site-footer"></div>
+<script>
+(function(){
+ const modal=document.getElementById('branchModal');
+ if(!modal)return;
+ const title=document.getElementById('branchModalTitle');
+ const logo=document.getElementById('branchModalLogo');
+ const list=document.getElementById('branchModalList');
+ const close=document.getElementById('branchModalClose');
+ let previous=null;
+ function openPanel(card){
+  previous=card;
+  const heading=card.querySelector('.branch-card-main h2');
+  title.textContent=heading?heading.innerText.replace(/\\s+/g,' ').trim():'CABANG';
+  const image=card.querySelector('.branch-card-watermark img');
+  if(image&&image.getAttribute('src')){logo.src=image.getAttribute('src');logo.alt='Logo '+title.textContent;logo.hidden=false;}
+  else{logo.removeAttribute('src');logo.alt='';logo.hidden=true;}
+  list.replaceChildren();
+  const names=Array.from(card.querySelectorAll('.branch-subbranches span')).map(el=>el.textContent.trim()).filter(Boolean);
+  if(names.length){names.forEach(name=>{const item=document.createElement('div');item.className='branch-modal-item';item.textContent=name;list.appendChild(item);});}
+  else{const empty=document.createElement('p');empty.className='branch-modal-empty';empty.textContent='BELUM ADA SUBCABANG';list.appendChild(empty);}
+  modal.hidden=false;modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';close.focus();
+ }
+ function closePanel(){modal.hidden=true;modal.setAttribute('aria-hidden','true');document.body.style.overflow='';if(previous)previous.focus();}
+ document.querySelectorAll('.branch-card').forEach(card=>{
+  card.setAttribute('role','button');card.setAttribute('tabindex','0');card.setAttribute('aria-haspopup','dialog');
+  card.addEventListener('click',()=>openPanel(card));
+  card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();openPanel(card);}});
+ });
+ close.addEventListener('click',closePanel);
+ modal.addEventListener('click',event=>{if(event.target===modal)closePanel();});
+ document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!modal.hidden)closePanel();});
+})();
+</script>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script>
