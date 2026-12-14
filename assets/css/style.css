@@ -1028,3 +1028,31 @@ body[data-page="branches"] .page-hero{
 .athlete-championship-copy>p{
   text-align:left!important;
 }
+
+
+/* FINAL FIX — FORCE ALL EVENT TEXT TO THE SAME LEFT EDGE */
+.athlete-team-card .athlete-championship-title{
+  align-items:center!important;
+  text-align:left!important;
+}
+.athlete-team-card .athlete-championship-copy{
+  display:block!important;
+  align-self:stretch!important;
+  width:100%!important;
+  min-width:0!important;
+  text-align:left!important;
+}
+.athlete-team-card .athlete-championship-copy .athlete-year,
+.athlete-team-card .athlete-championship-copy h2,
+.athlete-team-card .athlete-championship-copy p{
+  display:block!important;
+  width:100%!important;
+  max-width:none!important;
+  margin-left:0!important;
+  margin-right:0!important;
+  text-align:left!important;
+}
+.athlete-team-card .athlete-championship-copy h2{
+  margin-top:7px!important;
+  margin-bottom:5px!important;
+}
