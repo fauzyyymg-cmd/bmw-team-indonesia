@@ -1233,3 +1233,60 @@ body[data-page="branches"] .page-hero{
 @media(max-width:600px){
   .athlete-championship-logo-frame{width:100%!important;max-width:100%!important;padding:9px!important;border-radius:16px!important}
 }
+
+
+/* BMW TEAM INDONESIA V1 — CHAMPIONSHIP PANEL (ATLET-V1 ONLY) */
+.athlete-v1-page .athlete-v1-championship{
+ display:flex!important;flex-direction:row!important;align-items:center!important;
+ justify-content:flex-start!important;gap:clamp(14px,3vw,28px)!important;
+ padding:clamp(14px,2.5vw,24px)!important;
+ border:1px solid rgba(180,145,75,.48)!important;
+ border-left:3px solid #b89550!important;border-radius:12px!important;
+ background:linear-gradient(112deg,#fffdf8 0%,#f4eedf 100%)!important;
+ box-shadow:0 7px 20px rgba(25,37,56,.07)!important;
+}
+.athlete-v1-page .athlete-v1-championship-logo{
+ flex:0 0 38%!important;width:38%!important;max-width:260px!important;
+ aspect-ratio:4 / 3!important;min-width:0!important;overflow:hidden!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ padding:7px!important;border:1px solid #c5a35d!important;border-radius:10px!important;
+ background:#fff!important;box-shadow:inset 0 0 0 3px rgba(197,163,93,.13)!important;
+}
+.athlete-v1-page .athlete-v1-championship-logo img{
+ display:block!important;width:100%!important;height:100%!important;max-width:none!important;
+ object-fit:contain!important;object-position:center!important;margin:0!important;padding:0!important;
+ border:0!important;border-radius:4px!important;background:transparent!important;box-shadow:none!important;
+}
+.athlete-v1-page .athlete-v1-championship-info{
+ flex:1 1 0!important;min-width:0!important;width:auto!important;
+ display:flex!important;flex-direction:column!important;align-items:flex-start!important;
+ justify-content:center!important;gap:clamp(5px,1vw,10px)!important;
+}
+.athlete-v1-page .athlete-v1-year{
+ margin:0!important;color:#192b45!important;font-family:'Barlow Condensed',sans-serif!important;
+ font-size:clamp(30px,5vw,54px)!important;font-weight:900!important;line-height:.95!important;
+}
+.athlete-v1-page .athlete-v1-championship-info h2{
+ margin:0!important;color:#192b45!important;font-family:'Barlow Condensed',sans-serif!important;
+ font-size:clamp(17px,2.4vw,29px)!important;font-weight:900!important;
+ letter-spacing:.2px!important;line-height:1.05!important;text-align:left!important;
+ overflow-wrap:anywhere!important;
+}
+.athlete-v1-page .athlete-v1-generation{
+ margin:3px 0 0!important;padding-top:8px!important;width:100%!important;
+ border-top:1px solid rgba(184,149,80,.55)!important;color:#8b6b31!important;
+ font-family:'Manrope',sans-serif!important;font-size:clamp(10px,1.4vw,14px)!important;
+ font-weight:900!important;letter-spacing:.55px!important;line-height:1.25!important;
+ text-align:left!important;
+}
+@media(max-width:600px){
+ .athlete-v1-page .athlete-v1-championship{
+  gap:12px!important;padding:12px!important;margin-bottom:16px!important;
+ }
+ .athlete-v1-page .athlete-v1-championship-logo{
+  flex-basis:40%!important;width:40%!important;max-width:none!important;padding:5px!important;
+ }
+ .athlete-v1-page .athlete-v1-year{font-size:clamp(27px,8vw,38px)!important}
+ .athlete-v1-page .athlete-v1-championship-info h2{font-size:clamp(15px,4.1vw,19px)!important;line-height:1.08!important}
+ .athlete-v1-page .athlete-v1-generation{font-size:9px!important;letter-spacing:.2px!important;padding-top:6px!important}
+}
