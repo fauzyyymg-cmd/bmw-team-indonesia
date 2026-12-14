@@ -19,12 +19,12 @@
 .branch-status{font-size:8px;letter-spacing:1px;font-weight:900;padding:6px 9px;border:1px solid rgba(200,16,46,.25);color:var(--red);white-space:nowrap}
 .branch-card:nth-child(even) .branch-status{border-color:rgba(200,16,46,.25);color:var(--red)}
 .branch-card h2{font:900 clamp(25px,3vw,37px)/.98 'Barlow Condensed',sans-serif;letter-spacing:.2px;margin:20px 0 0;position:relative;z-index:1;max-width:95%}
-.branch-card-main{display:block;min-width:0;margin-top:16px;position:relative;z-index:1;min-height:0}
+.branch-card-main{display:block;min-width:0;margin-top:8px;position:relative;z-index:1;min-height:0}
 .branch-card-main h2{position:relative;z-index:2;margin:0;max-width:72%;min-width:0}
 .branch-card-watermark{position:absolute;right:-13px;top:50%;transform:translateY(-50%);width:145px;height:145px;overflow:hidden;display:grid;place-items:center;pointer-events:none;opacity:.14;z-index:1}
 .branch-card-watermark img{width:145%;height:145%;object-fit:contain;max-width:none;filter:none;transform:translateX(12%)}
-@media(max-width:760px){.branch-card-main{margin-top:14px;min-height:0}.branch-card-main h2{max-width:76%;font-size:clamp(21px,4vw,27px)}.branch-card-watermark{width:118px;height:118px;right:-10px}.branch-card-watermark img{width:145%;height:145%}}
-@media(max-width:520px){.branch-card-main{margin-top:12px;min-height:0}.branch-card-main h2{max-width:78%;font-size:clamp(18px,5vw,23px);line-height:.98}.branch-card:nth-child(1) .branch-card-main h2{font-size:22px}.branch-card-watermark{width:100px;height:100px;right:-9px}.branch-card-watermark img{width:145%;height:145%}}
+@media(max-width:760px){.branch-card-main{margin-top:7px;min-height:0}.branch-card-main h2{max-width:76%;font-size:clamp(21px,4vw,27px)}.branch-card-watermark{width:118px;height:118px;right:-10px}.branch-card-watermark img{width:145%;height:145%}}
+@media(max-width:520px){.branch-card-main{margin-top:6px;min-height:0}.branch-card-main h2{max-width:78%;font-size:clamp(18px,5vw,23px);line-height:.98}.branch-card:nth-child(1) .branch-card-main h2{font-size:22px}.branch-card-watermark{width:100px;height:100px;right:-9px}.branch-card-watermark img{width:145%;height:145%}}
 .branch-card-foot{display:flex;align-items:center;gap:9px;margin-top:auto;padding-top:12px;font-size:9px;font-weight:800;letter-spacing:1px;color:#777e89;position:relative;z-index:1}
 .branch-subbranches{position:relative;z-index:2;margin-top:3px;display:grid;grid-template-columns:repeat(2,max-content);justify-content:start;align-items:start;column-gap:16px;row-gap:3px;max-width:100%}.branch-subbranches-label{display:none}.branch-subbranches span{font-size:7px;font-weight:800;letter-spacing:.25px;line-height:1.35;color:#68707b;background:transparent;border:0;padding:0}
 .branch-card:nth-child(even) .branch-card-foot{color:#777e89}
