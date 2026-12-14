@@ -1122,3 +1122,29 @@ body[data-page="branches"] .page-hero{
  .athlete-v1-heading h2{font-size:25px!important;line-height:1!important}
  .athlete-v1-heading span{font-size:8px!important;padding:5px 7px!important}
 }
+
+
+/* V1 ROSTER — MINIMAL LIST, NO HEADER OR OUTER FRAME */
+.athlete-v1-table-wrap{
+ width:100%!important;overflow-x:auto!important;border:0!important;border-radius:0!important;
+ background:transparent!important;box-shadow:none!important;
+}
+.athlete-v1-table{width:100%!important;border:0!important;border-collapse:collapse!important;background:transparent!important}
+.athlete-v1-table thead{display:none!important}
+.athlete-v1-table tbody tr,
+.athlete-v1-table tbody tr:nth-child(even){
+ background:transparent!important;
+}
+.athlete-v1-table tbody td{
+ padding:13px 10px!important;background:transparent!important;
+ border:0!important;border-bottom:1px solid rgba(25,37,56,.13)!important;
+ color:#263449!important;
+}
+.athlete-v1-table tbody tr:last-child td{border-bottom:0!important}
+.athlete-v1-table td:first-child{color:#a77d35!important;font-weight:800!important}
+.athlete-v1-table td:nth-child(2){color:#192538!important;font-weight:900!important}
+.athlete-v1-table td:nth-child(3){color:#7f6638!important}
+.athlete-v1-table td:nth-child(4){color:#566174!important}
+@media(max-width:600px){
+ .athlete-v1-table td{padding:11px 5px!important}
+}
