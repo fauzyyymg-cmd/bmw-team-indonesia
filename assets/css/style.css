@@ -1905,3 +1905,15 @@ body[data-page="achievements"] .achievement-total-row>b{
  .site-footer .footer-grid>div:nth-child(2){grid-column:1}
  .site-footer .footer-grid>div:nth-child(3){grid-column:2}
 }
+
+/* FOOTER NAV: JELAJAHI LEFT, INFORMASI RIGHT ON ALL VIEWPORTS */
+.site-footer .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+.site-footer .footer-grid>div:first-child{grid-column:1/-1}
+.site-footer .footer-grid>div:nth-child(2){grid-column:1}
+.site-footer .footer-grid>div:nth-child(3){grid-column:2}
+@media(max-width:650px){
+ .site-footer .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px;row-gap:20px}
+ .site-footer .footer-grid>div:first-child{grid-column:1/-1}
+ .site-footer .footer-grid>div:nth-child(2){grid-column:1}
+ .site-footer .footer-grid>div:nth-child(3){grid-column:2}
+}
