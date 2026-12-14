@@ -2085,3 +2085,88 @@ body[data-page="news-piala-cekak"] .news-detail-logo img{max-width:min(100%,420p
 @keyframes splash-word-reveal{to{opacity:1;transform:translateY(0)}}
 @media(max-width:520px){.splash-center{width:78vw;height:78vw}.splash-wordmark{top:calc(100% + 9px)}.splash-indonesia{letter-spacing:6px}}
 @media(prefers-reduced-motion:reduce){.splash-orb,.splash-black-disc,.splash-lion,.splash-wordmark{animation:none!important}.splash-lion,.splash-wordmark{opacity:1;transform:none}.brand-splash{display:none}}
+
+
+/* ULTRA-PREMIUM CINEMATIC INTRO — OFFICIAL EMBLEM */
+.premium-splash{
+  isolation:isolate;
+  background:#030303!important;
+  background-image:radial-gradient(ellipse 42% 48% at 50% 43%,rgba(225,6,0,.19),transparent 75%)!important;
+}
+.premium-ambient{
+  position:absolute;width:min(88vw,520px);aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,rgba(225,6,0,.22) 0%,rgba(225,6,0,.07) 42%,transparent 72%);
+  pointer-events:none;animation:premiumGlow 3s ease-in-out infinite;
+}
+.premium-splash-content{
+  position:relative;z-index:2;width:min(92vw,620px);display:flex;flex-direction:column;
+  align-items:center;text-align:center;padding:20px 8px 12px;
+}
+.premium-logo-wrapper{
+  position:relative;width:clamp(142px,35vw,185px);height:clamp(142px,35vw,185px);
+  display:grid;place-items:center;margin:0 0 27px;
+}
+.premium-ring{position:absolute;border-radius:50%;pointer-events:none}
+.premium-ring-outer{
+  inset:-14px;border:2.5px solid transparent;border-top-color:#e10600;border-bottom-color:#fff;
+  animation:premiumSpin 2.6s linear infinite;
+}
+.premium-ring-inner{
+  inset:-6px;border:1.5px solid transparent;border-left-color:rgba(255,255,255,.48);
+  border-right-color:rgba(225,6,0,.7);animation:premiumSpinReverse 3.4s linear infinite;
+}
+.premium-splash-logo{
+  width:88%;height:88%;object-fit:contain;border-radius:50%;opacity:0;
+  filter:drop-shadow(0 0 25px rgba(225,6,0,.45));
+  animation:premiumLogoIn 1.1s cubic-bezier(.16,1,.3,1) .12s forwards;
+}
+.premium-brand-title{
+  margin:0;color:#fff;font:900 clamp(28px,6.4vw,43px)/1 'Barlow Condensed',sans-serif;
+  letter-spacing:clamp(2px,1vw,5px);text-shadow:0 4px 20px rgba(0,0,0,.8);
+  opacity:0;transform:translateY(15px);animation:premiumFadeUp .85s ease-out .6s forwards;
+}
+.premium-divider{
+  width:0;height:2px;margin:16px 0 17px;border-radius:2px;
+  background:linear-gradient(90deg,#e10600 0 50%,#fff 50%);animation:premiumExpand .8s ease-out 1.1s forwards;
+}
+.premium-motto-group{display:flex;flex-direction:column;align-items:center;gap:7px}
+.premium-motto{
+  margin:0;text-transform:uppercase;opacity:0;transform:translateY(12px);
+  font-family:Manrope,Arial,sans-serif;letter-spacing:clamp(1px,.65vw,3.5px);
+}
+.premium-motto-one{
+  color:rgba(255,255,255,.88);font-size:clamp(11px,2.6vw,14px);font-weight:700;
+  animation:premiumFadeUp .8s ease-out 1.4s forwards;
+}
+.premium-motto-two{
+  color:#ff302b;font-size:clamp(12px,2.8vw,15px);font-weight:800;
+  animation:premiumFadeUp .8s ease-out 1.8s forwards;
+}
+.premium-loading{
+  width:200px;max-width:58vw;height:3px;margin-top:34px;overflow:hidden;border-radius:99px;
+  background:rgba(255,255,255,.14);opacity:0;animation:premiumFadeOnly .5s ease 1.2s forwards;
+}
+.premium-loading span{
+  display:block;width:0;height:100%;background:linear-gradient(90deg,#e10600 0 50%,#fff 50%);
+  animation:premiumFill 3.6s ease-in-out .6s forwards;
+}
+@keyframes premiumSpin{to{transform:rotate(360deg)}}
+@keyframes premiumSpinReverse{to{transform:rotate(-360deg)}}
+@keyframes premiumGlow{0%,100%{transform:scale(.95);opacity:.7}50%{transform:scale(1.08);opacity:1}}
+@keyframes premiumLogoIn{0%{transform:scale(.78);opacity:0}100%{transform:scale(1);opacity:1}}
+@keyframes premiumFadeUp{to{opacity:1;transform:translateY(0)}}
+@keyframes premiumFadeOnly{to{opacity:1}}
+@keyframes premiumExpand{to{width:90px}}
+@keyframes premiumFill{to{width:100%}}
+@media(max-width:420px){
+  .premium-splash-content{padding-left:0;padding-right:0}
+  .premium-brand-title{letter-spacing:2px}
+  .premium-motto{letter-spacing:1px}
+  .premium-logo-wrapper{margin-bottom:24px}
+}
+@media(prefers-reduced-motion:reduce){
+  .premium-ambient,.premium-ring,.premium-splash-logo,.premium-brand-title,.premium-divider,
+  .premium-motto,.premium-loading,.premium-loading span{animation:none!important;opacity:1!important;transform:none!important}
+  .premium-divider{width:90px}
+  .premium-loading span{width:100%}
+}
