@@ -1959,3 +1959,8 @@ body[data-page="contact"] .contact-social-link>em{font-style:normal;margin-left:
 
 /* CONTACT PAGE — REDUCE SOCIAL ICON SIZE */
 body[data-page="contact"] .contact-social-link>svg{width:20px;height:20px;flex:0 0 20px}
+
+
+/* PIALA CEKAK 2026 — LOGO KEJUARAAN DIPERBESAR */
+body[data-page="news-piala-cekak"] .news-detail-logo img{max-width:min(100%,420px);max-height:250px}
+@media(max-width:600px){body[data-page="news-piala-cekak"] .news-detail-logo img{max-height:200px}}
