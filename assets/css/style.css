@@ -1194,3 +1194,23 @@ body[data-page="branches"] .page-hero{
  .athlete-v1-heading h2{font-size:27px!important}
  .athlete-v1-heading span{font-size:8px!important;padding:5px 7px!important}
 }
+
+
+/* V1 ROSTER HEADER — CENTER THE STACK, REMOVE EMPTY SIDE */
+.athlete-v1-heading{
+ align-items:center!important;
+ text-align:center!important;
+}
+.athlete-v1-heading>img{
+ align-self:center!important;
+ object-position:center!important;
+}
+.athlete-v1-heading>div{
+ align-items:center!important;
+ text-align:center!important;
+}
+.athlete-v1-heading .eyebrow,
+.athlete-v1-heading h2,
+.athlete-v1-heading span{
+ text-align:center!important;
+}
