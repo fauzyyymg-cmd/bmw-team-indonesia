@@ -1893,3 +1893,7 @@ body[data-page="achievements"] .achievement-total-row>b{
  .site-footer .footer-grid{gap:20px;padding-bottom:17px}
  .site-footer .footer-bottom{gap:5px}
 }
+
+/* Footer copyright and slogan: rapat tanpa celah */
+.site-footer .footer-bottom{row-gap:0}
+@media(max-width:650px){.site-footer .footer-bottom{gap:0;row-gap:0}.site-footer .footer-bottom span{line-height:1.35}}
