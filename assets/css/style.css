@@ -1014,3 +1014,17 @@ body[data-page="branches"] .page-hero{
     border-radius:16px!important;
   }
 }
+
+
+/* ATHLETE EVENT COPY — LEFT ALIGNMENT, LOGO STAYS CENTERED ABOVE */
+.athlete-championship-copy{
+  text-align:left!important;
+}
+.athlete-championship-title h2{
+  margin-left:0!important;
+  margin-right:auto!important;
+}
+.athlete-year,
+.athlete-championship-copy>p{
+  text-align:left!important;
+}
