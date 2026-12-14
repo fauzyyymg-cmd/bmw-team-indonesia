@@ -763,3 +763,30 @@ body[data-page="branches"] .page-hero{
   white-space:nowrap!important;
  }
 }
+
+
+/* MEDAL TABLE — REDUCE THE GAP BETWEEN ATHLETE NAME AND MEDAL */
+.achievement-detail-section .achievement-medal-table{
+  width:100%!important;
+  table-layout:fixed!important;
+  min-width:760px;
+}
+.achievement-detail-section .achievement-medal-table th:nth-child(1),
+.achievement-detail-section .achievement-medal-table td:nth-child(1){width:7%!important}
+.achievement-detail-section .achievement-medal-table th:nth-child(2),
+.achievement-detail-section .achievement-medal-table td:nth-child(2){width:43%!important}
+.achievement-detail-section .achievement-medal-table th:nth-child(3),
+.achievement-detail-section .achievement-medal-table td:nth-child(3){width:18%!important}
+.achievement-detail-section .achievement-medal-table th:nth-child(4),
+.achievement-detail-section .achievement-medal-table td:nth-child(4){width:32%!important}
+@media(max-width:600px){
+ .achievement-detail-section .achievement-medal-table{min-width:0!important}
+ .achievement-detail-section .achievement-medal-table th:nth-child(1),
+ .achievement-detail-section .achievement-medal-table td:nth-child(1){width:8%!important}
+ .achievement-detail-section .achievement-medal-table th:nth-child(2),
+ .achievement-detail-section .achievement-medal-table td:nth-child(2){width:42%!important}
+ .achievement-detail-section .achievement-medal-table th:nth-child(3),
+ .achievement-detail-section .achievement-medal-table td:nth-child(3){width:18%!important}
+ .achievement-detail-section .achievement-medal-table th:nth-child(4),
+ .achievement-detail-section .achievement-medal-table td:nth-child(4){width:32%!important}
+}
