@@ -84,9 +84,9 @@
     body[data-page="team"] .branch-tree-card:before{content:"";position:absolute;left:50%;bottom:100%;height:20px;border-left:2px solid #c49a43}
     body[data-page="team"] .branch-tree-card:after{content:"";position:absolute;inset:5px;border:1px solid rgba(196,154,67,.18);pointer-events:none}
     /* Watermark logo pada kartu pimpinan dan masing-masing cabang */
-    body[data-page="team"] .central-root{isolation:isolate;overflow:hidden}
-    body[data-page="team"] .central-root:before{content:"";position:absolute;z-index:0;inset:0;background:url("assets/images/logo-bmw-indo.png") center/auto 78% no-repeat;opacity:.14;pointer-events:none}
-    body[data-page="team"] .central-root>*{position:relative;z-index:1}
+    body[data-page="team"] .branch-tree-root{isolation:isolate;overflow:hidden}
+    body[data-page="team"] .branch-tree-root:before{content:"";position:absolute;z-index:0;inset:0;background:url("assets/images/logo-bmw-indo.png") center/auto 78% no-repeat;opacity:.14;pointer-events:none}
+    body[data-page="team"] .branch-tree-root>*{position:relative;z-index:1}
     body[data-page="team"] .branch-tree-card{background-repeat:no-repeat;background-position:center;background-size:auto,66% auto}
     body[data-page="team"] .branch-tree-card:nth-child(1){background-image:linear-gradient(rgba(255,255,255,.84),rgba(255,255,255,.84)),url("jawa-barat.png")}
     body[data-page="team"] .branch-tree-card:nth-child(2){background-image:linear-gradient(rgba(255,255,255,.84),rgba(255,255,255,.84)),url("sumatera-utara.png")}
