@@ -1600,3 +1600,93 @@ body[data-page="achievements"] .achievement-athlete-heading + .achievement-table
 body[data-page="achievements"] .achievement-athlete-heading + .achievement-table-wrap .achievement-table tbody tr:last-child td{
  border-bottom:0!important;
 }
+
+
+/* CEKAK MEDAL TABLE — MATCH ATHLETE LIST: SEPARATOR LINES ONLY */
+body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap{
+ background:transparent!important;
+ border:0!important;
+ box-shadow:none!important;
+ border-radius:0!important;
+}
+body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table{
+ width:100%!important;
+ min-width:0!important;
+ table-layout:fixed!important;
+ border-collapse:collapse!important;
+}
+body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table th{
+ background:transparent!important;
+ color:#8b6d31!important;
+ border:0!important;
+ border-bottom:1px solid #bda779!important;
+ padding:11px 10px!important;
+ font-size:10px!important;
+ line-height:1.3!important;
+ letter-spacing:.65px!important;
+ white-space:nowrap!important;
+}
+body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table td{
+ background:transparent!important;
+ border:0!important;
+ border-bottom:1px solid #dedbd4!important;
+ padding:13px 10px!important;
+ font-size:12px!important;
+ line-height:1.45!important;
+ white-space:normal!important;
+ word-break:normal!important;
+ overflow-wrap:normal!important;
+}
+body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table tbody tr,
+body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table tbody tr:nth-child(even),
+body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table tbody tr:hover{
+ background:transparent!important;
+}
+body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table tbody tr:last-child td{
+ border-bottom:0!important;
+}
+body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table th:nth-child(1),
+body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table td:nth-child(1){width:7%!important;white-space:nowrap!important}
+body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table th:nth-child(2),
+body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table td:nth-child(2){width:43%!important;text-align:left!important}
+body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table th:nth-child(3),
+body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table td:nth-child(3){width:25%!important}
+body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table th:nth-child(4),
+body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table td:nth-child(4){width:25%!important}
+body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-label{
+ display:inline-block!important;
+ max-width:100%!important;
+ padding:4px 7px!important;
+ font-size:9px!important;
+ line-height:1.2!important;
+ letter-spacing:.25px!important;
+ white-space:nowrap!important;
+ text-align:center!important;
+}
+@media(max-width:600px){
+ body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table th,
+ body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table td{
+  padding:10px 5px!important;
+ }
+ body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table th{
+  font-size:8px!important;
+  letter-spacing:.3px!important;
+ }
+ body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table td{
+  font-size:10px!important;
+  line-height:1.4!important;
+ }
+ body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table th:nth-child(1),
+ body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table td:nth-child(1){width:8%!important}
+ body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table th:nth-child(2),
+ body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table td:nth-child(2){width:42%!important}
+ body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table th:nth-child(3),
+ body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table td:nth-child(3){width:25%!important}
+ body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table th:nth-child(4),
+ body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-table td:nth-child(4){width:25%!important}
+ body[data-page="achievements"] .achievement-medal-heading + .achievement-table-wrap .achievement-medal-label{
+  padding:4px 3px!important;
+  font-size:7px!important;
+  letter-spacing:0!important;
+ }
+}
