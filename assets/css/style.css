@@ -935,3 +935,32 @@ body[data-page="branches"] .page-hero{
  .home-generation-strip{align-items:flex-start;flex-direction:column;gap:9px;padding:13px 14px}
  .home-generation-current{font-size:9px}
 }
+
+
+/* Athlete navigation refinements: compact single-line CTA and clear back button */
+.athlete-team-card .athlete-card-action{
+  display:flex!important;align-items:center;justify-content:center;gap:5px;
+  width:100%;padding:11px 8px!important;
+  font-size:10px!important;line-height:1!important;letter-spacing:.45px!important;
+  white-space:nowrap!important;flex-wrap:nowrap!important;
+}
+.athlete-team-card .athlete-card-action span{
+  display:inline!important;flex:0 0 auto;font-size:14px!important;line-height:1!important;
+}
+.athlete-back-link{
+  display:inline-flex!important;align-items:center;justify-content:center;gap:8px;
+  min-height:38px;margin:0 0 20px!important;padding:9px 15px!important;
+  border:1px solid rgba(180,145,75,.55)!important;border-radius:6px!important;
+  background:#192538!important;color:#fff!important;
+  font-size:10px!important;font-weight:800!important;letter-spacing:.55px!important;
+  line-height:1!important;text-decoration:none!important;
+  transition:background .2s,border-color .2s,transform .2s;
+}
+.athlete-back-link:hover{background:#263852!important;border-color:#c8a75e!important;transform:translateY(-1px)}
+@media(max-width:600px){
+  .athlete-team-card .athlete-card-action{
+    padding:9px 4px!important;font-size:8px!important;letter-spacing:.15px!important;
+  }
+  .athlete-team-card .athlete-card-action span{font-size:12px!important}
+  .athlete-back-link{min-height:36px;margin-bottom:16px!important;padding:8px 12px!important;font-size:9px!important}
+}
