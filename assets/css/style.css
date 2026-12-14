@@ -1567,3 +1567,36 @@ body[data-page="achievements"] .achievement-roster-grid .achievement-role span{
   letter-spacing:.4px!important;
  }
 }
+
+
+/* CEKAK 2026 — DAFTAR ATLET TANPA BINGKAI, HANYA GARIS PEMISAH */
+body[data-page="achievements"] .achievement-athlete-heading + .achievement-table-wrap{
+ background:transparent!important;
+ border:0!important;
+ box-shadow:none!important;
+ border-radius:0!important;
+}
+body[data-page="achievements"] .achievement-athlete-heading + .achievement-table-wrap .achievement-table{
+ border-collapse:collapse!important;
+}
+body[data-page="achievements"] .achievement-athlete-heading + .achievement-table-wrap .achievement-table th{
+ background:transparent!important;
+ color:#8b6d31!important;
+ border:0!important;
+ border-bottom:1px solid #bda779!important;
+ padding:11px 12px!important;
+ font-size:10px!important;
+}
+body[data-page="achievements"] .achievement-athlete-heading + .achievement-table-wrap .achievement-table td{
+ background:transparent!important;
+ border:0!important;
+ border-bottom:1px solid #dedbd4!important;
+ padding:13px 12px!important;
+}
+body[data-page="achievements"] .achievement-athlete-heading + .achievement-table-wrap .achievement-table tbody tr,
+body[data-page="achievements"] .achievement-athlete-heading + .achievement-table-wrap .achievement-table tbody tr:nth-child(even){
+ background:transparent!important;
+}
+body[data-page="achievements"] .achievement-athlete-heading + .achievement-table-wrap .achievement-table tbody tr:last-child td{
+ border-bottom:0!important;
+}
