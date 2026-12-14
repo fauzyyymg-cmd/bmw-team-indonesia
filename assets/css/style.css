@@ -964,3 +964,18 @@ body[data-page="branches"] .page-hero{
   .athlete-team-card .athlete-card-action span{font-size:12px!important}
   .athlete-back-link{min-height:36px;margin-bottom:16px!important;padding:8px 12px!important;font-size:9px!important}
 }
+
+
+/* Clear founding-year identity on homepage */
+.home-statistics-heading .home-establishment{
+ display:inline-flex!important;align-items:center!important;gap:8px!important;
+ width:max-content!important;max-width:100%!important;margin:0 0 12px!important;
+ padding:7px 11px!important;border:1px solid rgba(180,145,75,.48)!important;
+ border-left:2px solid #b5122a!important;border-radius:3px!important;
+ background:#fbfaf7!important;color:#192538!important;
+ font-size:10px!important;font-weight:900!important;letter-spacing:1.05px!important;
+ line-height:1!important;white-space:nowrap!important;
+}
+.home-statistics-heading .home-establishment span{color:#9b7a3c!important;font-size:9px!important}
+.home-statistics-heading .home-establishment i{display:block!important;width:3px!important;height:3px!important;border-radius:50%!important;background:#b5122a!important}
+@media(max-width:600px){.home-statistics-heading .home-establishment{font-size:9px!important;padding:7px 9px!important;letter-spacing:.7px!important;margin-bottom:10px!important}}
