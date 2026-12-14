@@ -1956,3 +1956,6 @@ body[data-page="contact"] .contact-social-link>span{display:grid;gap:3px;min-wid
 body[data-page="contact"] .contact-social-link small{font-size:9px;font-weight:900;letter-spacing:1.2px;color:var(--muted)}
 body[data-page="contact"] .contact-social-link strong{font-size:12px;font-weight:800;overflow-wrap:anywhere}
 body[data-page="contact"] .contact-social-link>em{font-style:normal;margin-left:auto;color:var(--red);font-size:19px;font-weight:900}
+
+/* CONTACT PAGE — REDUCE SOCIAL ICON SIZE */
+body[data-page="contact"] .contact-social-link>svg{width:20px;height:20px;flex:0 0 20px}
