@@ -1495,3 +1495,17 @@ body[data-page="achievements"] .achievement-detail-hero .achievement-championshi
   margin-top:-7px!important;
  }
 }
+
+
+/* CEKAK 2026 — UKURAN LOKASI DI BAWAH GENERASI */
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-meta{
+ font-size:11px!important;
+ line-height:1.2!important;
+ letter-spacing:.35px!important;
+}
+@media(max-width:650px){
+ body[data-page="achievements"] .achievement-detail-hero .achievement-championship-meta{
+  font-size:9px!important;
+  line-height:1.2!important;
+ }
+}
