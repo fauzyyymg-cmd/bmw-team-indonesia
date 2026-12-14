@@ -132,6 +132,47 @@ body[data-page="partnership"] .faq-label{grid-column:1/-1;padding:10px 0 2px;col
  body[data-page="partnership"] .faq-label{grid-column:1}
 }
 
+
+/* Two primary content groups: official products and partnership */
+body[data-page="partnership"] .content-wrap{padding-top:18px}
+body[data-page="partnership"] #produk-resmi{padding:22px 0 34px;border-bottom:1px solid #ded6ca}
+body[data-page="partnership"] #produk-resmi .part-heading{align-items:center;margin-bottom:20px}
+body[data-page="partnership"] #produk-resmi .part-heading h2{font-size:clamp(34px,5vw,50px)}
+body[data-page="partnership"] .partnership-main{margin-top:24px;padding:26px 24px 30px;background:#f5f3ef;border-top:5px solid #b5122a}
+body[data-page="partnership"] .partnership-main>.partnership-intro{padding:0 0 22px}
+body[data-page="partnership"] .partnership-main>.partnership-grid{margin-bottom:22px}
+body[data-page="partnership"] .partnership-main .part-section{padding:20px 0}
+body[data-page="partnership"] .partnership-main .partner-opportunities{gap:14px;margin:0 0 12px}
+body[data-page="partnership"] .partnership-main .part-section#partner-products,
+body[data-page="partnership"] .partnership-main .part-section#partner-services,
+body[data-page="partnership"] .partnership-main .part-section#exclusive-offers{padding:17px 16px;background:#fff}
+body[data-page="partnership"] .partnership-main .part-section#official-partners,
+body[data-page="partnership"] .partnership-main .part-section#sponsors{display:inline-block;vertical-align:top;width:calc(50% - 9px);margin-right:12px;padding:17px 0}
+body[data-page="partnership"] .partnership-main .part-section#sponsors{margin-right:0}
+body[data-page="partnership"] .partnership-main .partnership-process{margin:18px 0;padding:19px 22px}
+body[data-page="partnership"] .faq-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+body[data-page="partnership"] .faq-group{background:#fff;border:1px solid #e1d8cb;border-top:3px solid #b5122a}
+body[data-page="partnership"] .faq-group>summary{padding:15px 16px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;font:900 18px 'Barlow Condensed';color:#20232a}
+body[data-page="partnership"] .faq-group>summary::-webkit-details-marker{display:none}
+body[data-page="partnership"] .faq-group>summary span{font:800 9px Manrope;color:#a10e29;letter-spacing:.7px}
+body[data-page="partnership"] .faq-group-items{padding:0 12px 12px}
+body[data-page="partnership"] .faq-group-items .faq-list details{margin-top:7px}
+body[data-page="partnership"] .faq-group-items .faq-list{display:block}
+body[data-page="partnership"] .faq-group-items details{border:1px solid #eee8df;border-left:2px solid #c6a45e;box-shadow:none}
+body[data-page="partnership"] .faq-group-items details summary{padding:11px 12px;font-size:10px}
+body[data-page="partnership"] .faq-group-items .faq-answer{padding:0 12px 12px}
+body[data-page="partnership"] .faq-label{display:none}
+@media(max-width:760px){
+ body[data-page="partnership"] .partnership-main{padding:20px 14px 24px;margin-top:15px}
+ body[data-page="partnership"] .partnership-main>.partnership-intro{padding-bottom:17px}
+ body[data-page="partnership"] .partnership-main .partnership-grid{margin-bottom:14px}
+ body[data-page="partnership"] .partnership-main .partner-opportunities{grid-template-columns:1fr}
+ body[data-page="partnership"] .partnership-main .part-section#official-partners,
+ body[data-page="partnership"] .partnership-main .part-section#sponsors{display:block;width:100%;margin:0}
+ body[data-page="partnership"] .faq-list{grid-template-columns:1fr}
+ body[data-page="partnership"] .faq-group>summary{padding:13px}
+}
+
 </style>
 </head>
 <body data-page="partnership">
@@ -146,7 +187,16 @@ body[data-page="partnership"] .faq-label{grid-column:1/-1;padding:10px 0 2px;col
  </div>
 </section>
 <section class="content-wrap"><div class="container">
- <div class="partnership-intro">
+ <section class="part-section" id="produk-resmi">
+  <div class="part-heading"><div><p class="eyebrow">BMW TEAM INDONESIA</p><h2>BMW <em>OFFICIAL PRODUCTS</em></h2></div><p>Produk resmi BMW TEAM INDONESIA tersedia untuk anggota, atlet, dan masyarakat umum melalui sistem pre-order.</p></div>
+  <div class="product-grid">
+   <article class="product-card"><div class="product-photo">FOTO RESMI JERSEY<small>SLOT FOTO PRODUK</small></div><div class="product-info"><span class="product-kicker">OFFICIAL TEAM APPAREL</span><h3>JERSEY RESMI BMW TEAM INDONESIA</h3><div class="product-price">Rp130.000</div><p>Satu desain untuk kebutuhan pertandingan maupun latihan. Tersedia dalam berbagai ukuran.</p><div class="product-meta"><span>PRE-ORDER</span><span>BERBAGAI UKURAN</span><span>HARGA TETAP</span></div><a class="btn btn-red" target="_blank" rel="noopener noreferrer" href="https://wa.me/6289664262810?text=Halo%20Pengelola%20BMW%20TEAM%20INDONESIA%2C%20saya%20ingin%20menanyakan%20informasi%20gelombang%20PO%20Jersey%20Resmi.%20Mohon%20informasi%20status%20PO%20dan%20cara%20pemesanan.">TANYAKAN PO VIA WHATSAPP ↗</a><p class="po-note">Status gelombang PO mengikuti pengumuman pengelola. Harga belum termasuk ongkos kirim.</p></div></article>
+   <article class="product-card"><div class="product-photo">FOTO RESMI PANGSI<small>SLOT FOTO PRODUK</small></div><div class="product-info"><span class="product-kicker">OFFICIAL TEAM APPAREL</span><h3>BAJU SILAT (PANGSI) BMW TEAM INDONESIA</h3><div class="product-price">Rp325.000</div><p>Baju silat resmi BMW TEAM INDONESIA. Tersedia dalam berbagai ukuran.</p><div class="product-meta"><span>PRE-ORDER</span><span>BERBAGAI UKURAN</span><span>HARGA TETAP</span></div><a class="btn btn-red" target="_blank" rel="noopener noreferrer" href="https://wa.me/6289664262810?text=Halo%20Pengelola%20BMW%20TEAM%20INDONESIA%2C%20saya%20ingin%20menanyakan%20informasi%20gelombang%20PO%20Baju%20Silat%20(Pangsi).%20Mohon%20informasi%20status%20PO%20dan%20cara%20pemesanan.">TANYAKAN PO VIA WHATSAPP ↗</a><p class="po-note">Status gelombang PO mengikuti pengumuman pengelola. Harga belum termasuk ongkos kirim.</p></div></article>
+  </div>
+ </section>
+
+ <section class="partnership-main" id="partnership">
+<div class="partnership-intro">
   <div><p class="eyebrow">PARTNERSHIP BMW TEAM INDONESIA</p><h2>BERSINERGI UNTUK<br><em>PRESTASI YANG LEBIH BESAR.</em></h2><p>BMW TEAM INDONESIA membuka peluang kemitraan dengan berbagai pihak yang memiliki semangat untuk mendukung perkembangan olahraga, pembinaan atlet, dan kemajuan pencak silat. Bentuk kolaborasi disesuaikan dengan tujuan, kebutuhan, dan kesepakatan bersama.</p></div>
   <aside class="partnership-note"><strong>OPEN FOR COLLABORATION</strong><p>Setiap kerja sama, sponsor, produk, layanan, dan promosi harus melalui pembahasan serta persetujuan pengelola BMW TEAM INDONESIA sebelum ditampilkan di website.</p></aside>
  </div>
@@ -156,13 +206,6 @@ body[data-page="partnership"] .faq-label{grid-column:1/-1;padding:10px 0 2px;col
   <article class="partnership-card"><span class="number">03</span><h3>KOLABORASI KEGIATAN</h3><p>Kerja sama dalam training camp, try out, uji tanding, kejuaraan, kegiatan sosial, dan program olahraga lainnya.</p></article>
  </div>
 
- <section class="part-section" id="produk-resmi">
-  <div class="part-heading"><div><p class="eyebrow">BMW TEAM INDONESIA</p><h2>BMW <em>OFFICIAL PRODUCTS</em></h2></div><p>Produk resmi BMW TEAM INDONESIA tersedia untuk anggota, atlet, dan masyarakat umum melalui sistem pre-order.</p></div>
-  <div class="product-grid">
-   <article class="product-card"><div class="product-photo">FOTO RESMI JERSEY<small>SLOT FOTO PRODUK</small></div><div class="product-info"><span class="product-kicker">OFFICIAL TEAM APPAREL</span><h3>JERSEY RESMI BMW TEAM INDONESIA</h3><div class="product-price">Rp130.000</div><p>Satu desain untuk kebutuhan pertandingan maupun latihan. Tersedia dalam berbagai ukuran.</p><div class="product-meta"><span>PRE-ORDER</span><span>BERBAGAI UKURAN</span><span>HARGA TETAP</span></div><a class="btn btn-red" target="_blank" rel="noopener noreferrer" href="https://wa.me/6289664262810?text=Halo%20Pengelola%20BMW%20TEAM%20INDONESIA%2C%20saya%20ingin%20menanyakan%20informasi%20gelombang%20PO%20Jersey%20Resmi.%20Mohon%20informasi%20status%20PO%20dan%20cara%20pemesanan.">TANYAKAN PO VIA WHATSAPP ↗</a><p class="po-note">Status gelombang PO mengikuti pengumuman pengelola. Harga belum termasuk ongkos kirim.</p></div></article>
-   <article class="product-card"><div class="product-photo">FOTO RESMI PANGSI<small>SLOT FOTO PRODUK</small></div><div class="product-info"><span class="product-kicker">OFFICIAL TEAM APPAREL</span><h3>BAJU SILAT (PANGSI) BMW TEAM INDONESIA</h3><div class="product-price">Rp325.000</div><p>Baju silat resmi BMW TEAM INDONESIA. Tersedia dalam berbagai ukuran.</p><div class="product-meta"><span>PRE-ORDER</span><span>BERBAGAI UKURAN</span><span>HARGA TETAP</span></div><a class="btn btn-red" target="_blank" rel="noopener noreferrer" href="https://wa.me/6289664262810?text=Halo%20Pengelola%20BMW%20TEAM%20INDONESIA%2C%20saya%20ingin%20menanyakan%20informasi%20gelombang%20PO%20Baju%20Silat%20(Pangsi).%20Mohon%20informasi%20status%20PO%20dan%20cara%20pemesanan.">TANYAKAN PO VIA WHATSAPP ↗</a><p class="po-note">Status gelombang PO mengikuti pengumuman pengelola. Harga belum termasuk ongkos kirim.</p></div></article>
-  </div>
- </section>
 
  <div class="partner-opportunities">
  <section class="part-section" id="partner-products">
@@ -201,7 +244,7 @@ body[data-page="partnership"] .faq-label{grid-column:1/-1;padding:10px 0 2px;col
  <section class="part-section" id="faq">
   <div class="part-heading"><div><p class="eyebrow">INFORMASI PENTING</p><h2>FREQUENTLY ASKED <em>QUESTIONS</em></h2></div><p>Jawaban ringkas mengenai produk resmi, pemesanan, dan kerja sama BMW TEAM INDONESIA.</p></div>
   <div class="faq-list">
-   <div class="faq-label">PRODUK & PEMESANAN</div>
+   <details class="faq-group"><summary>PRODUK & PEMESANAN <span>9 PERTANYAAN</span></summary><div class="faq-group-items">
    <details><summary>Siapa yang boleh membeli BMW Official Products?</summary><div class="faq-answer">Pemesanan terbuka untuk anggota, atlet BMW TEAM INDONESIA, maupun masyarakat umum.</div></details>
    <details><summary>Bagaimana sistem pemesanan produk?</summary><div class="faq-answer">Produk menggunakan sistem pre-order (PO) dalam beberapa gelombang. Informasi periode pembukaan dan penutupan PO diumumkan oleh pengelola melalui saluran resmi.</div></details>
    <details><summary>Apakah tersedia pilihan ukuran?</summary><div class="faq-answer">Produk tersedia dalam berbagai ukuran. Untuk memastikan ukuran yang sesuai, silakan tanyakan langsung kepada pengelola melalui WhatsApp sebelum mengirim pesanan.</div></details>
@@ -211,10 +254,13 @@ body[data-page="partnership"] .faq-label{grid-column:1/-1;padding:10px 0 2px;col
    <details><summary>Bagaimana ketentuan pembayaran?</summary><div class="faq-answer">Pembayaran dapat dilakukan melalui DP, pembayaran penuh, atau mengikuti arahan pengelola. Setelah membayar, kirim bukti pembayaran ke WhatsApp pengelola.</div></details>
    <details><summary>Apakah harga produk sudah termasuk ongkos kirim?</summary><div class="faq-answer">Belum. Ongkos kirim dihitung terpisah sesuai tujuan pengiriman. Pengiriman tersedia ke seluruh Indonesia.</div></details>
    <details><summary>Bagaimana mengetahui konfirmasi dan perkembangan pesanan?</summary><div class="faq-answer">Pengelola akan mengirim konfirmasi melalui WhatsApp. Pembeli juga akan dimasukkan ke grup informasi PO apabila grup gelombang tersebut tersedia. Nomor resi diberikan melalui WhatsApp setelah pesanan dikirim.</div></details>
-   <div class="faq-label">KEMITRAAN & SPONSOR</div>
+   </div></details>
+   <details class="faq-group"><summary>KEMITRAAN & SPONSOR <span>2 PERTANYAAN</span></summary><div class="faq-group-items">
    <details><summary>Bagaimana cara mengajukan kerja sama atau menjadi sponsor?</summary><div class="faq-answer">Hubungi pengelola BMW TEAM INDONESIA melalui WhatsApp resmi dengan menyampaikan nama pihak, jenis kerja sama, produk/layanan atau bentuk dukungan yang ditawarkan, serta informasi kontak.</div></details>
    <details><summary>Apakah semua mitra dan produk akan langsung ditampilkan?</summary><div class="faq-answer">Tidak. Mitra, sponsor, produk, layanan, dan promosi hanya ditampilkan setelah mendapat persetujuan pengelola serta izin penayangan dari pihak terkait.</div></details>
   </div>
+ </section>
+
  </section>
 
  <section class="partnership-contact">
