@@ -1878,3 +1878,18 @@ body[data-page="achievements"] .achievement-total-row>b{
   font-size:14px!important;
  }
 }
+
+
+/* FOOTER SPACING REFINEMENT — DEC 2026 */
+.site-footer{padding:38px 0 20px}
+.site-footer>.container{padding-left:clamp(16px,2.8vw,30px);padding-right:clamp(16px,2.8vw,30px)}
+.site-footer .footer-grid{gap:28px;padding-bottom:22px}
+.site-footer .footer-title{margin-bottom:11px}
+.site-footer .footer-links{gap:7px}
+.site-footer .footer-social{margin-top:2px}
+.site-footer .footer-bottom{padding-top:13px;gap:8px}
+@media(max-width:650px){
+ .site-footer{padding:30px 0 18px}
+ .site-footer .footer-grid{gap:20px;padding-bottom:17px}
+ .site-footer .footer-bottom{gap:5px}
+}
