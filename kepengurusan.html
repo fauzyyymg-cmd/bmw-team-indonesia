@@ -16,21 +16,6 @@
     body[data-page="team"] .team-kicker{margin:0 0 9px;color:#9a762d;font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
     body[data-page="team"] .team-intro h2{margin:0;color:#b5122a;font-family:"Barlow Condensed",sans-serif;font-size:clamp(32px,5vw,48px);font-weight:800;line-height:1.02}
     body[data-page="team"] .team-intro p{margin:13px auto 0;max-width:650px;color:#66616a;font-size:14px;line-height:1.8}
-    body[data-page="team"] .team-lead{position:relative;max-width:760px;margin:0 auto 22px;padding:26px 24px;text-align:center;border:1px solid rgba(180,140,61,.55);border-radius:15px;background:linear-gradient(135deg,#fff,#fff7f7);box-shadow:0 12px 30px rgba(181,18,42,.08)}
-    body[data-page="team"] .team-lead:before{content:"";position:absolute;inset:7px;border:1px solid rgba(180,140,61,.25);border-radius:10px;pointer-events:none}
-    body[data-page="team"] .team-lead-label{display:block;color:#98732b;font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}\n    body[data-page="team"] .team-lead-roles{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:13px 0 10px}\n    body[data-page="team"] .team-lead-roles span{padding:7px 12px;border:1px solid #d8bd7b;border-radius:30px;background:#fff;color:#a10f27;font-size:10px;font-weight:900;letter-spacing:.09em}
-    body[data-page="team"] .team-lead h3{margin:7px 0 5px;color:#14243b;font-family:"Barlow Condensed",sans-serif;font-size:clamp(25px,4vw,34px);font-weight:800}
-    body[data-page="team"] .team-lead p{margin:0;color:#68636b;font-size:12px}
-    body[data-page="team"] .team-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-    body[data-page="team"] .team-group{position:relative;min-height:176px;padding:23px;border:1px solid #ead8d8;border-radius:13px;background:#fff;box-shadow:0 8px 22px rgba(181,18,42,.055);overflow:hidden}
-    body[data-page="team"] .team-group:after{content:"";position:absolute;right:-28px;top:-34px;width:112px;height:112px;border:1px solid rgba(180,140,61,.2);border-radius:50%;box-shadow:0 0 0 10px rgba(180,140,61,.045),0 0 0 21px rgba(180,140,61,.025);pointer-events:none}
-    body[data-page="team"] .team-group h3{position:relative;margin:0 0 12px;color:#14243b;font-family:"Barlow Condensed",sans-serif;font-size:23px;font-weight:800;letter-spacing:.025em}
-    body[data-page="team"] .team-group p{position:relative;margin:0;color:#68636b;font-size:13px;line-height:1.75}
-    body[data-page="team"] .team-pending{display:inline-flex;margin-top:17px;padding:7px 11px;border:1px solid #e5d7b8;border-radius:30px;background:#fff8e9;color:#8b6b2b;font-size:10px;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
-    body[data-page="team"] .team-period{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:20px;padding:19px 22px;border-left:3px solid #c49a43;border-radius:8px;background:#b5122a;color:#fff}
-    body[data-page="team"] .team-period strong{font-family:"Barlow Condensed",sans-serif;font-size:21px;letter-spacing:.04em}
-    body[data-page="team"] .team-period span{color:#e7d7b4;font-size:12px;text-align:right}
-    @media(max-width:650px){body[data-page="team"] .team-groups{grid-template-columns:1fr}body[data-page="team"] .team-group{min-height:0;padding:20px}body[data-page="team"] .team-period{align-items:flex-start;flex-direction:column;gap:5px}body[data-page="team"] .team-period span{text-align:left}}
     body[data-page="team"] .branch-tree{margin:42px 0 30px;position:relative}
     body[data-page="team"] .branch-tree-heading{text-align:center;margin-bottom:24px}
     body[data-page="team"] .branch-tree-heading h3{margin:0;color:#b5122a;font:800 clamp(27px,4vw,38px)/1 "Barlow Condensed",sans-serif}
@@ -76,14 +61,6 @@
           <h2>STRUKTUR KEPENGURUSAN</h2>
           <p>Halaman ini disiapkan untuk menampilkan susunan pengurus dan tim pendukung BMW TEAM INDONESIA secara jelas. Nama, foto, jabatan, dan masa bakti akan diisi berdasarkan susunan resmi yang telah disetujui.</p>
         </div>
-        <article class="team-lead">
-          <span class="team-lead-label">Pimpinan Organisasi • Satu Orang</span>
-          <h3>M FAISAL ALFAYADL</h3>
-          <div class="team-lead-roles" aria-label="Jabatan">
-            <span>FOUNDER</span><span>MANAGER</span><span>HEAD COACH</span><span>KETUA</span>
-          </div>
-          <p>Memegang keempat peran kepemimpinan BMW TEAM INDONESIA.</p>
-        </article>
         <section class="branch-tree" aria-labelledby="branchTreeTitle">
           <div class="branch-tree-heading">
             <h3 id="branchTreeTitle">HIERARKI KEPENGURUSAN CABANG</h3>
@@ -123,32 +100,6 @@
           </div>
           <p class="branch-tree-note">Nama ketua cabang dan ketua subcabang akan ditampilkan setelah dikonfirmasi. Daftar wilayah mengikuti halaman Cabang BMW TEAM INDONESIA.</p>
         </section>
-        <div class="team-groups">
-          <article class="team-group">
-            <h3>PENGURUS INTI PUSAT</h3>
-            <p>Unsur administrasi dan pengelolaan organisasi tingkat nasional. Nama personel dicantumkan setelah susunan resmi disetujui.</p>
-            <span class="team-pending">Menunggu konfirmasi</span>
-          </article>
-          <article class="team-group">
-            <h3>PEMBINAAN &amp; PRESTASI PUSAT</h3>
-            <p>Koordinasi pembinaan atlet dan teknis kepelatihan di tingkat nasional.</p>
-            <span class="team-pending">Menunggu konfirmasi</span>
-          </article>
-          <article class="team-group">
-            <h3>ORGANISASI &amp; KELEMBAGAAN PUSAT</h3>
-            <p>Koordinasi organisasi dan hubungan kelembagaan sesuai susunan yang ditetapkan.</p>
-            <span class="team-pending">Menunggu konfirmasi</span>
-          </article>
-          <article class="team-group">
-            <h3>MEDIA &amp; OPERASIONAL PUSAT</h3>
-            <p>Fungsi media, dokumentasi, perlengkapan, dan operasional tingkat nasional.</p>
-            <span class="team-pending">Menunggu konfirmasi</span>
-          </article>
-        </div>
-        <div class="team-period">
-          <strong>MASA BAKTI KEPENGURUSAN</strong>
-          <span>Periode dan dasar penetapan akan dicantumkan setelah dokumen resmi tersedia.</span>
-        </div>
       </div>
     </section>
   </main>
