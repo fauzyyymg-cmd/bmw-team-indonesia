@@ -1056,3 +1056,25 @@ body[data-page="branches"] .page-hero{
   margin-top:7px!important;
   margin-bottom:5px!important;
 }
+
+
+/* BMW TEAM INDONESIA V1 — ATHLETE PROVINCE TABLE */
+.athlete-v1-table-wrap{width:100%;overflow-x:auto;border:1px solid rgba(180,145,75,.38);border-radius:8px;background:#fff;box-shadow:0 5px 18px rgba(20,31,48,.05)}
+.athlete-v1-table{width:100%;border-collapse:collapse;table-layout:auto}
+.athlete-v1-table thead{background:#192538;color:#fff}
+.athlete-v1-table th{padding:13px 12px;text-align:left;font-size:10px;letter-spacing:.8px;font-weight:900;white-space:nowrap}
+.athlete-v1-table td{padding:12px;text-align:left;border-bottom:1px solid #edf0f3;color:#263449;font-size:11px;font-weight:700;vertical-align:middle}
+.athlete-v1-table tbody tr:nth-child(even){background:#faf9f6}
+.athlete-v1-table tbody tr:last-child td{border-bottom:0}
+.athlete-v1-table td:first-child{width:42px;color:#b5122a;font-weight:900}
+.athlete-v1-table td:nth-child(2){font-weight:900;color:#18263b}
+.athlete-v1-table td:nth-child(3){white-space:nowrap;color:#8a6a2d}
+.athlete-v1-table td:nth-child(4){font-size:10px;letter-spacing:.15px}
+@media(max-width:600px){
+ .athlete-v1-table th{padding:10px 6px;font-size:8px;letter-spacing:.35px}
+ .athlete-v1-table td{padding:10px 6px;font-size:9px}
+ .athlete-v1-table td:first-child{width:28px}
+ .athlete-v1-table td:nth-child(2){min-width:125px;font-size:9px}
+ .athlete-v1-table td:nth-child(3){font-size:8px}
+ .athlete-v1-table td:nth-child(4){min-width:92px;font-size:8px}
+}
