@@ -2287,3 +2287,57 @@ body[data-page="news-piala-cekak"] .news-detail-logo img{max-width:min(100%,420p
 .video-splash .splash-skip{z-index:5}
 @media(max-height:700px){.video-splash-content{gap:9px}.video-splash-movie{height:58vh}.video-splash-road{margin-top:5px!important}}
 @media(prefers-reduced-motion:reduce){.video-splash{display:none!important}}
+
+
+/* ABOUT PAGE — EDITORIAL REDESIGN & COMPACT NAVIGATION */
+body[data-page="about"] .page-hero{padding:48px 0 42px;position:relative;overflow:hidden}
+body[data-page="about"] .page-hero:after{content:"BMW";position:absolute;right:4vw;bottom:-.24em;font:900 clamp(130px,24vw,310px)/.8 'Barlow Condensed';color:rgba(255,255,255,.055);pointer-events:none}
+body[data-page="about"] .page-hero .container{position:relative;z-index:1}
+body[data-page="about"] .page-hero p{margin-bottom:0}
+body[data-page="about"] .content-wrap{padding:24px 0 55px}
+.about-stats{display:grid;grid-template-columns:repeat(4,1fr);background:#11151d;color:#fff;margin:0 0 18px;border-top:3px solid var(--gold)}
+.about-stats>div{padding:14px 18px;display:flex;flex-direction:column;gap:3px;border-right:1px solid rgba(255,255,255,.13)}
+.about-stats>div:last-child{border:0}
+.about-stats strong{font:900 clamp(25px,4vw,37px)/.95 'Barlow Condensed';color:#e3c27b}
+.about-stats span{font-size:9px;letter-spacing:1.2px;font-weight:800;color:#e7e7e7}
+.about-jump{display:flex;gap:8px;overflow-x:auto;padding:2px 0 13px;margin-bottom:4px;scrollbar-width:thin}
+.about-jump a{white-space:nowrap;background:#fff;border:1px solid #e4ded4;padding:9px 12px;font-size:9px;font-weight:900;letter-spacing:.06em;color:#5d626b}
+.about-jump a:hover{background:var(--red);border-color:var(--red);color:#fff}
+.about-group{margin:0 0 12px;background:#fff;border:1px solid #e5dfd6;border-left:4px solid var(--red);box-shadow:0 7px 22px rgba(20,15,20,.045);scroll-margin-top:95px}
+.about-group:nth-of-type(2n){border-left-color:var(--gold)}
+.about-group>summary{list-style:none;display:flex;align-items:center;gap:15px;padding:16px 19px;cursor:pointer}
+.about-group>summary::-webkit-details-marker{display:none}
+.about-group-no{font:900 27px/.9 'Barlow Condensed';color:var(--red);min-width:28px}
+.about-group:nth-of-type(2n) .about-group-no{color:#a88438}
+.about-group-heading{display:grid;gap:4px;flex:1}
+.about-group-heading strong{font:900 20px/1 'Barlow Condensed';letter-spacing:.35px}
+.about-group-heading small{font-size:10px;line-height:1.5;color:#777d86}
+.about-toggle{width:27px;height:27px;display:grid;place-items:center;border:1px solid #e6dfd5;border-radius:50%;font-size:19px;color:var(--red);transition:transform .2s ease}
+.about-group[open] .about-toggle{transform:rotate(45deg);background:var(--red);border-color:var(--red);color:#fff}
+.about-group .content-grid{padding:0 16px 16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.about-group .content-card{position:relative;min-width:0;padding:18px 19px 16px;border:0;border-top:2px solid #e9e4dc;background:#faf9f6;box-shadow:none}
+.about-group .content-card:nth-child(3n+1){background:#fff7f6;border-top-color:var(--red)}
+.about-group .content-card:nth-child(3n+2){background:#fbf8ef;border-top-color:var(--gold)}
+.about-group .content-card:nth-child(3n){background:#f4f5f7;border-top-color:#252a32}
+.about-group .content-card h2{font-size:21px;line-height:1.05;margin:0 0 9px}
+.about-group .content-card p,.about-group .content-card li{font-size:11.5px;line-height:1.65;color:#626975}
+.about-group .content-card p{margin:7px 0}
+.about-group .content-card ol,.about-group .content-card ul{padding-left:18px;margin:7px 0}
+.about-group .content-card li{margin:3px 0}
+body[data-page="about"] .notice{margin:16px 0 0;font-size:11px}
+@media(max-width:650px){
+ body[data-page="about"] .page-hero{padding:34px 0 30px}
+ body[data-page="about"] .page-hero h1{font-size:clamp(37px,11vw,52px)}
+ body[data-page="about"] .content-wrap{padding:15px 0 36px}
+ .about-stats{grid-template-columns:repeat(2,1fr)}
+ .about-stats>div{padding:11px 13px}
+ .about-stats>div:nth-child(2){border-right:0}
+ .about-stats>div:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.13)}
+ .about-jump{margin-right:-18px;padding-right:18px}
+ .about-group>summary{padding:13px 12px;gap:10px}
+ .about-group-heading strong{font-size:18px}
+ .about-group-heading small{font-size:9px}
+ .about-group .content-grid{grid-template-columns:1fr;padding:0 10px 10px;gap:9px}
+ .about-group .content-card{padding:15px 15px 13px}
+ .about-group .content-card h2{font-size:20px}
+}
