@@ -1751,3 +1751,35 @@ body[data-page="achievements"] .achievement-total-row>b{
   font-size:17px!important;
  }
 }
+
+
+/* CEKAK 2026 — TOTAL MEDALS: KIRI / TENGAH / KANAN */
+body[data-page="achievements"] .achievement-total-row{
+ display:grid!important;
+ grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important;
+ align-items:center!important;
+ justify-content:stretch!important;
+ gap:12px!important;
+}
+body[data-page="achievements"] .achievement-total-row>strong{
+ justify-self:start!important;
+ text-align:left!important;
+}
+body[data-page="achievements"] .achievement-total-row>div{
+ justify-self:center!important;
+ flex-wrap:nowrap!important;
+ white-space:nowrap!important;
+}
+body[data-page="achievements"] .achievement-total-row>b{
+ justify-self:end!important;
+ text-align:right!important;
+}
+@media(max-width:600px){
+ body[data-page="achievements"] .achievement-total-row{
+  grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important;
+  gap:5px!important;
+ }
+ body[data-page="achievements"] .achievement-total-row>strong{font-size:8px!important}
+ body[data-page="achievements"] .achievement-total-row>div{gap:5px!important;font-size:7px!important}
+ body[data-page="achievements"] .achievement-total-row>b{font-size:15px!important}
+}
