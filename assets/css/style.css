@@ -2062,3 +2062,26 @@ body[data-page="news-piala-cekak"] .news-detail-logo img{max-width:min(100%,420p
 .hero-slide-dots button.is-active{width:42px;background:#e5c77f}
 @media(max-width:650px){.hero-slide-dots{left:18px;bottom:18px}.hero-slide{object-position:center center}}
 @media(prefers-reduced-motion:reduce){.hero-slide{transition:none;transform:none}}
+
+
+/* BMW TEAM INDONESIA — CINEMATIC BRAND INTRO */
+.brand-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at center,#171a20 0%,#08090c 68%);color:#fff}
+.splash-center{position:relative;width:min(78vw,430px);height:min(78vw,430px);display:flex;align-items:center;justify-content:center}
+.splash-orb{position:absolute;top:50%;width:52%;aspect-ratio:1;border-radius:50%;transform:translateY(-50%);z-index:1}
+.splash-red{left:-65%;background:radial-gradient(circle at 35% 35%,#f04456,#b5122a 68%,#690b1b);animation:splash-red-meet 1s cubic-bezier(.2,.75,.25,1) .15s forwards}
+.splash-white{right:-65%;background:radial-gradient(circle at 35% 30%,#fff,#d9dce2 78%);animation:splash-white-meet 1s cubic-bezier(.2,.75,.25,1) .15s forwards}
+.splash-black-disc{position:absolute;width:0;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 28%,#30343b,#050608 72%);border:2px solid rgba(210,180,111,.85);box-shadow:0 0 0 7px rgba(255,255,255,.035),0 0 45px rgba(197,20,48,.22);z-index:2;animation:splash-disc-form .75s cubic-bezier(.16,.8,.25,1) 1.05s forwards}
+.splash-lion{position:absolute;z-index:3;width:43%;height:43%;display:grid;place-items:center;opacity:0;transform:scale(.65);animation:splash-lion-reveal .8s cubic-bezier(.2,.8,.2,1) 1.72s forwards}
+.splash-lion img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 12px rgba(225,190,116,.3))}
+.splash-wordmark{position:absolute;z-index:4;top:calc(100% + 13px);left:0;right:0;display:grid;justify-items:center;gap:3px;opacity:0;transform:translateY(12px);animation:splash-word-reveal .65s ease 2.55s forwards}
+.splash-bmw{font:900 clamp(29px,7vw,43px)/.95 'Barlow Condensed',sans-serif;letter-spacing:4px;color:#fff}
+.splash-indonesia{font:800 clamp(15px,3.8vw,21px)/1.1 'Barlow Condensed',sans-serif;letter-spacing:8px;color:#d8b76e}
+.splash-skip{position:absolute;right:22px;bottom:22px;border:1px solid rgba(255,255,255,.32);background:rgba(255,255,255,.06);color:#eee;padding:10px 14px;font:800 10px Manrope,sans-serif;letter-spacing:2px;cursor:pointer}
+.brand-splash.splash-exit{opacity:0;visibility:hidden;transition:opacity .6s ease,visibility .6s ease}
+@keyframes splash-red-meet{to{left:24%;transform:translateY(-50%) scale(.92)}}
+@keyframes splash-white-meet{to{right:24%;transform:translateY(-50%) scale(.92)}}
+@keyframes splash-disc-form{0%{width:0}70%{width:49%}100%{width:45%}}
+@keyframes splash-lion-reveal{to{opacity:1;transform:scale(1)}}
+@keyframes splash-word-reveal{to{opacity:1;transform:translateY(0)}}
+@media(max-width:520px){.splash-center{width:78vw;height:78vw}.splash-wordmark{top:calc(100% + 9px)}.splash-indonesia{letter-spacing:6px}}
+@media(prefers-reduced-motion:reduce){.splash-orb,.splash-black-disc,.splash-lion,.splash-wordmark{animation:none!important}.splash-lion,.splash-wordmark{opacity:1;transform:none}.brand-splash{display:none}}
