@@ -997,3 +997,20 @@ body[data-page="branches"] .page-hero{
   .athlete-championship-title{gap:10px!important}
   .athlete-championship-logo{width:100%!important;max-width:100%!important}
 }
+
+
+/* ATHLETE EVENT LOGO — SOFT ROUNDED GOLD ACCENT */
+.athlete-championship-logo{
+  box-sizing:border-box!important;
+  padding:12px!important;
+  border:1px solid rgba(224,194,126,.78)!important;
+  border-radius:20px!important;
+  background:rgba(255,255,255,.97)!important;
+  box-shadow:0 7px 20px rgba(0,0,0,.16),inset 0 0 0 3px rgba(224,194,126,.12)!important;
+}
+@media(max-width:600px){
+  .athlete-championship-logo{
+    padding:9px!important;
+    border-radius:16px!important;
+  }
+}
