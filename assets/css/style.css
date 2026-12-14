@@ -1351,3 +1351,36 @@ body[data-page="branches"] .page-hero{
  .achievement-detail-hero .achievement-championship-generation{font-size:9px!important;letter-spacing:.2px!important;padding-top:6px!important}
 }
 
+
+
+/* CEKAK 2026 — HERO TANPA BINGKAI / HANYA IDENTITAS KEJUARAAN */
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-panel{
+ display:flex!important;flex-direction:row!important;align-items:center!important;
+ justify-content:flex-start!important;gap:clamp(14px,3vw,28px)!important;
+ width:100%!important;max-width:850px!important;margin:22px 0 0!important;
+ padding:0!important;border:0!important;border-radius:0!important;
+ background:transparent!important;box-shadow:none!important;
+}
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-logo{
+ flex:0 0 38%!important;width:38%!important;max-width:260px!important;
+ aspect-ratio:4/3!important;min-width:0!important;overflow:visible!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ padding:0!important;border:0!important;border-radius:0!important;
+ background:transparent!important;box-shadow:none!important;
+}
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-logo img{
+ display:block!important;width:100%!important;height:100%!important;max-width:none!important;
+ object-fit:contain!important;object-position:center!important;margin:0!important;padding:0!important;
+ border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;
+}
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-generation{
+ border-top:0!important;padding-top:0!important;
+}
+@media(max-width:600px){
+ body[data-page="achievements"] .achievement-detail-hero .achievement-championship-panel{
+  gap:12px!important;margin:17px 0 0!important;padding:0!important;
+ }
+ body[data-page="achievements"] .achievement-detail-hero .achievement-championship-logo{
+  flex-basis:40%!important;width:40%!important;max-width:none!important;padding:0!important;
+ }
+}
