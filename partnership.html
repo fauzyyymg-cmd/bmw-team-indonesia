@@ -87,6 +87,51 @@ body[data-page="partnership"] .content-wrap{padding:26px 0 58px}
  .partnership-contact{align-items:flex-start;flex-direction:column;padding:20px 0 8px}
  .partnership-contact .btn{width:100%}
 }
+ 
+/* Partnership visual refresh */
+body[data-page="partnership"] .partner-opportunities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 12px}
+body[data-page="partnership"] .partner-opportunities .part-section{padding:20px 15px}
+@media(max-width:760px){body[data-page="partnership"] .partner-opportunities{grid-template-columns:1fr;gap:8px}}
+body[data-page="partnership"] .partnership-grid{grid-template-columns:1.12fr .88fr 1fr;gap:0;background:#171a20;overflow:hidden;border-radius:3px}
+body[data-page="partnership"] .partnership-card{min-height:155px;border:0;border-top:0;border-right:1px solid rgba(255,255,255,.13);background:transparent!important;color:#fff;padding:22px 20px;display:flex;flex-direction:column}
+body[data-page="partnership"] .partnership-card:last-child{border-right:0}
+body[data-page="partnership"] .partnership-card:nth-child(2){background:#242832!important;transform:translateY(10px);border-top:3px solid #d8b76e}
+body[data-page="partnership"] .partnership-card:nth-child(1){border-top:3px solid #b5122a}
+body[data-page="partnership"] .partnership-card:nth-child(3){border-top:3px solid #fff}
+body[data-page="partnership"] .partnership-card .number{color:#e3c27b;font-size:36px}
+body[data-page="partnership"] .partnership-card h3{color:#fff;margin:10px 0 7px}
+body[data-page="partnership"] .partnership-card p{color:#c8cbd1}
+body[data-page="partnership"] .product-grid{gap:22px;align-items:stretch}
+body[data-page="partnership"] .product-card{border:0;border-bottom:3px solid #b5122a;box-shadow:0 12px 30px rgba(20,15,20,.08);overflow:hidden}
+body[data-page="partnership"] .product-card:nth-child(2){border-bottom-color:#c6a45e}
+body[data-page="partnership"] .product-card:nth-child(2) .product-photo{background:linear-gradient(145deg,#d8c18e,#7e1729 65%,#171a20);color:#fff}
+body[data-page="partnership"] .product-photo{min-height:250px}
+body[data-page="partnership"] .part-section#partner-products,
+body[data-page="partnership"] .part-section#partner-services,
+body[data-page="partnership"] .part-section#exclusive-offers{background:#f5f3ef;padding:20px 18px;margin:0;min-width:0}
+body[data-page="partnership"] .part-section#partner-products .part-heading,
+body[data-page="partnership"] .part-section#partner-services .part-heading,
+body[data-page="partnership"] .part-section#exclusive-offers .part-heading{display:block;margin-bottom:10px}
+body[data-page="partnership"] .part-section#partner-products .part-heading p,
+body[data-page="partnership"] .part-section#partner-services .part-heading p,
+body[data-page="partnership"] .part-section#exclusive-offers .part-heading p{margin-top:7px}
+body[data-page="partnership"] .part-empty{padding:13px 14px;text-align:left;border:0;border-left:3px solid #c6a45e;background:#fff}
+body[data-page="partnership"] .part-empty strong{font-size:17px;margin-bottom:3px}
+body[data-page="partnership"] .faq-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 14px;align-items:start}
+body[data-page="partnership"] .faq-list details{border:1px solid #e6dfd5;border-left:3px solid #b5122a;box-shadow:0 3px 10px rgba(20,15,20,.025)}
+body[data-page="partnership"] .faq-list summary{padding:12px 14px;font-size:10.5px}
+body[data-page="partnership"] .faq-answer{padding:0 14px 13px}
+body[data-page="partnership"] .faq-label{grid-column:1/-1;padding:10px 0 2px;color:#a10e29;font:900 18px 'Barlow Condensed';letter-spacing:.6px;border-bottom:1px solid #d8cbb8}
+@media(max-width:760px){
+ body[data-page="partnership"] .partnership-grid{grid-template-columns:1fr}
+ body[data-page="partnership"] .partnership-card{min-height:0;border-right:0;border-bottom:1px solid rgba(255,255,255,.13);padding:16px 18px}
+ body[data-page="partnership"] .partnership-card:nth-child(2){transform:none}
+ body[data-page="partnership"] .partnership-card:last-child{border-bottom:0}
+ body[data-page="partnership"] .product-photo{min-height:175px}
+ body[data-page="partnership"] .faq-list{grid-template-columns:1fr}
+ body[data-page="partnership"] .faq-label{grid-column:1}
+}
+
 </style>
 </head>
 <body data-page="partnership">
@@ -119,6 +164,7 @@ body[data-page="partnership"] .content-wrap{padding:26px 0 58px}
   </div>
  </section>
 
+ <div class="partner-opportunities">
  <section class="part-section" id="partner-products">
   <div class="part-heading"><div><p class="eyebrow">PRODUK MITRA</p><h2>PARTNER <em>PRODUCTS</em></h2></div><p>Produk dari mitra resmi yang telah disetujui pengelola. Pembelian diarahkan ke toko atau kontak resmi mitra.</p></div>
   <div class="part-empty"><strong>PARTNER PRODUCTS</strong>Produk mitra akan ditampilkan setelah kerja sama disetujui dan informasi resmi diterima.</div>
@@ -131,6 +177,8 @@ body[data-page="partnership"] .content-wrap{padding:26px 0 58px}
   <div class="part-heading"><div><p class="eyebrow">PROMO MITRA</p><h2>EXCLUSIVE <em>OFFERS</em></h2></div><p>Penawaran khusus dari mitra resmi. Setiap promo mencantumkan sasaran penerima, masa berlaku, dan ketentuan yang berlaku.</p></div>
   <div class="part-empty"><strong>EXCLUSIVE OFFERS</strong>Penawaran akan ditampilkan ketika tersedia promo aktif dari mitra resmi.</div>
  </section>
+ </div>
+
 
  <section class="part-section" id="official-partners">
   <div class="part-heading"><div><p class="eyebrow">NETWORK & COLLABORATION</p><h2>OUR OFFICIAL <em>PARTNERS</em></h2></div><p>Logo dan identitas mitra resmi ditampilkan setelah memperoleh persetujuan dari pihak terkait.</p></div>
@@ -153,6 +201,7 @@ body[data-page="partnership"] .content-wrap{padding:26px 0 58px}
  <section class="part-section" id="faq">
   <div class="part-heading"><div><p class="eyebrow">INFORMASI PENTING</p><h2>FREQUENTLY ASKED <em>QUESTIONS</em></h2></div><p>Jawaban ringkas mengenai produk resmi, pemesanan, dan kerja sama BMW TEAM INDONESIA.</p></div>
   <div class="faq-list">
+   <div class="faq-label">PRODUK & PEMESANAN</div>
    <details><summary>Siapa yang boleh membeli BMW Official Products?</summary><div class="faq-answer">Pemesanan terbuka untuk anggota, atlet BMW TEAM INDONESIA, maupun masyarakat umum.</div></details>
    <details><summary>Bagaimana sistem pemesanan produk?</summary><div class="faq-answer">Produk menggunakan sistem pre-order (PO) dalam beberapa gelombang. Informasi periode pembukaan dan penutupan PO diumumkan oleh pengelola melalui saluran resmi.</div></details>
    <details><summary>Apakah tersedia pilihan ukuran?</summary><div class="faq-answer">Produk tersedia dalam berbagai ukuran. Untuk memastikan ukuran yang sesuai, silakan tanyakan langsung kepada pengelola melalui WhatsApp sebelum mengirim pesanan.</div></details>
@@ -162,6 +211,7 @@ body[data-page="partnership"] .content-wrap{padding:26px 0 58px}
    <details><summary>Bagaimana ketentuan pembayaran?</summary><div class="faq-answer">Pembayaran dapat dilakukan melalui DP, pembayaran penuh, atau mengikuti arahan pengelola. Setelah membayar, kirim bukti pembayaran ke WhatsApp pengelola.</div></details>
    <details><summary>Apakah harga produk sudah termasuk ongkos kirim?</summary><div class="faq-answer">Belum. Ongkos kirim dihitung terpisah sesuai tujuan pengiriman. Pengiriman tersedia ke seluruh Indonesia.</div></details>
    <details><summary>Bagaimana mengetahui konfirmasi dan perkembangan pesanan?</summary><div class="faq-answer">Pengelola akan mengirim konfirmasi melalui WhatsApp. Pembeli juga akan dimasukkan ke grup informasi PO apabila grup gelombang tersebut tersedia. Nomor resi diberikan melalui WhatsApp setelah pesanan dikirim.</div></details>
+   <div class="faq-label">KEMITRAAN & SPONSOR</div>
    <details><summary>Bagaimana cara mengajukan kerja sama atau menjadi sponsor?</summary><div class="faq-answer">Hubungi pengelola BMW TEAM INDONESIA melalui WhatsApp resmi dengan menyampaikan nama pihak, jenis kerja sama, produk/layanan atau bentuk dukungan yang ditawarkan, serta informasi kontak.</div></details>
    <details><summary>Apakah semua mitra dan produk akan langsung ditampilkan?</summary><div class="faq-answer">Tidak. Mitra, sponsor, produk, layanan, dan promosi hanya ditampilkan setelah mendapat persetujuan pengelola serta izin penayangan dari pihak terkait.</div></details>
   </div>
