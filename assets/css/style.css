@@ -2001,3 +2001,51 @@ body[data-page="news-piala-cekak"] .news-detail-logo img{max-width:min(100%,420p
  .nav-submenu a{border-left:2px solid rgba(200,167,94,.6);padding:10px 12px!important}
 }
 @media(prefers-reduced-motion:reduce){.main-nav,.nav-submenu,.menu-toggle,.menu-toggle .menu-icon i,.nav-group>summary:after{transition:none!important}}
+
+
+/* NAVIGATION ICON VISIBILITY FIX — MOBILE AND TABLET */
+@media (max-width:850px){
+  .nav-wrap{display:flex!important;flex-wrap:wrap!important;align-items:center!important;justify-content:space-between!important}
+  #site-header .menu-toggle{
+    display:inline-flex!important;
+    visibility:visible!important;
+    opacity:1!important;
+    align-items:center!important;
+    justify-content:center!important;
+    gap:10px!important;
+    min-width:54px!important;
+    min-height:48px!important;
+    position:relative!important;
+    z-index:20!important;
+  }
+  #site-header .menu-toggle .menu-icon{
+    display:inline-flex!important;
+    visibility:visible!important;
+    opacity:1!important;
+    width:24px!important;
+    height:19px!important;
+    flex:0 0 24px!important;
+    flex-direction:column!important;
+    justify-content:space-between!important;
+  }
+  #site-header .menu-toggle .menu-icon i{
+    display:block!important;
+    visibility:visible!important;
+    opacity:1!important;
+    width:24px!important;
+    height:2.5px!important;
+    min-height:2.5px!important;
+    margin:0!important;
+    border:0!important;
+    border-radius:3px!important;
+    background:#fff!important;
+    transform-origin:center!important;
+    transition:transform .28s ease,opacity .2s ease!important;
+  }
+  #site-header .menu-toggle .menu-icon i:nth-child(2){width:17px!important;margin-left:auto!important}
+  #site-header .menu-toggle[aria-expanded="true"] .menu-icon i:first-child{transform:translateY(8.25px) rotate(45deg)!important}
+  #site-header .menu-toggle[aria-expanded="true"] .menu-icon i:nth-child(2){opacity:0!important;transform:scaleX(0)!important}
+  #site-header .menu-toggle[aria-expanded="true"] .menu-icon i:last-child{transform:translateY(-8.25px) rotate(-45deg)!important}
+  #site-header .main-nav{display:flex!important;flex-basis:100%!important;width:100%!important;max-height:0!important;overflow:hidden!important;opacity:0!important;visibility:hidden!important;transition:max-height .4s ease,opacity .25s ease,visibility .25s ease!important}
+  #site-header .main-nav.open{display:flex!important;max-height:75vh!important;overflow-y:auto!important;opacity:1!important;visibility:visible!important}
+}
