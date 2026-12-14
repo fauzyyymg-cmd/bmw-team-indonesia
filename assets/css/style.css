@@ -1384,3 +1384,50 @@ body[data-page="achievements"] .achievement-detail-hero .achievement-championshi
   flex-basis:40%!important;width:40%!important;max-width:none!important;padding:0!important;
  }
 }
+
+
+/* CEKAK 2026 — LOGO DI ATAS, IDENTITAS BESAR DI BAWAH */
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-panel{
+ display:flex!important;flex-direction:column!important;align-items:center!important;
+ justify-content:center!important;gap:20px!important;text-align:center!important;
+ max-width:850px!important;margin:22px auto 0!important;padding:0!important;
+ border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;
+}
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-logo{
+ flex:0 0 auto!important;width:clamp(150px,22vw,205px)!important;
+ max-width:205px!important;aspect-ratio:4/3!important;height:auto!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;
+}
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-logo img{
+ width:100%!important;height:100%!important;object-fit:contain!important;
+ border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;
+}
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-info{
+ flex:0 1 auto!important;width:100%!important;min-width:0!important;
+ display:flex!important;flex-direction:column!important;align-items:center!important;
+ justify-content:center!important;gap:9px!important;text-align:center!important;
+}
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-year{
+ color:#f0d18d!important;font-size:clamp(34px,5vw,52px)!important;line-height:.95!important;
+}
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-info h1{
+ color:#fff!important;font-size:clamp(27px,4.2vw,44px)!important;
+ line-height:1.02!important;text-align:center!important;max-width:780px!important;
+}
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-generation{
+ width:auto!important;margin:2px 0 0!important;padding:0!important;border:0!important;
+ color:#f0d18d!important;font-size:clamp(14px,2vw,19px)!important;
+ letter-spacing:1.2px!important;line-height:1.2!important;text-align:center!important;
+}
+@media(max-width:600px){
+ body[data-page="achievements"] .achievement-detail-hero .achievement-championship-panel{
+  gap:15px!important;margin:18px auto 0!important;
+ }
+ body[data-page="achievements"] .achievement-detail-hero .achievement-championship-logo{
+  width:clamp(135px,43vw,175px)!important;max-width:175px!important;
+ }
+ body[data-page="achievements"] .achievement-detail-hero .achievement-championship-year{font-size:36px!important}
+ body[data-page="achievements"] .achievement-detail-hero .achievement-championship-info h1{font-size:clamp(25px,7vw,34px)!important}
+ body[data-page="achievements"] .achievement-detail-hero .achievement-championship-generation{font-size:14px!important;letter-spacing:.8px!important}
+}
