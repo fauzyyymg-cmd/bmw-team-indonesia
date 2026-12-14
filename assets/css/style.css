@@ -1148,3 +1148,49 @@ body[data-page="branches"] .page-hero{
 @media(max-width:600px){
  .athlete-v1-table td{padding:11px 5px!important}
 }
+
+
+/* V1 ROSTER HEADING — LOGO ABOVE TEAM AND ATHLETE TITLE */
+.athlete-v1-heading{
+ display:flex!important;flex-direction:column!important;align-items:flex-start!important;
+ justify-content:flex-start!important;gap:13px!important;
+ margin:0 0 22px!important;padding:18px 20px!important;
+ border:1px solid rgba(180,145,75,.38)!important;
+ border-left:3px solid #b5122a!important;border-radius:9px!important;
+ background:linear-gradient(110deg,#fff 0%,#f8f6f0 100%)!important;
+ box-shadow:0 5px 16px rgba(25,37,56,.055)!important;
+}
+.athlete-v1-heading>img{
+ display:block!important;flex:none!important;width:156px!important;height:132px!important;
+ max-width:100%!important;object-fit:contain!important;object-position:left center!important;
+ margin:0!important;padding:9px!important;
+ border:1px solid rgba(180,145,75,.5)!important;border-radius:13px!important;
+ background:#fff!important;box-shadow:inset 0 0 0 3px rgba(224,194,126,.12)!important;
+}
+.athlete-v1-heading>div{
+ min-width:0!important;width:100%!important;display:flex!important;
+ flex-direction:column!important;align-items:flex-start!important;
+ justify-content:center!important;gap:5px!important;
+}
+.athlete-v1-heading .eyebrow{
+ margin:0!important;color:#9b7838!important;font-family:'Manrope',sans-serif!important;
+ font-size:10px!important;font-weight:900!important;letter-spacing:1.15px!important;line-height:1.25!important;
+}
+.athlete-v1-heading h2{
+ margin:0!important;color:#192538!important;font-family:'Barlow Condensed',sans-serif!important;
+ font-size:clamp(27px,3.5vw,36px)!important;font-weight:900!important;
+ letter-spacing:.5px!important;line-height:.98!important;
+}
+.athlete-v1-heading span{
+ display:inline-flex!important;align-items:center!important;margin:3px 0 0!important;
+ padding:5px 9px!important;border-radius:4px!important;background:#192538!important;
+ color:#fff!important;font-family:'Manrope',sans-serif!important;font-size:9px!important;
+ font-weight:800!important;letter-spacing:.85px!important;line-height:1!important;
+}
+@media(max-width:600px){
+ .athlete-v1-heading{gap:11px!important;margin-bottom:16px!important;padding:13px!important}
+ .athlete-v1-heading>img{width:138px!important;height:116px!important;padding:8px!important}
+ .athlete-v1-heading .eyebrow{font-size:9px!important;letter-spacing:.75px!important}
+ .athlete-v1-heading h2{font-size:27px!important}
+ .athlete-v1-heading span{font-size:8px!important;padding:5px 7px!important}
+}
