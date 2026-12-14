@@ -831,3 +831,33 @@ body[data-page="branches"] .page-hero{
  .achievement-detail-section .achievement-medal-table th:nth-child(4),
  .achievement-detail-section .achievement-medal-table td:nth-child(4){width:32%!important}
 }
+
+
+/* NEWS ARTICLE — PIALA CEKAK HARIMAU MALAYSIA OPEN 2026 */
+.news-archive{padding:clamp(30px,5vw,64px) 0}
+.news-feature{display:grid;grid-template-columns:minmax(0, .92fr) minmax(0,1.08fr);gap:clamp(22px,4vw,46px);align-items:center;background:#fff;border:1px solid rgba(180,145,75,.28);border-radius:12px;overflow:hidden;box-shadow:0 8px 28px rgba(21,30,45,.045)}
+.news-feature-visual{min-height:100%;display:flex;align-items:center;justify-content:center;padding:clamp(18px,4vw,42px);background:linear-gradient(145deg,#f8f6f1,#fff)}
+.news-feature-visual img{display:block;width:100%;max-width:480px;height:auto;object-fit:contain}
+.news-feature-copy{padding:clamp(22px,4vw,42px) clamp(20px,3vw,34px) clamp(22px,4vw,42px) 0}
+.news-kicker{display:inline-block;color:#a30f27;font-size:10px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:12px}
+.news-feature-copy h2{font-family:'Barlow Condensed',sans-serif;color:#192538;font-size:clamp(27px,3.5vw,42px);line-height:1.05;text-transform:uppercase;margin:0 0 14px}
+.news-meta{display:flex;flex-wrap:wrap;gap:8px 16px;color:#776f63;font-size:11px;font-weight:700;margin-bottom:18px}
+.news-feature-copy p{color:#555d68;font-size:13px;line-height:1.85;margin:0 0 12px}
+.news-result-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0 14px}
+.news-result-item{padding:13px 10px;text-align:center;background:#f8f6f1;border:1px solid rgba(180,145,75,.22);border-radius:8px}
+.news-result-item strong{display:block;color:#192538;font-family:'Barlow Condensed',sans-serif;font-size:27px;line-height:1}
+.news-result-item span{display:block;margin-top:5px;color:#786b52;font-size:9px;font-weight:800;letter-spacing:1px}
+.news-total{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 15px;background:#192538;color:#fff;border-radius:8px}
+.news-total span{font-size:10px;font-weight:800;letter-spacing:1.2px}
+.news-total strong{font-family:'Barlow Condensed',sans-serif;font-size:25px;color:#e2c27f}
+.news-editorial-note{margin-top:18px;padding-top:14px;border-top:1px solid #eee9df;color:#80796f;font-size:11px;line-height:1.7}
+@media(max-width:700px){
+ .news-feature{grid-template-columns:1fr;gap:0}
+ .news-feature-visual{min-height:0;padding:20px}
+ .news-feature-visual img{max-width:330px;max-height:230px}
+ .news-feature-copy{padding:8px 20px 22px}
+ .news-result-grid{gap:7px}
+ .news-result-item{padding:11px 5px}
+ .news-result-item strong{font-size:24px}
+ .news-total{padding:11px 12px}
+}
