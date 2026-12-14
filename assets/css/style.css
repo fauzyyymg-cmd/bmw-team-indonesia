@@ -1431,3 +1431,48 @@ body[data-page="achievements"] .achievement-detail-hero .achievement-championshi
  body[data-page="achievements"] .achievement-detail-hero .achievement-championship-info h1{font-size:clamp(25px,7vw,34px)!important}
  body[data-page="achievements"] .achievement-detail-hero .achievement-championship-generation{font-size:14px!important;letter-spacing:.8px!important}
 }
+
+
+/* CEKAK 2026 — LOGO LEBIH BESAR, DEKAT HEADER; TEKS RATA KIRI */
+body[data-page="achievements"] .achievement-detail-hero{
+ padding-top:12px!important;
+}
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-panel{
+ width:100%!important;max-width:none!important;
+ margin:0!important;padding:0!important;
+ display:flex!important;flex-direction:column!important;
+ align-items:center!important;justify-content:flex-start!important;
+ gap:12px!important;text-align:left!important;
+}
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-logo{
+ flex:0 0 auto!important;width:clamp(190px,25vw,235px)!important;
+ max-width:235px!important;height:auto!important;aspect-ratio:4/3!important;
+ margin:0 auto!important;display:flex!important;
+ align-items:center!important;justify-content:center!important;
+}
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-logo img{
+ width:100%!important;height:100%!important;object-fit:contain!important;
+ object-position:center!important;
+}
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-info{
+ width:100%!important;max-width:none!important;
+ display:flex!important;flex-direction:column!important;
+ align-items:flex-start!important;justify-content:flex-start!important;
+ gap:8px!important;text-align:left!important;
+}
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-year,
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-info h1,
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-generation{
+ width:100%!important;max-width:none!important;text-align:left!important;
+}
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-generation{
+ margin:0!important;
+}
+@media(max-width:650px){
+ body[data-page="achievements"] .achievement-detail-hero{padding-top:8px!important}
+ body[data-page="achievements"] .achievement-detail-hero .achievement-championship-panel{gap:9px!important}
+ body[data-page="achievements"] .achievement-detail-hero .achievement-championship-logo{
+  width:clamp(175px,52vw,195px)!important;max-width:195px!important;
+ }
+ body[data-page="achievements"] .achievement-detail-hero .achievement-championship-info{gap:7px!important}
+}
