@@ -1783,3 +1783,44 @@ body[data-page="achievements"] .achievement-total-row>b{
  body[data-page="achievements"] .achievement-total-row>div{gap:5px!important;font-size:7px!important}
  body[data-page="achievements"] .achievement-total-row>b{font-size:15px!important}
 }
+
+
+/* CEKAK 2026 — TOTAL MEDALS SEJAJAR DENGAN KOLOM TABEL MEDALI */
+body[data-page="achievements"] .achievement-total-row{
+ display:grid!important;
+ grid-template-columns:7% 43% 25% 25%!important;
+ align-items:center!important;
+ gap:0!important;
+ padding:13px 10px!important;
+}
+body[data-page="achievements"] .achievement-total-row>strong{
+ grid-column:2!important;
+ justify-self:start!important;
+ text-align:left!important;
+ white-space:nowrap!important;
+}
+body[data-page="achievements"] .achievement-total-row>div{
+ grid-column:3!important;
+ justify-self:start!important;
+ display:flex!important;
+ align-items:center!important;
+ flex-wrap:wrap!important;
+ gap:8px!important;
+ white-space:normal!important;
+}
+body[data-page="achievements"] .achievement-total-row>b{
+ grid-column:4!important;
+ justify-self:start!important;
+ text-align:left!important;
+ white-space:nowrap!important;
+}
+@media(max-width:600px){
+ body[data-page="achievements"] .achievement-total-row{
+  grid-template-columns:8% 42% 25% 25%!important;
+  gap:0!important;
+  padding:12px 5px!important;
+ }
+ body[data-page="achievements"] .achievement-total-row>strong{font-size:8px!important}
+ body[data-page="achievements"] .achievement-total-row>div{gap:4px!important;font-size:7px!important}
+ body[data-page="achievements"] .achievement-total-row>b{font-size:14px!important}
+}
