@@ -1690,3 +1690,64 @@ body[data-page="achievements"] .achievement-medal-heading + .achievement-table-w
   letter-spacing:0!important;
  }
 }
+
+
+/* CEKAK 2026 — TOTAL MEDALS SEIRAMA DENGAN TABEL, TANPA JARAK KOSONG */
+body[data-page="achievements"] .achievement-total-row{
+ display:flex!important;
+ align-items:center!important;
+ justify-content:flex-start!important;
+ flex-wrap:nowrap!important;
+ gap:12px!important;
+ margin:-42px 0 42px!important;
+ padding:13px 10px!important;
+ color:#263142!important;
+ background:transparent!important;
+ border:0!important;
+ border-top:1px solid #bda779!important;
+ border-bottom:1px solid #dedbd4!important;
+}
+body[data-page="achievements"] .achievement-total-row>strong{
+ flex:0 0 auto!important;
+ margin:0!important;
+ color:#8b6d31!important;
+ font-size:10px!important;
+ letter-spacing:.7px!important;
+}
+body[data-page="achievements"] .achievement-total-row>div{
+ display:flex!important;
+ align-items:center!important;
+ justify-content:flex-start!important;
+ flex:0 1 auto!important;
+ width:auto!important;
+ order:initial!important;
+ gap:10px!important;
+ margin:0!important;
+ font-size:9px!important;
+}
+body[data-page="achievements"] .achievement-total-row>b{
+ flex:0 0 auto!important;
+ margin:0!important;
+ color:#263142!important;
+ font-size:18px!important;
+}
+@media(max-width:600px){
+ body[data-page="achievements"] .achievement-total-row{
+  align-items:center!important;
+  flex-wrap:wrap!important;
+  gap:8px 10px!important;
+  padding:12px 5px!important;
+  margin-top:-32px!important;
+ }
+ body[data-page="achievements"] .achievement-total-row>strong{font-size:9px!important}
+ body[data-page="achievements"] .achievement-total-row>div{
+  flex:0 1 auto!important;
+  width:auto!important;
+  gap:8px!important;
+  font-size:8px!important;
+ }
+ body[data-page="achievements"] .achievement-total-row>b{
+  margin-left:0!important;
+  font-size:17px!important;
+ }
+}
