@@ -16,6 +16,22 @@
     body[data-page="team"] .team-kicker{margin:0 0 9px;color:#9a762d;font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
     body[data-page="team"] .team-intro h2{margin:0;color:#b5122a;font-family:"Barlow Condensed",sans-serif;font-size:clamp(32px,5vw,48px);font-weight:800;line-height:1.02}
     body[data-page="team"] .team-intro p{margin:13px auto 0;max-width:650px;color:#66616a;font-size:14px;line-height:1.8}
+    body[data-page="team"] .team-submenu{display:flex;justify-content:center;gap:12px;margin:34px auto 28px;max-width:760px;padding:8px;background:#fff8f0;border:1px solid #ead9b8;box-shadow:0 8px 22px rgba(50,25,25,.045)}
+    body[data-page="team"] .team-submenu-btn{flex:1;min-height:52px;padding:12px 18px;border:1px solid transparent;background:transparent;color:#8e1729;font:800 13px/1.3 "Manrope",sans-serif;letter-spacing:.035em;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+    body[data-page="team"] .team-submenu-btn:hover{border-color:#d7bd82;background:#fff}
+    body[data-page="team"] .team-submenu-btn.is-active{background:linear-gradient(135deg,#a90f27,#c91d36);color:#fff;border-color:#c49a43;box-shadow:0 6px 16px rgba(181,18,42,.16)}
+    body[data-page="team"] .team-tab-panel{max-width:1000px;margin:0 auto 30px;animation:teamPanelIn .24s ease both}
+    body[data-page="team"] .team-tab-panel[hidden]{display:none}
+    body[data-page="team"] .team-panel-heading{text-align:center;padding:28px 18px 22px;border-bottom:1px solid #eadfc9}
+    body[data-page="team"] .team-panel-heading span{color:#a17b32;font-size:10px;font-weight:900;letter-spacing:.2em}
+    body[data-page="team"] .team-panel-heading h3{margin:8px 0;color:#b5122a;font:800 clamp(27px,4vw,38px)/1 "Barlow Condensed",sans-serif}
+    body[data-page="team"] .team-panel-heading p{max-width:620px;margin:0 auto;color:#716b70;font-size:12px;line-height:1.7}
+    body[data-page="team"] .team-panel-empty{display:flex;align-items:center;justify-content:center;gap:18px;max-width:680px;margin:28px auto 0;padding:24px;border:1px solid #e8d7b0;background:linear-gradient(120deg,#fff,#fffaf5);box-shadow:0 9px 22px rgba(36,25,25,.045)}
+    body[data-page="team"] .team-panel-mark{display:grid;place-items:center;flex:0 0 62px;height:62px;border:1px solid #c49a43;background:#a9152b;color:#f5dfad;font:900 19px "Barlow Condensed",sans-serif}
+    body[data-page="team"] .team-panel-empty strong{color:#a9152b;font-size:14px}
+    body[data-page="team"] .team-panel-empty p{margin:5px 0 0;color:#716b70;font-size:12px;line-height:1.6}
+    @keyframes teamPanelIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+    @media(max-width:520px){body[data-page="team"] .team-submenu{gap:5px;padding:5px;margin:26px auto 22px}body[data-page="team"] .team-submenu-btn{min-height:54px;padding:9px 6px;font-size:10px}body[data-page="team"] .team-panel-empty{margin:20px 8px 0;padding:17px;gap:12px}body[data-page="team"] .team-panel-mark{flex-basis:50px;height:50px}}
     body[data-page="team"] .branch-tree{margin:42px 0 30px;position:relative}
     body[data-page="team"] .branch-tree-heading{text-align:center;margin-bottom:24px}
     body[data-page="team"] .branch-tree-heading h3{margin:0;color:#b5122a;font:800 clamp(27px,4vw,38px)/1 "Barlow Condensed",sans-serif}
@@ -60,6 +76,22 @@
           <h2>STRUKTUR KEPENGURUSAN</h2>
           <p>Halaman ini disiapkan untuk menampilkan susunan pengurus dan tim pendukung BMW TEAM INDONESIA secara jelas. Nama, foto, jabatan, dan masa bakti akan diisi berdasarkan susunan resmi yang telah disetujui.</p>
         </div>
+        <nav class="team-submenu" aria-label="Menu kepengurusan">
+          <button class="team-submenu-btn is-active" type="button" data-team-tab="pusat" aria-controls="team-panel-pusat" aria-selected="true">KEPENGURUSAN PUSAT</button>
+          <button class="team-submenu-btn" type="button" data-team-tab="cabang" aria-controls="team-panel-cabang" aria-selected="false">HIERARKI KEPENGURUSAN CABANG</button>
+        </nav>
+        <section class="team-tab-panel is-active" id="team-panel-pusat" data-team-panel="pusat">
+          <div class="team-panel-heading">
+            <span>BMW TEAM INDONESIA</span>
+            <h3>KEPENGURUSAN PUSAT</h3>
+            <p>Susunan pengurus pusat akan ditampilkan berdasarkan struktur resmi yang telah disetujui.</p>
+          </div>
+          <div class="team-panel-empty">
+            <span class="team-panel-mark">BMW</span>
+            <div><strong>Susunan pengurus pusat</strong><p>Data nama, jabatan, dan masa bakti menunggu konfirmasi resmi.</p></div>
+          </div>
+        </section>
+        <section class="team-tab-panel" id="team-panel-cabang" data-team-panel="cabang" hidden>
         <section class="branch-tree" aria-labelledby="branchTreeTitle">
           <div class="branch-tree-heading">
             <h3 id="branchTreeTitle">HIERARKI KEPENGURUSAN CABANG</h3>
@@ -99,10 +131,30 @@
           </div>
 
         </section>
+        </section>
       </div>
     </section>
   </main>
   <div id="site-footer"></div>
+  <script>
+    (() => {
+      const buttons = document.querySelectorAll('[data-team-tab]');
+      const panels = document.querySelectorAll('[data-team-panel]');
+      buttons.forEach(button => button.addEventListener('click', () => {
+        const selected = button.dataset.teamTab;
+        buttons.forEach(item => {
+          const active = item === button;
+          item.classList.toggle('is-active', active);
+          item.setAttribute('aria-selected', String(active));
+        });
+        panels.forEach(panel => {
+          const active = panel.dataset.teamPanel === selected;
+          panel.hidden = !active;
+          panel.classList.toggle('is-active', active);
+        });
+      }));
+    })();
+  </script>
   <script src="assets/js/site.js?v=bmw-footer-social-20261214-v1"></script>
 </body>
 </html>
