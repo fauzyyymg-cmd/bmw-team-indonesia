@@ -1476,3 +1476,22 @@ body[data-page="achievements"] .achievement-detail-hero .achievement-championshi
  }
  body[data-page="achievements"] .achievement-detail-hero .achievement-championship-info{gap:7px!important}
 }
+
+
+/* CEKAK 2026 — PERKECIL LOGO DAN RAPATKAN INFO TANGGAL */
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-logo{
+ width:clamp(155px,20vw,185px)!important;
+ max-width:185px!important;
+}
+body[data-page="achievements"] .achievement-detail-hero .achievement-championship-meta{
+ margin-top:-8px!important;
+}
+@media(max-width:650px){
+ body[data-page="achievements"] .achievement-detail-hero .achievement-championship-logo{
+  width:clamp(140px,43vw,165px)!important;
+  max-width:165px!important;
+ }
+ body[data-page="achievements"] .achievement-detail-hero .achievement-championship-meta{
+  margin-top:-7px!important;
+ }
+}
