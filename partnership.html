@@ -208,6 +208,18 @@ body[data-page="partnership"] .partnership-contact{margin-top:22px;padding:22px;
  body[data-page="partnership"] .portal-panel>.part-section,
  body[data-page="partnership"] .portal-panel>.partnership-process{padding:14px}
 }
+
+/* Product menu cards get a dedicated two-column row; remaining cards stay full width */
+body[data-page="partnership"] .partnership-portal{grid-template-columns:repeat(2,minmax(0,1fr))}
+body[data-page="partnership"] .partnership-portal a:not(.portal-product-card){grid-column:1/-1}
+body[data-page="partnership"] .partnership-portal a.portal-product-card{grid-column:span 1}
+@media(max-width:650px){
+ body[data-page="partnership"] .partnership-portal{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ body[data-page="partnership"] .partnership-portal a:not(.portal-product-card){grid-column:1/-1}
+ body[data-page="partnership"] .partnership-portal a.portal-product-card{grid-column:span 1;min-height:100px;padding:14px 42px 14px 14px}
+ body[data-page="partnership"] .partnership-portal a.portal-product-card strong{white-space:normal;overflow:visible;text-overflow:clip;font-size:clamp(15px,4vw,20px);line-height:1.05}
+ body[data-page="partnership"] .partnership-portal a.portal-product-card .portal-desc{white-space:normal;overflow:visible;text-overflow:clip;font-size:8px}
+}
 </style>
 </head>
 <body data-page="partnership">
@@ -221,9 +233,9 @@ body[data-page="partnership"] .partnership-contact{margin-top:22px;padding:22px;
   <p>Membangun sinergi untuk mendukung pembinaan, kesempatan, dan prestasi pencak silat.</p>
  </div>
 </section>
-<section class="content-wrap"><div class="container"><nav class="partnership-portal" aria-label="Menu Partnership"><a href="official-products.html"><small>PRODUK RESMI</small><strong>BMW OFFICIAL PRODUCTS</strong><span class="portal-desc">Jersey resmi &amp; pangsi BMW TEAM INDONESIA.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
+<section class="content-wrap"><div class="container"><nav class="partnership-portal" aria-label="Menu Partnership"><a class="portal-product-card" href="official-products.html"><small>PRODUK RESMI</small><strong>BMW OFFICIAL PRODUCTS</strong><span class="portal-desc">Jersey resmi &amp; pangsi BMW TEAM INDONESIA.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
 <a href="partnership-info.html"><small>KEMITRAAN</small><strong>TENTANG PARTNERSHIP</strong><span class="portal-desc">Kemitraan strategis, sponsor &amp; kolaborasi.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
-<a href="partner-products.html"><small>PRODUK MITRA</small><strong>PARTNER PRODUCTS</strong><span class="portal-desc">Produk resmi mitra yang telah disetujui.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
+<a class="portal-product-card" href="partner-products.html"><small>PRODUK MITRA</small><strong>PARTNER PRODUCTS</strong><span class="portal-desc">Produk resmi mitra yang telah disetujui.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
 <a href="partner-services.html"><small>LAYANAN MITRA</small><strong>PARTNER SERVICES</strong><span class="portal-desc">Layanan olahraga &amp; atlet dari mitra resmi.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
 <a href="exclusive-offers.html"><small>PROMO MITRA</small><strong>EXCLUSIVE OFFERS</strong><span class="portal-desc">Promo khusus dari mitra resmi.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
 <a href="official-partners.html"><small>MITRA RESMI</small><strong>OUR OFFICIAL PARTNERS</strong><span class="portal-desc">Identitas mitra resmi BMW TEAM INDONESIA.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
