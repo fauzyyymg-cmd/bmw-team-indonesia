@@ -38,8 +38,8 @@
     body[data-page="team"] .central-root:after{content:"";position:absolute;left:50%;top:100%;height:48px;border-left:2px solid #c49a43}
     body[data-page="team"] .central-root small{display:block;color:#f0dba9;font-size:9px;font-weight:900;letter-spacing:.18em}
     body[data-page="team"] .central-root h4{margin:8px 0 0;color:#fff;font:900 clamp(25px,4vw,34px)/1 "Barlow Condensed",sans-serif}
-    body[data-page="team"] .central-leads{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:650px;margin:0 auto 44px;padding-top:18px}
-    body[data-page="team"] .central-leads:before{content:"";position:absolute;top:0;left:25%;right:25%;border-top:2px solid #c49a43}
+    body[data-page="team"] .central-leads{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:850px;margin:0 auto 44px;padding-top:18px}
+    body[data-page="team"] .central-leads:before{content:"";position:absolute;top:0;left:16.66%;right:16.66%;border-top:2px solid #c49a43}
     body[data-page="team"] .central-lead{position:relative;padding:17px 12px;text-align:center;color:#fff;background:#a9152b;border:1px solid #c49a43;box-shadow:0 8px 20px rgba(36,25,25,.07)}
     body[data-page="team"] .central-lead:before{content:"";position:absolute;left:50%;bottom:100%;height:18px;border-left:2px solid #c49a43}
     body[data-page="team"] .central-lead strong{display:block;font:900 22px/1.1 "Barlow Condensed",sans-serif}
@@ -64,7 +64,7 @@
     body[data-page="team"] .branch-tree-person{padding-top:8px;margin-top:0}
     body[data-page="team"] .central-unit-feature{background:linear-gradient(160deg,#fffaf0,#f7edda);border-color:#d8bd80}
     body[data-page="team"] .central-note{margin:22px auto 0;max-width:760px;color:#777078;font-size:10px;line-height:1.7;text-align:center}
-    @media(max-width:760px){body[data-page="team"] .central-units{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px}body[data-page="team"] .central-leads{gap:12px}}
+    @media(max-width:760px){body[data-page="team"] .central-units{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px}body[data-page="team"] .central-leads{grid-template-columns:1fr;gap:12px;max-width:460px}}
     @media(max-width:420px){body[data-page="team"] .central-lead strong{font-size:19px}body[data-page="team"] .central-unit{padding:14px 8px}body[data-page="team"] .central-unit h4{font-size:12px}}
     body[data-page="team"] .branch-tree{margin:42px 0 30px;position:relative}
     body[data-page="team"] .branch-tree-heading{text-align:center;margin-bottom:24px}
@@ -132,10 +132,11 @@
             <p>Struktur kepengurusan pusat dan unsur pendukung organisasi BMW TEAM INDONESIA.</p>
           </div>
           <div class="central-tree" aria-label="Bagan pohon kepengurusan pusat">
-            <div class="central-root"><small>PIMPINAN TERTINGGI</small><h4>KETUA UMUM</h4><p>M FAISAL ALFAYDL</p></div>
+            <div class="central-root"><small>PIMPINAN TERTINGGI</small><h4>KETUA UMUM</h4><p>ABDUL WACHID</p></div>
             <div class="central-leads">
+              <article class="central-lead"><strong>WAKIL KETUA</strong><small>M FAISAL ALFAYADL</small></article>
               <article class="central-lead"><strong>KETUA HARIAN 1</strong><small>M USMAN BIN AFFAN</small></article>
-              <article class="central-lead"><strong>KETUA HARIAN 2</strong><small>GAGAH ALBIAN</small></article>
+              <article class="central-lead"><strong>KETUA HARIAN 2</strong><small>GAGAH ALIAN BINTANG</small></article>
             </div>
             <div class="central-coordination">
               <div class="central-coordination-title">KOORDINASI KETUA HARIAN</div>
@@ -143,7 +144,7 @@
                 <article class="central-unit"><span class="central-unit-tag">ADMINISTRASI</span><h4>SEKRETARIAT</h4><p>Sekretaris</p><p>Wakil Sekretaris</p></article>
                 <article class="central-unit"><span class="central-unit-tag">KEUANGAN</span><h4>BENDAHARA</h4><p>Bendahara</p><p>Wakil Bendahara</p></article>
                 <article class="central-unit"><span class="central-unit-tag">BIDANG ORGANISASI</span><h4>ORGANISASI &amp; KELEMBAGAAN</h4><p>Nama pengurus menunggu konfirmasi</p></article>
-                <article class="central-unit central-unit-feature"><span class="central-unit-tag">BIDANG PEMBINAAN</span><h4>PEMBINAAN &amp; PRESTASI</h4><p class="central-person"><strong>HEAD COACH</strong><span>M FAISAL ALFAYDL</span></p><p class="central-person"><strong>SPORT TERAPIS</strong><span>ALYA SABRINA MUJAKIRAHMAH</span></p></article>
+                <article class="central-unit central-unit-feature"><span class="central-unit-tag">BIDANG PEMBINAAN</span><h4>PEMBINAAN &amp; PRESTASI</h4><p class="central-person"><strong>HEAD COACH</strong><span>M FAISAL ALFAYADL</span></p><p class="central-person"><strong>AST COACH</strong><span>GAGAH ALIAN BINTANG</span></p><p class="central-person"><strong>SPORT TERAPIS</strong><span>ALYA SABRINA MUJAKIRAHMAH</span></p></article>
                 <article class="central-unit"><span class="central-unit-tag">BIDANG KOMPETISI</span><h4>KOMPETISI</h4><p>Nama pengurus menunggu konfirmasi</p></article>
                 <article class="central-unit"><span class="central-unit-tag">BIDANG KOMUNIKASI</span><h4>HUMAS &amp; MEDIA</h4><p>Nama pengurus menunggu konfirmasi</p></article>
                 <article class="central-unit"><span class="central-unit-tag">BIDANG OPERASIONAL</span><h4>PERLENGKAPAN</h4><p>Nama pengurus menunggu konfirmasi</p></article>
@@ -160,9 +161,9 @@
             <p>Susunan ketua cabang wilayah di bawah kepemimpinan nasional BMW TEAM INDONESIA.</p>
           </div>
           <div class="branch-tree-root">
-            <small>KETUA BMW TEAM INDONESIA</small>
-            <h3>M FAISAL ALFAYADL</h3>
-            <p>FOUNDER • MANAGER • HEAD COACH • KETUA</p>
+            <small>KETUA UMUM BMW TEAM INDONESIA</small>
+            <h3>ABDUL WACHID</h3>
+            <p>PIMPINAN PUSAT BMW TEAM INDONESIA</p>
           </div>
           <div class="branch-tree-grid">
             <article class="branch-tree-card">
