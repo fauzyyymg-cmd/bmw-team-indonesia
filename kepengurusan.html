@@ -26,12 +26,7 @@
     body[data-page="team"] .team-panel-heading span{color:#a17b32;font-size:10px;font-weight:900;letter-spacing:.2em}
     body[data-page="team"] .team-panel-heading h3{margin:8px 0;color:#b5122a;font:800 clamp(27px,4vw,38px)/1 "Barlow Condensed",sans-serif}
     body[data-page="team"] .team-panel-heading p{max-width:620px;margin:0 auto;color:#716b70;font-size:12px;line-height:1.7}
-    body[data-page="team"] .team-panel-empty{display:flex;align-items:center;justify-content:center;gap:18px;max-width:680px;margin:28px auto 0;padding:24px;border:1px solid #e8d7b0;background:linear-gradient(120deg,#fff,#fffaf5);box-shadow:0 9px 22px rgba(36,25,25,.045)}
-    body[data-page="team"] .team-panel-mark{display:grid;place-items:center;flex:0 0 62px;height:62px;border:1px solid #c49a43;background:#a9152b;color:#f5dfad;font:900 19px "Barlow Condensed",sans-serif}
-    body[data-page="team"] .team-panel-empty strong{color:#a9152b;font-size:14px}
-    body[data-page="team"] .team-panel-empty p{margin:5px 0 0;color:#716b70;font-size:12px;line-height:1.6}
     @keyframes teamPanelIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
-    @media(max-width:520px){body[data-page="team"] .team-submenu{gap:5px;padding:5px;margin:26px auto 22px}body[data-page="team"] .team-submenu-btn{min-height:54px;padding:9px 6px;font-size:10px}body[data-page="team"] .team-panel-empty{margin:20px 8px 0;padding:17px;gap:12px}body[data-page="team"] .team-panel-mark{flex-basis:50px;height:50px}}
 
     body[data-page="team"] .central-tree{max-width:1000px;margin:32px auto 24px}
     body[data-page="team"] .central-root{position:relative;max-width:460px;margin:0 auto 48px;padding:23px 18px;text-align:center;color:#fff;background:linear-gradient(135deg,#a90f27,#cf243b);border:1px solid #c49a43;box-shadow:0 12px 28px rgba(181,18,42,.16)}
@@ -40,8 +35,10 @@
     body[data-page="team"] .central-root h4{margin:8px 0 0;color:#fff;font:900 clamp(25px,4vw,34px)/1 "Barlow Condensed",sans-serif}
     body[data-page="team"] .central-leads{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:850px;margin:0 auto 44px;padding-top:18px}
     body[data-page="team"] .central-leads:before{content:"";position:absolute;top:0;left:16.66%;right:16.66%;border-top:2px solid #c49a43}
+    body[data-page="team"] .central-leads:after{content:"";position:absolute;left:16.66%;right:16.66%;bottom:-22px;border-top:2px solid #c49a43}
     body[data-page="team"] .central-lead{position:relative;padding:17px 12px;text-align:center;color:#fff;background:#a9152b;border:1px solid #c49a43;box-shadow:0 8px 20px rgba(36,25,25,.07)}
     body[data-page="team"] .central-lead:before{content:"";position:absolute;left:50%;bottom:100%;height:18px;border-left:2px solid #c49a43}
+    body[data-page="team"] .central-lead:after{content:"";position:absolute;left:50%;top:100%;height:22px;border-left:2px solid #c49a43}
     body[data-page="team"] .central-lead strong{display:block;font:900 22px/1.1 "Barlow Condensed",sans-serif}
     body[data-page="team"] .central-lead small{display:block;margin-top:6px;color:#f4dfb1;font-size:9px;font-weight:800;letter-spacing:.1em}
     body[data-page="team"] .central-coordination{position:relative;margin:0 auto 28px;padding-top:20px}
@@ -56,7 +53,6 @@
     body[data-page="team"] .central-unit .central-person strong{display:block;padding-bottom:5px;margin-bottom:5px;border-bottom:1px solid rgba(161,123,50,.55);color:#a17b32;font-size:8px;font-weight:900;letter-spacing:.08em}
     body[data-page="team"] .central-unit .central-person span{display:block;margin-top:3px;color:#625d62;font-size:9px;font-weight:800;letter-spacing:-.045em;white-space:nowrap}
     body[data-page="team"] .central-unit .central-unit-tag{display:block;margin-bottom:7px;color:#a17b32;font-size:8px;font-weight:900;letter-spacing:.13em}
-    /* Garis pemisah judul dan nama diterapkan konsisten pada seluruh kartu bagan */
     body[data-page="team"] .central-root h4{padding-bottom:9px;margin-bottom:9px;border-bottom:1px solid rgba(240,219,169,.8)}
     body[data-page="team"] .central-lead strong{padding-bottom:7px;border-bottom:1px solid rgba(240,219,169,.75)}
     body[data-page="team"] .central-unit h4{padding-bottom:8px;margin-bottom:9px;border-bottom:1px solid rgba(161,123,50,.5)}
@@ -64,7 +60,7 @@
     body[data-page="team"] .branch-tree-person{padding-top:8px;margin-top:0}
     body[data-page="team"] .central-unit-feature{background:linear-gradient(160deg,#fffaf0,#f7edda);border-color:#d8bd80}
     body[data-page="team"] .central-note{margin:22px auto 0;max-width:760px;color:#777078;font-size:10px;line-height:1.7;text-align:center}
-    @media(max-width:760px){body[data-page="team"] .central-units{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px}body[data-page="team"] .central-leads{grid-template-columns:1fr;gap:12px;max-width:460px}}
+    @media(max-width:760px){body[data-page="team"] .central-units{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px}body[data-page="team"] .central-leads{grid-template-columns:1fr;gap:12px;max-width:460px}body[data-page="team"] .central-leads:before,body[data-page="team"] .central-leads:after{display:none}body[data-page="team"] .central-root:after{height:24px}body[data-page="team"] .central-lead:before{height:18px}body[data-page="team"] .central-lead:after{display:none}body[data-page="team"] .central-coordination:before{height:22px}}
     @media(max-width:420px){body[data-page="team"] .central-lead strong{font-size:19px}body[data-page="team"] .central-unit{padding:14px 8px}body[data-page="team"] .central-unit h4{font-size:12px}}
     body[data-page="team"] .branch-tree{margin:42px 0 30px;position:relative}
     body[data-page="team"] .branch-tree-heading{text-align:center;margin-bottom:24px}
@@ -83,7 +79,6 @@
     body[data-page="team"] .branch-tree-card{position:relative;min-width:0;padding:20px 16px 17px;border:1px solid #e8d7b0;background:linear-gradient(160deg,#fff 0%,#fffafa 100%);box-shadow:0 9px 22px rgba(36,25,25,.055);text-align:center}
     body[data-page="team"] .branch-tree-card:before{content:"";position:absolute;left:50%;bottom:100%;height:20px;border-left:2px solid #c49a43}
     body[data-page="team"] .branch-tree-card:after{content:"";position:absolute;inset:5px;border:1px solid rgba(196,154,67,.18);pointer-events:none}
-    /* Watermark logo pada kartu pimpinan dan masing-masing cabang */
     body[data-page="team"] .branch-tree-root{isolation:isolate;overflow:visible}
     body[data-page="team"] .branch-tree-root:before{content:"";position:absolute;z-index:0;inset:0;background:url("assets/images/logo-bmw-indo.png") center/auto 78% no-repeat;opacity:.14;pointer-events:none}
     body[data-page="team"] .branch-tree-root>*{position:relative;z-index:1}
@@ -93,7 +88,6 @@
     body[data-page="team"] .branch-tree-card:nth-child(3){background-image:linear-gradient(rgba(255,255,255,.84),rgba(255,255,255,.84)),url("bangka-belitung.png")}
     body[data-page="team"] .branch-tree-card:nth-child(4){background-image:linear-gradient(rgba(255,255,255,.84),rgba(255,255,255,.84)),url("jakarta-timur.png")}
     body[data-page="team"] .branch-tree-card:nth-child(5){background-image:linear-gradient(rgba(255,255,255,.84),rgba(255,255,255,.84)),url("sulawesi-selatan.png")}
-
     body[data-page="team"] .branch-tree-card .branch-level{display:block;color:#a17b32;font-size:9px;font-weight:900;letter-spacing:.14em}
     body[data-page="team"] .branch-tree-card h4{margin:8px 0 13px;color:#a9152b;font:900 clamp(19px,2.5vw,25px)/1 "Barlow Condensed",sans-serif;white-space:nowrap;letter-spacing:-.035em}
     body[data-page="team"] .branch-tree-role{padding:10px 8px;background:#a9152b;color:#fff;font-size:9px;font-weight:900;letter-spacing:.08em}
@@ -101,123 +95,55 @@
     body[data-page="team"] .branch-tree-note{margin:20px auto 0;max-width:700px;color:#777078;font-size:10px;line-height:1.7;text-align:center}
     @media(max-width:760px){body[data-page="team"] .branch-tree-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 12px}body[data-page="team"] .branch-tree-card{grid-column:auto}body[data-page="team"] .branch-tree-card:nth-child(4),body[data-page="team"] .branch-tree-card:nth-child(5){grid-column:auto}body[data-page="team"] .branch-tree-grid:before{left:25%;right:25%}}
     @media(max-width:520px){body[data-page="team"] .branch-tree-root{padding:20px 13px;margin-bottom:45px}body[data-page="team"] .branch-tree-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:27px 6px;padding-top:14px}body[data-page="team"] .branch-tree-card{grid-column:span 2;padding:15px 5px 13px}body[data-page="team"] .branch-tree-card:nth-child(4){grid-column:2 / span 2}body[data-page="team"] .branch-tree-card:nth-child(5){grid-column:4 / span 2}body[data-page="team"] .branch-tree-grid:before{display:block;left:16.66%;right:16.66%}body[data-page="team"] .branch-tree-card:before{height:15px}body[data-page="team"] .branch-tree-card h4{font-size:clamp(10px,3vw,14px);white-space:nowrap;letter-spacing:-.045em;overflow-wrap:normal}body[data-page="team"] .branch-tree-role{font-size:7px;padding:8px 3px}body[data-page="team"] .branch-tree-person{font-size:9px}body[data-page="team"] .branch-tree-sub{text-align:center}body[data-page="team"] .branch-tree-sub span{font-size:8px;overflow-wrap:anywhere}}
+    @media(max-width:520px){body[data-page="team"] .team-submenu{gap:5px;padding:5px;margin:26px auto 22px}body[data-page="team"] .team-submenu-btn{min-height:54px;padding:9px 6px;font-size:10px}body[data-page="team"] .team-panel-empty{margin:20px 8px 0;padding:17px;gap:12px}body[data-page="team"] .team-panel-mark{flex-basis:50px;height:50px}}
   </style>
 </head>
 <body data-page="team">
   <div id="site-header"></div>
   <main>
-    <section class="page-hero">
-      <div class="container">
-        <div class="breadcrumb">BMW TEAM INDONESIA　/　KEPENGURUSAN</div>
-        <p class="eyebrow light">BMW TEAM INDONESIA</p>
-        <h1>KEPENGURUSAN</h1>
-        <p>Kenali jajaran pengurus, pelatih, dan unsur organisasi BMW TEAM INDONESIA.</p>
-      </div>
-    </section>
-    <section class="team-structure">
-      <div class="container">
-        <div class="team-intro">
-          <p class="team-kicker">Organisasi &amp; Pembinaan</p>
-          <h2>STRUKTUR KEPENGURUSAN</h2>
-          <p>Halaman ini menampilkan susunan pengurus dan tim pendukung BMW TEAM INDONESIA.</p>
+    <section class="page-hero"><div class="container"><div class="breadcrumb">BMW TEAM INDONESIA　/　KEPENGURUSAN</div><p class="eyebrow light">BMW TEAM INDONESIA</p><h1>KEPENGURUSAN</h1><p>Kenali jajaran pengurus, pelatih, dan unsur organisasi BMW TEAM INDONESIA.</p></div></section>
+    <section class="team-structure"><div class="container">
+      <div class="team-intro"><p class="team-kicker">Organisasi &amp; Pembinaan</p><h2>STRUKTUR KEPENGURUSAN</h2><p>Halaman ini menampilkan susunan pengurus dan tim pendukung BMW TEAM INDONESIA.</p></div>
+      <nav class="team-submenu" aria-label="Menu kepengurusan"><button class="team-submenu-btn is-active" type="button" data-team-tab="pusat" aria-controls="team-panel-pusat" aria-selected="true">KEPENGURUSAN PUSAT</button><button class="team-submenu-btn" type="button" data-team-tab="cabang" aria-controls="team-panel-cabang" aria-selected="false">HIERARKI KEPENGURUSAN CABANG</button></nav>
+      <section class="team-tab-panel is-active" id="team-panel-pusat" data-team-panel="pusat">
+        <div class="team-panel-heading"><span>BMW TEAM INDONESIA</span><h3>KEPENGURUSAN PUSAT</h3><p>Struktur kepengurusan pusat dan unsur pendukung organisasi BMW TEAM INDONESIA.</p></div>
+        <div class="central-tree" aria-label="Bagan pohon kepengurusan pusat">
+          <div class="central-root"><small>PIMPINAN TERTINGGI</small><h4>KETUA UMUM</h4><p>ABDUL WACHID</p></div>
+          <div class="central-leads">
+            <article class="central-lead"><strong>WAKIL KETUA</strong><small>M FAISAL ALFAYADL</small></article>
+            <article class="central-lead"><strong>KETUA HARIAN 1</strong><small>M USMAN BIN AFFAN</small></article>
+            <article class="central-lead"><strong>KETUA HARIAN 2</strong><small>GAGAH ALIAN BINTANG</small></article>
+          </div>
+          <div class="central-coordination"><div class="central-coordination-title">KOORDINASI KETUA HARIAN</div>
+            <div class="central-units">
+              <article class="central-unit"><span class="central-unit-tag">ADMINISTRASI</span><h4>SEKRETARIAT</h4><p>Sekretaris</p><p>Wakil Sekretaris</p></article>
+              <article class="central-unit"><span class="central-unit-tag">KEUANGAN</span><h4>BENDAHARA</h4><p>Bendahara</p><p>Wakil Bendahara</p></article>
+              <article class="central-unit"><span class="central-unit-tag">BIDANG ORGANISASI</span><h4>ORGANISASI &amp; KELEMBAGAAN</h4><p>Nama pengurus menunggu konfirmasi</p></article>
+              <article class="central-unit central-unit-feature"><span class="central-unit-tag">BIDANG PEMBINAAN</span><h4>PEMBINAAN &amp; PRESTASI</h4><p class="central-person"><strong>HEAD COACH</strong><span>M FAISAL ALFAYADL</span></p><p class="central-person"><strong>AST COACH</strong><span>GAGAH ALIAN BINTANG</span></p><p class="central-person"><strong>SPORT TERAPIS</strong><span>ALYA SABRINA MUJAKIRAHMAH</span></p></article>
+              <article class="central-unit"><span class="central-unit-tag">BIDANG KOMPETISI</span><h4>KOMPETISI</h4><p>Nama pengurus menunggu konfirmasi</p></article>
+              <article class="central-unit"><span class="central-unit-tag">BIDANG KOMUNIKASI</span><h4>HUMAS &amp; MEDIA</h4><p>Nama pengurus menunggu konfirmasi</p></article>
+              <article class="central-unit"><span class="central-unit-tag">BIDANG OPERASIONAL</span><h4>PERLENGKAPAN</h4><p>Nama pengurus menunggu konfirmasi</p></article>
+              <article class="central-unit"><span class="central-unit-tag">BIDANG TATA KELOLA</span><h4>HUKUM &amp; DISIPLIN</h4><p>Nama pengurus menunggu konfirmasi</p></article>
+            </div>
+          </div>
+          <p class="central-note">Bagan ini merupakan rancangan susunan. Penetapan nama, personel, dan pembagian kewenangan mengikuti keputusan resmi BMW TEAM INDONESIA.</p>
         </div>
-        <nav class="team-submenu" aria-label="Menu kepengurusan">
-          <button class="team-submenu-btn is-active" type="button" data-team-tab="pusat" aria-controls="team-panel-pusat" aria-selected="true">KEPENGURUSAN PUSAT</button>
-          <button class="team-submenu-btn" type="button" data-team-tab="cabang" aria-controls="team-panel-cabang" aria-selected="false">HIERARKI KEPENGURUSAN CABANG</button>
-        </nav>
-        <section class="team-tab-panel is-active" id="team-panel-pusat" data-team-panel="pusat">
-          <div class="team-panel-heading">
-            <span>BMW TEAM INDONESIA</span>
-            <h3>KEPENGURUSAN PUSAT</h3>
-            <p>Struktur kepengurusan pusat dan unsur pendukung organisasi BMW TEAM INDONESIA.</p>
-          </div>
-          <div class="central-tree" aria-label="Bagan pohon kepengurusan pusat">
-            <div class="central-root"><small>PIMPINAN TERTINGGI</small><h4>KETUA UMUM</h4><p>ABDUL WACHID</p></div>
-            <div class="central-leads">
-              <article class="central-lead"><strong>WAKIL KETUA</strong><small>M FAISAL ALFAYADL</small></article>
-              <article class="central-lead"><strong>KETUA HARIAN 1</strong><small>M USMAN BIN AFFAN</small></article>
-              <article class="central-lead"><strong>KETUA HARIAN 2</strong><small>GAGAH ALIAN BINTANG</small></article>
-            </div>
-            <div class="central-coordination">
-              <div class="central-coordination-title">KOORDINASI KETUA HARIAN</div>
-              <div class="central-units">
-                <article class="central-unit"><span class="central-unit-tag">ADMINISTRASI</span><h4>SEKRETARIAT</h4><p>Sekretaris</p><p>Wakil Sekretaris</p></article>
-                <article class="central-unit"><span class="central-unit-tag">KEUANGAN</span><h4>BENDAHARA</h4><p>Bendahara</p><p>Wakil Bendahara</p></article>
-                <article class="central-unit"><span class="central-unit-tag">BIDANG ORGANISASI</span><h4>ORGANISASI &amp; KELEMBAGAAN</h4><p>Nama pengurus menunggu konfirmasi</p></article>
-                <article class="central-unit central-unit-feature"><span class="central-unit-tag">BIDANG PEMBINAAN</span><h4>PEMBINAAN &amp; PRESTASI</h4><p class="central-person"><strong>HEAD COACH</strong><span>M FAISAL ALFAYADL</span></p><p class="central-person"><strong>AST COACH</strong><span>GAGAH ALIAN BINTANG</span></p><p class="central-person"><strong>SPORT TERAPIS</strong><span>ALYA SABRINA MUJAKIRAHMAH</span></p></article>
-                <article class="central-unit"><span class="central-unit-tag">BIDANG KOMPETISI</span><h4>KOMPETISI</h4><p>Nama pengurus menunggu konfirmasi</p></article>
-                <article class="central-unit"><span class="central-unit-tag">BIDANG KOMUNIKASI</span><h4>HUMAS &amp; MEDIA</h4><p>Nama pengurus menunggu konfirmasi</p></article>
-                <article class="central-unit"><span class="central-unit-tag">BIDANG OPERASIONAL</span><h4>PERLENGKAPAN</h4><p>Nama pengurus menunggu konfirmasi</p></article>
-                <article class="central-unit"><span class="central-unit-tag">BIDANG TATA KELOLA</span><h4>HUKUM &amp; DISIPLIN</h4><p>Nama pengurus menunggu konfirmasi</p></article>
-              </div>
-            </div>
-            <p class="central-note">Bagan ini merupakan rancangan susunan. Penetapan nama, personel, dan pembagian kewenangan mengikuti keputusan resmi BMW TEAM INDONESIA.</p>
-          </div>
-        </section>
-        <section class="team-tab-panel" id="team-panel-cabang" data-team-panel="cabang" hidden>
-        <section class="branch-tree" aria-labelledby="branchTreeTitle">
-          <div class="branch-tree-heading">
-            <h3 id="branchTreeTitle">HIERARKI KEPENGURUSAN CABANG</h3>
-            <p>Susunan ketua cabang wilayah di bawah kepemimpinan nasional BMW TEAM INDONESIA.</p>
-          </div>
-          <div class="branch-tree-root">
-            <small>KETUA UMUM BMW TEAM INDONESIA</small>
-            <h3>ABDUL WACHID</h3>
-            <p>PIMPINAN PUSAT BMW TEAM INDONESIA</p>
-          </div>
+      </section>
+      <section class="team-tab-panel" id="team-panel-cabang" data-team-panel="cabang" hidden>
+        <section class="branch-tree" aria-labelledby="branchTreeTitle"><div class="branch-tree-heading"><h3 id="branchTreeTitle">HIERARKI KEPENGURUSAN CABANG</h3><p>Susunan ketua cabang wilayah di bawah kepemimpinan nasional BMW TEAM INDONESIA.</p></div>
+          <div class="branch-tree-root"><small>KETUA UMUM BMW TEAM INDONESIA</small><h3>ABDUL WACHID</h3><p>PIMPINAN PUSAT BMW TEAM INDONESIA</p></div>
           <div class="branch-tree-grid">
-            <article class="branch-tree-card">
-              <span class="branch-level">CABANG 01</span><h4>JAWA BARAT</h4>
-              <div class="branch-tree-role">KETUA CABANG</div><p class="branch-tree-person">Nama menunggu konfirmasi</p>
-
-            </article>
-            <article class="branch-tree-card">
-              <span class="branch-level">CABANG 02</span><h4>SUMATERA UTARA</h4>
-              <div class="branch-tree-role">KETUA CABANG</div><p class="branch-tree-person">Nama menunggu konfirmasi</p>
-
-            </article>
-            <article class="branch-tree-card">
-              <span class="branch-level">CABANG 03</span><h4>BANGKA BELITUNG</h4>
-              <div class="branch-tree-role">KETUA CABANG</div><p class="branch-tree-person">M FERDINAND ALFAUZY</p>
-
-            </article>
-            <article class="branch-tree-card">
-              <span class="branch-level">CABANG 04</span><h4>JAKARTA TIMUR</h4>
-              <div class="branch-tree-role">KETUA CABANG</div><p class="branch-tree-person">Nama menunggu konfirmasi</p>
-
-            </article>
-            <article class="branch-tree-card">
-              <span class="branch-level">CABANG 05</span><h4>SULAWESI SELATAN</h4>
-              <div class="branch-tree-role">KETUA CABANG</div><p class="branch-tree-person">Nama menunggu konfirmasi</p>
-
-            </article>
+            <article class="branch-tree-card"><span class="branch-level">CABANG 01</span><h4>JAWA BARAT</h4><div class="branch-tree-role">KETUA CABANG</div><p class="branch-tree-person">Nama menunggu konfirmasi</p></article>
+            <article class="branch-tree-card"><span class="branch-level">CABANG 02</span><h4>SUMATERA UTARA</h4><div class="branch-tree-role">KETUA CABANG</div><p class="branch-tree-person">Nama menunggu konfirmasi</p></article>
+            <article class="branch-tree-card"><span class="branch-level">CABANG 03</span><h4>BANGKA BELITUNG</h4><div class="branch-tree-role">KETUA CABANG</div><p class="branch-tree-person">M FERDINAND ALFAUZY</p></article>
+            <article class="branch-tree-card"><span class="branch-level">CABANG 04</span><h4>JAKARTA TIMUR</h4><div class="branch-tree-role">KETUA CABANG</div><p class="branch-tree-person">Nama menunggu konfirmasi</p></article>
+            <article class="branch-tree-card"><span class="branch-level">CABANG 05</span><h4>SULAWESI SELATAN</h4><div class="branch-tree-role">KETUA CABANG</div><p class="branch-tree-person">Nama menunggu konfirmasi</p></article>
           </div>
-
         </section>
-        </section>
-      </div>
-    </section>
+      </section>
+    </div></section>
   </main>
   <div id="site-footer"></div>
-  <script>
-    (() => {
-      const buttons = document.querySelectorAll('[data-team-tab]');
-      const panels = document.querySelectorAll('[data-team-panel]');
-      buttons.forEach(button => button.addEventListener('click', () => {
-        const selected = button.dataset.teamTab;
-        buttons.forEach(item => {
-          const active = item === button;
-          item.classList.toggle('is-active', active);
-          item.setAttribute('aria-selected', String(active));
-        });
-        panels.forEach(panel => {
-          const active = panel.dataset.teamPanel === selected;
-          panel.hidden = !active;
-          panel.classList.toggle('is-active', active);
-        });
-      }));
-    })();
-  </script>
+  <script>(()=>{const buttons=document.querySelectorAll('[data-team-tab]');const panels=document.querySelectorAll('[data-team-panel]');buttons.forEach(button=>button.addEventListener('click',()=>{const selected=button.dataset.teamTab;buttons.forEach(item=>{const active=item===button;item.classList.toggle('is-active',active);item.setAttribute('aria-selected',String(active));});panels.forEach(panel=>{const active=panel.dataset.teamPanel===selected;panel.hidden=!active;panel.classList.toggle('is-active',active);});}));})();</script>
   <script src="assets/js/site.js?v=bmw-footer-social-20261214-v1"></script>
-</body>
-</html>
+</body></html>
