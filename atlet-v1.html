@@ -43,13 +43,10 @@
 .v1-modal-meta{display:grid;gap:8px;margin-top:5px}
 .v1-modal-meta small{display:block;color:#82786a;font-size:9px;font-weight:800;letter-spacing:1px}
 .v1-modal-meta strong{display:block;margin-top:2px;color:#293448;font-size:13px;font-weight:800}
-.v1-modal-results{padding:20px 24px 24px}
-.v1-modal-results h3{margin:0 0 13px;color:#202b3d;font-family:'Barlow Condensed',sans-serif;font-size:23px;font-weight:900;letter-spacing:1px}
-.v1-modal-result-table{width:100%;border-collapse:collapse;background:#fff}
-.v1-modal-result-table th,.v1-modal-result-table td{padding:11px 12px;border-bottom:1px solid #eee7dc;text-align:left;font-size:12px}
-.v1-modal-result-table th{color:#82786a;font-size:9px;letter-spacing:1px}
-.v1-modal-result-table td{color:#293448;font-weight:700}
-.v1-modal-medal{white-space:nowrap;font-size:10px;font-weight:900;letter-spacing:.5px}
+.v1-modal-results{padding:0 24px 22px}
+.v1-modal-result-line{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0;border-top:1px solid #eee7dc}
+.v1-modal-result-category{color:#293448;font-size:12px;font-weight:900;letter-spacing:.35px}
+.v1-modal-medal{white-space:nowrap;font-size:11px;font-weight:900;letter-spacing:.6px}
 .v1-modal-medal.gold{color:#9a701b}.v1-modal-medal.silver{color:#68717c}.v1-modal-medal.bronze{color:#98613e}
 .v1-modal-empty{padding:14px;background:#fff;color:#77736c;font-size:12px}
 @media(max-width:520px){.v1-modal{padding:10px}.v1-modal-dialog{max-height:92vh}.v1-modal-head{grid-template-columns:112px 1fr;min-height:190px}.v1-modal-photo,.v1-modal-photo img{min-height:190px}.v1-modal-identity{padding:18px 14px}.v1-modal-watermark{width:145px;height:145px;right:-15px}.v1-modal-name{font-size:24px}.v1-modal-meta strong{font-size:11px}.v1-modal-results{padding:17px 14px 20px}.v1-modal-result-table th,.v1-modal-result-table td{padding:10px 8px;font-size:11px}}
@@ -178,9 +175,9 @@
    }else{
     resultsSection.style.display='';
     if(result){
-     resultEl.innerHTML='<table class="v1-modal-result-table"><thead><tr><th>KATEGORI</th><th>MEDAL</th></tr></thead><tbody><tr><td>'+result[0]+'</td><td><span class="v1-modal-medal '+result[1].toLowerCase()+'">'+result[1]+'</span></td></tr></tbody></table>';
+     resultEl.innerHTML='<div class="v1-modal-result-line"><span class="v1-modal-result-category">'+result[0]+'</span><span class="v1-modal-medal '+result[1].toLowerCase()+'">'+result[1]+' MEDAL</span></div>';
     }else{
-     resultEl.innerHTML='<p class="v1-modal-empty">Belum ada perolehan medali yang tercatat pada daftar hasil Piala Cekak.</p>';
+     resultEl.innerHTML='<p class="v1-modal-empty">Data hasil belum tersedia.</p>';
     }
    }
    modal.classList.add('is-open');
