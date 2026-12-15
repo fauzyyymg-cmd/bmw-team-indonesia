@@ -28,11 +28,12 @@ body[data-page="partnership"] .content-wrap{padding:26px 0 58px}
 .partnership-step{border-left:2px solid #d8b76e;padding-left:13px}
 .partnership-step b{display:block;color:#e3c27b;font:900 19px 'Barlow Condensed';margin-bottom:5px}
 .partnership-step span{font-size:10.5px;line-height:1.7;color:#e4e5e8}
-.product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
-.product-card{background:#fff;border:1px solid #e7e0d7;display:grid;grid-template-columns:.9fr 1.1fr;min-width:0;box-shadow:0 8px 22px rgba(20,15,20,.045)}
-.product-photo{min-height:220px;background:linear-gradient(145deg,#181c25,#4a1521 58%,#b5122a);display:grid;place-items:center;padding:18px;text-align:center;color:#f0d38e;font:900 23px/1 'Barlow Condensed';letter-spacing:1px}
+.product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
+.product-card{background:#fff;border:1px solid #e7e0d7;border-bottom:4px solid #b5122a;display:flex;flex-direction:column;min-width:0;box-shadow:0 10px 26px rgba(20,15,20,.07);overflow:hidden}
+.product-card:nth-child(2){border-bottom-color:#c6a45e}
+.product-photo{min-height:285px;background:linear-gradient(145deg,#181c25,#4a1521 58%,#b5122a);display:grid;place-content:center;padding:18px;text-align:center;color:#f0d38e;font:900 23px/1 'Barlow Condensed';letter-spacing:1px}
 .product-photo small{display:block;color:#fff;font:700 9px Manrope;letter-spacing:1.5px;margin-top:8px}
-.product-info{padding:19px;display:flex;flex-direction:column;align-items:flex-start}
+.product-info{padding:21px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
 .product-kicker{font-size:9px;font-weight:900;letter-spacing:1.5px;color:#b5122a}
 .product-info h3{font:900 25px/1 'Barlow Condensed';margin:8px 0;color:#171a20}
 .product-price{font:900 25px 'Barlow Condensed';color:#a10e29;margin:2px 0 7px}
@@ -58,7 +59,7 @@ body[data-page="partnership"] .content-wrap{padding:26px 0 58px}
 .faq-answer{padding:0 16px 15px;color:#656c77;font-size:10.5px;line-height:1.8}
 .faq-answer a{color:#b5122a;font-weight:800;text-decoration:underline}
 .partnership-disclaimer{margin:17px 0 0;color:#858b94;font-size:9px;line-height:1.7}
-@media(max-width:760px){.product-grid{grid-template-columns:1fr}.product-card{grid-template-columns:.8fr 1.2fr}.product-photo{min-height:205px}}
+@media(max-width:760px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.product-card{display:flex}.product-photo{min-height:210px}}
 @media(max-width:650px){
  body[data-page="partnership"] .page-hero{padding:34px 0 30px}
  body[data-page="partnership"] .content-wrap{padding:13px 0 38px}
@@ -69,8 +70,9 @@ body[data-page="partnership"] .content-wrap{padding:26px 0 58px}
  .partnership-card h3{margin:9px 0 6px}
  .partnership-process{padding:20px 17px}
  .partnership-steps{grid-template-columns:1fr;gap:12px}
- .product-card{grid-template-columns:1fr}
- .product-photo{min-height:190px}
+ .product-grid{grid-template-columns:1fr;gap:14px}
+ .product-card{display:flex}
+ .product-photo{min-height:230px}
  .product-info{padding:16px}
  .partnership-contact{align-items:flex-start;flex-direction:column;padding:20px 0 8px}
  .partnership-contact .btn{width:100%}
@@ -89,11 +91,11 @@ body[data-page="partnership"] .partnership-card:nth-child(3){border-top:3px soli
 body[data-page="partnership"] .partnership-card .number{color:#e3c27b;font-size:36px}
 body[data-page="partnership"] .partnership-card h3{color:#fff;margin:10px 0 7px}
 body[data-page="partnership"] .partnership-card p{color:#c8cbd1}
-body[data-page="partnership"] .product-grid{gap:22px;align-items:stretch}
-body[data-page="partnership"] .product-card{border:0;border-bottom:3px solid #b5122a;box-shadow:0 12px 30px rgba(20,15,20,.08);overflow:hidden}
+body[data-page="partnership"] .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:stretch}
+body[data-page="partnership"] .product-card{border:0;border-bottom:4px solid #b5122a;box-shadow:0 12px 30px rgba(20,15,20,.08);overflow:hidden}
 body[data-page="partnership"] .product-card:nth-child(2){border-bottom-color:#c6a45e}
 body[data-page="partnership"] .product-card:nth-child(2) .product-photo{background:linear-gradient(145deg,#d8c18e,#7e1729 65%,#171a20);color:#fff}
-body[data-page="partnership"] .product-photo{min-height:250px}
+body[data-page="partnership"] .product-photo{min-height:300px}
 body[data-page="partnership"] .part-section#partner-products,
 body[data-page="partnership"] .part-section#partner-services,
 body[data-page="partnership"] .part-section#exclusive-offers{background:#f5f3ef;padding:20px 18px;margin:0;min-width:0}
@@ -204,10 +206,10 @@ body[data-page="partnership"] .content-wrap{padding:24px 0 48px}.subpage-back{di
   <p>Membangun sinergi untuk mendukung pembinaan, kesempatan, dan prestasi pencak silat.</p>
  </div>
 </section>
-<section class="content-wrap"><div class="container"><a class="subpage-back" href="partnership.html">← KEMBALI KE PARTNERSHIP</a><p class="eyebrow">PRODUK RESMI</p><h2 class="subpage-title">BMW OFFICIAL PRODUCTS</h2><section class="part-section" id="produk-resmi">
-  <div class="part-heading"><div><p class="eyebrow">BMW TEAM INDONESIA</p><h2>BMW <em>OFFICIAL PRODUCTS</em></h2></div><p>Produk resmi BMW TEAM INDONESIA tersedia untuk anggota, atlet, dan masyarakat umum melalui sistem pre-order.</p></div>
+<section class="content-wrap"><div class="container"><a class="subpage-back" href="partnership.html">← KEMBALI KE PARTNERSHIP</a><p class="eyebrow">PRODUK RESMI</p><h2 class="subpage-title">BMW <em>OFFICIAL PRODUCTS</em></h2><section class="part-section" id="produk-resmi">
+  <div class="part-heading"><p>Produk resmi BMW TEAM INDONESIA tersedia untuk anggota, atlet, dan masyarakat umum melalui sistem pre-order.</p></div>
   <div class="product-grid">
-   <details class="portal-panel product-panel"><summary>JERSEY RESMI BMW TEAM INDONESIA <span class="portal-chevron">+</span></summary><article class="product-card"><div class="product-photo">FOTO RESMI JERSEY<small>SLOT FOTO PRODUK</small></div><div class="product-info"><span class="product-kicker">OFFICIAL TEAM APPAREL</span><h3>JERSEY RESMI BMW TEAM INDONESIA</h3><div class="product-price">Rp130.000</div><p>Satu desain untuk kebutuhan pertandingan maupun latihan. Tersedia dalam berbagai ukuran.</p><div class="product-meta"><span>PRE-ORDER</span><span>BERBAGAI UKURAN</span><span>HARGA TETAP</span></div><a class="btn btn-red" target="_blank" rel="noopener noreferrer" href="https://wa.me/6289664262810?text=Halo%20Pengelola%20BMW%20TEAM%20INDONESIA%2C%20saya%20ingin%20menanyakan%20informasi%20gelombang%20PO%20Jersey%20Resmi.%20Mohon%20informasi%20status%20PO%20dan%20cara%20pemesanan.">TANYAKAN PO VIA WHATSAPP ↗</a><p class="po-note">Status gelombang PO mengikuti pengumuman pengelola. Harga belum termasuk ongkos kirim.</p></div></article></details>
-   <details class="portal-panel product-panel"><summary>BAJU SILAT (PANGSI) BMW TEAM INDONESIA <span class="portal-chevron">+</span></summary><article class="product-card"><div class="product-photo">FOTO RESMI PANGSI<small>SLOT FOTO PRODUK</small></div><div class="product-info"><span class="product-kicker">OFFICIAL TEAM APPAREL</span><h3>BAJU SILAT (PANGSI) BMW TEAM INDONESIA</h3><div class="product-price">Rp325.000</div><p>Baju silat resmi BMW TEAM INDONESIA. Tersedia dalam berbagai ukuran.</p><div class="product-meta"><span>PRE-ORDER</span><span>BERBAGAI UKURAN</span><span>HARGA TETAP</span></div><a class="btn btn-red" target="_blank" rel="noopener noreferrer" href="https://wa.me/6289664262810?text=Halo%20Pengelola%20BMW%20TEAM%20INDONESIA%2C%20saya%20ingin%20menanyakan%20informasi%20gelombang%20PO%20Baju%20Silat%20(Pangsi).%20Mohon%20informasi%20status%20PO%20dan%20cara%20pemesanan.">TANYAKAN PO VIA WHATSAPP ↗</a><p class="po-note">Status gelombang PO mengikuti pengumuman pengelola. Harga belum termasuk ongkos kirim.</p></div></article>
+   <article class="product-card"><div class="product-photo">FOTO RESMI JERSEY<small>SLOT FOTO PRODUK</small></div><div class="product-info"><span class="product-kicker">OFFICIAL TEAM APPAREL</span><h3>JERSEY RESMI BMW TEAM INDONESIA</h3><div class="product-price">Rp130.000</div><p>Satu desain untuk kebutuhan pertandingan maupun latihan. Tersedia dalam berbagai ukuran.</p><div class="product-meta"><span>PRE-ORDER</span><span>BERBAGAI UKURAN</span><span>HARGA TETAP</span></div><a class="btn btn-red" target="_blank" rel="noopener noreferrer" href="https://wa.me/6289664262810?text=Halo%20Pengelola%20BMW%20TEAM%20INDONESIA%2C%20saya%20ingin%20menanyakan%20informasi%20gelombang%20PO%20Jersey%20Resmi.%20Mohon%20informasi%20status%20PO%20dan%20cara%20pemesanan.">TANYAKAN PO VIA WHATSAPP ↗</a><p class="po-note">Status gelombang PO mengikuti pengumuman pengelola. Harga belum termasuk ongkos kirim.</p></div></article>
+   <article class="product-card"><div class="product-photo">FOTO RESMI PANGSI<small>SLOT FOTO PRODUK</small></div><div class="product-info"><span class="product-kicker">OFFICIAL TEAM APPAREL</span><h3>BAJU SILAT (PANGSI) BMW TEAM INDONESIA</h3><div class="product-price">Rp325.000</div><p>Baju silat resmi BMW TEAM INDONESIA. Tersedia dalam berbagai ukuran.</p><div class="product-meta"><span>PRE-ORDER</span><span>BERBAGAI UKURAN</span><span>HARGA TETAP</span></div><a class="btn btn-red" target="_blank" rel="noopener noreferrer" href="https://wa.me/6289664262810?text=Halo%20Pengelola%20BMW%20TEAM%20INDONESIA%2C%20saya%20ingin%20menanyakan%20informasi%20gelombang%20PO%20Baju%20Silat%20(Pangsi).%20Mohon%20informasi%20status%20PO%20dan%20cara%20pemesanan.">TANYAKAN PO VIA WHATSAPP ↗</a><p class="po-note">Status gelombang PO mengikuti pengumuman pengelola. Harga belum termasuk ongkos kirim.</p></div></article>
   </div>
  </section></div></section></main><div id="site-footer"></div><script src="assets/js/site.js?v=bmw-partnership-pages-20261215"></script></body></html>
