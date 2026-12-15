@@ -236,6 +236,41 @@ body[data-page="partnership"] nav.partnership-portal>a.portal-partner-card,
 body[data-page="partnership"] nav.partnership-portal>a.portal-service-card{grid-column:auto!important;min-width:0!important}
 body[data-page="partnership"] nav.partnership-portal>a:not(.portal-product-card):not(.portal-partner-card):not(.portal-service-card){grid-column:1/-1!important}
 @media(max-width:650px){body[data-page="partnership"] nav.partnership-portal{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}body[data-page="partnership"] nav.partnership-portal>a.portal-product-card,body[data-page="partnership"] nav.partnership-portal>a.portal-partner-card,body[data-page="partnership"] nav.partnership-portal>a.portal-service-card{grid-column:auto!important;min-height:100px!important;padding:14px 38px 14px 13px!important}body[data-page="partnership"] nav.partnership-portal>a.portal-product-card strong,body[data-page="partnership"] nav.partnership-portal>a.portal-partner-card strong,body[data-page="partnership"] nav.partnership-portal>a.portal-service-card strong{white-space:normal!important;font-size:clamp(14px,3.8vw,19px)!important;line-height:1.05!important}body[data-page="partnership"] nav.partnership-portal>a.portal-product-card .portal-desc,body[data-page="partnership"] nav.partnership-portal>a.portal-partner-card .portal-desc,body[data-page="partnership"] nav.partnership-portal>a.portal-service-card .portal-desc{white-space:normal!important;font-size:8px!important}}
+
+/* Professional partnership portal cards with clear category icons */
+body[data-page="partnership"] nav.partnership-portal{align-items:stretch;gap:14px!important;margin-top:4px}
+body[data-page="partnership"] nav.partnership-portal>a{position:relative;isolation:isolate;min-width:0;min-height:142px!important;padding:19px 52px 18px 82px!important;display:flex;flex-direction:column;justify-content:center;gap:7px!important;overflow:hidden;background:linear-gradient(115deg,#fff 0%,#faf8f5 100%)!important;color:#20232a!important;border:1px solid #e7dfd4!important;border-left:4px solid #b5122a!important;border-radius:4px;box-shadow:0 7px 20px rgba(25,25,30,.055);font-family:Manrope,sans-serif!important;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+body[data-page="partnership"] nav.partnership-portal>a:hover{transform:translateY(-3px);box-shadow:0 12px 25px rgba(25,25,30,.1);border-color:#d4c3a6!important}
+body[data-page="partnership"] nav.partnership-portal>a.portal-partner-card{border-left-color:#c5a15c!important;background:linear-gradient(115deg,#fff 0%,#fbf8ef 100%)!important}
+body[data-page="partnership"] nav.partnership-portal>a.portal-service-card{border-left-color:#333b48!important;background:linear-gradient(115deg,#fff 0%,#f3f5f7 100%)!important}
+body[data-page="partnership"] nav.partnership-portal>a .portal-icon{position:absolute;left:17px;top:50%;transform:translateY(-50%);width:49px;height:49px;display:grid;place-items:center;border-radius:12px;background:#f8e9ec;color:#b5122a}
+body[data-page="partnership"] nav.partnership-portal>a.portal-partner-card .portal-icon{background:#f5efdf;color:#96712f}
+body[data-page="partnership"] nav.partnership-portal>a.portal-service-card .portal-icon{background:#e9edf1;color:#354252}
+body[data-page="partnership"] nav.partnership-portal>a .portal-icon svg{width:26px;height:26px}
+body[data-page="partnership"] nav.partnership-portal>a small{display:block!important;margin:0!important;color:#a10e29!important;font:800 9px/1.2 Manrope,sans-serif!important;letter-spacing:1.35px}
+body[data-page="partnership"] nav.partnership-portal>a.portal-partner-card small{color:#96712f!important}
+body[data-page="partnership"] nav.partnership-portal>a.portal-service-card small{color:#354252!important}
+body[data-page="partnership"] nav.partnership-portal>a strong{display:block;color:#171a20!important;font:900 clamp(19px,2.1vw,27px)/1.02 'Barlow Condensed',sans-serif!important;letter-spacing:.15px;overflow-wrap:anywhere}
+body[data-page="partnership"] nav.partnership-portal>a .portal-desc{display:block;color:#68707b!important;font:500 10px/1.55 Manrope,sans-serif!important}
+body[data-page="partnership"] nav.partnership-portal>a .portal-arrow{position:absolute;right:17px;top:17px;color:#b5122a;font:700 17px Manrope;font-style:normal}
+body[data-page="partnership"] nav.partnership-portal>a.portal-partner-card .portal-arrow{color:#96712f}
+body[data-page="partnership"] nav.partnership-portal>a.portal-service-card .portal-arrow{color:#354252}
+body[data-page="partnership"] nav.partnership-portal>a:not(.portal-product-card):not(.portal-partner-card):not(.portal-service-card){min-height:76px!important;padding:15px 48px 15px 20px!important;background:#171a20!important;color:#fff!important;border:0!important;border-left:4px solid #c6a45e!important;border-radius:3px;box-shadow:none}
+body[data-page="partnership"] nav.partnership-portal>a:not(.portal-product-card):not(.portal-partner-card):not(.portal-service-card) small{color:#e2c47e!important}
+body[data-page="partnership"] nav.partnership-portal>a:not(.portal-product-card):not(.portal-partner-card):not(.portal-service-card) strong{color:#fff!important;font-size:21px!important}
+body[data-page="partnership"] nav.partnership-portal>a:not(.portal-product-card):not(.portal-partner-card):not(.portal-service-card) .portal-desc{color:#d5d8de!important}
+@media(max-width:650px){
+ body[data-page="partnership"] nav.partnership-portal{gap:9px!important}
+ body[data-page="partnership"] nav.partnership-portal>a{min-height:132px!important;padding:62px 12px 13px!important;justify-content:flex-start;gap:6px!important}
+ body[data-page="partnership"] nav.partnership-portal>a .portal-icon{left:12px;top:12px;transform:none;width:39px;height:39px;border-radius:10px}
+ body[data-page="partnership"] nav.partnership-portal>a .portal-icon svg{width:22px;height:22px}
+ body[data-page="partnership"] nav.partnership-portal>a .portal-arrow{right:11px;top:13px}
+ body[data-page="partnership"] nav.partnership-portal>a small{font-size:8px!important;letter-spacing:.8px}
+ body[data-page="partnership"] nav.partnership-portal>a strong{font-size:clamp(15px,4vw,19px)!important;line-height:1.03!important}
+ body[data-page="partnership"] nav.partnership-portal>a .portal-desc{font-size:8px!important;line-height:1.4!important}
+ body[data-page="partnership"] nav.partnership-portal>a:not(.portal-product-card):not(.portal-partner-card):not(.portal-service-card){min-height:72px!important;padding:13px 38px 13px 14px!important}
+ body[data-page="partnership"] nav.partnership-portal>a:not(.portal-product-card):not(.portal-partner-card):not(.portal-service-card) strong{font-size:19px!important}
+}
 </style>
 </head>
 <body data-page="partnership">
@@ -249,11 +284,11 @@ body[data-page="partnership"] nav.partnership-portal>a:not(.portal-product-card)
   <p>Membangun sinergi untuk mendukung pembinaan, kesempatan, dan prestasi pencak silat.</p>
  </div>
 </section>
-<section class="content-wrap"><div class="container"><nav class="partnership-portal" aria-label="Menu Partnership"><a class="portal-product-card" href="official-products.html"><small>PRODUK RESMI</small><strong>BMW OFFICIAL PRODUCTS</strong><span class="portal-desc">Jersey resmi &amp; pangsi BMW TEAM INDONESIA.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
+<section class="content-wrap"><div class="container"><nav class="partnership-portal" aria-label="Menu Partnership"><a class="portal-product-card" href="official-products.html"><span class="portal-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 7 9-4 9 4-9 4-9-4Z"/><path d="M3 7v10l9 4 9-4V7M12 11v10"/></svg></span><small>PRODUK RESMI</small><strong>BMW OFFICIAL PRODUCTS</strong><span class="portal-desc">Jersey resmi &amp; pangsi BMW TEAM INDONESIA.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
 <a class="portal-product-card" href="partner-products.html"><small>PRODUK MITRA</small><strong>PARTNER PRODUCTS</strong><span class="portal-desc">Produk resmi mitra yang telah disetujui.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
-<a class="portal-partner-card" href="sponsors.html"><small>SPONSOR</small><strong>SPONSORS &amp; SUPPORTING PARTNERS</strong><span class="portal-desc">Sponsor &amp; pihak pendukung yang disetujui.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
+<a class="portal-partner-card" href="sponsors.html"><span class="portal-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 12 2.2 2.2a2 2 0 0 0 2.8 0l4-4"/><path d="m3 9 4-4 4 2-3 3-3 3-2-4ZM21 9l-4-4-4 2 3 3 3 3 2-4Z"/><path d="m7 16 2 2m1-1 2 2m2-2 1 1"/></svg></span><small>SPONSOR</small><strong>SPONSORS &amp; SUPPORTING PARTNERS</strong><span class="portal-desc">Sponsor &amp; pihak pendukung yang disetujui.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
 <a class="portal-partner-card" href="official-partners.html"><small>MITRA RESMI</small><strong>OUR OFFICIAL PARTNERS</strong><span class="portal-desc">Identitas mitra resmi BMW TEAM INDONESIA.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
-<a class="portal-service-card" href="partner-services.html"><small>LAYANAN MITRA</small><strong>PARTNER SERVICES</strong><span class="portal-desc">Layanan olahraga &amp; atlet dari mitra resmi.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
+<a class="portal-service-card" href="partner-services.html"><span class="portal-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18m-11 0v2h4v-2"/></svg></span><small>LAYANAN MITRA</small><strong>PARTNER SERVICES</strong><span class="portal-desc">Layanan olahraga &amp; atlet dari mitra resmi.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
 <a class="portal-service-card" href="exclusive-offers.html"><small>PROMO MITRA</small><strong>EXCLUSIVE OFFERS</strong><span class="portal-desc">Promo khusus dari mitra resmi.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
 <a href="partnership-info.html"><small>KEMITRAAN</small><strong>TENTANG PARTNERSHIP</strong><span class="portal-desc">Kemitraan strategis, sponsor &amp; kolaborasi.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
 <a href="partnership-process.html"><small>PROSES</small><strong>ALUR KERJA SAMA</strong><span class="portal-desc">Komunikasi, pembahasan &amp; kesepakatan.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
