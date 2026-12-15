@@ -181,6 +181,63 @@
   .mc-no{flex-basis:30px;width:30px;height:30px;font-size:20px}
 }
 
+
+/* Semua kotak konten dirapatkan menyatu dari bagian penyelenggara sampai penutup */
+.mc-facts,
+.mc-two,
+.mc-identity,
+.mc-gallery,
+.mc-contact,
+.mc-awards{gap:0!important}
+.mc-facts,
+.mc-two,
+.mc-identity,
+.mc-gallery,
+.mc-contact{margin-top:0!important;margin-bottom:0!important}
+.mc-panel,
+.mc-fact,
+.mc-placeholder,
+.mc-contact a,
+.mc-award{border-radius:0!important}
+.mc-two>.mc-panel,
+.mc-identity>.mc-placeholder,
+.mc-gallery>.mc-placeholder,
+.mc-contact>a,
+.mc-awards>.mc-award{margin:0!important}
+.mc-two>.mc-panel + .mc-panel,
+.mc-identity>.mc-placeholder + .mc-placeholder,
+.mc-gallery>.mc-placeholder + .mc-placeholder,
+.mc-contact>a + a,
+.mc-awards>.mc-award + .mc-award{border-left:0}
+.mc-section .mc-two[style],
+.mc-section .mc-gallery[style]{margin-top:0!important}
+.mc-section .mc-two{border:1px solid var(--mc-line)}
+.mc-section .mc-two>.mc-panel{border:0;border-right:1px solid var(--mc-line);border-bottom:1px solid var(--mc-line)}
+.mc-section .mc-two>.mc-panel:nth-child(2n){border-right:0}
+.mc-section .mc-two>.mc-panel:nth-last-child(-n+2){border-bottom:0}
+.mc-identity{border:1px solid var(--mc-line)}
+.mc-identity>.mc-placeholder{border:0}
+.mc-identity>.mc-placeholder + .mc-placeholder{border-left:1px solid var(--mc-line)}
+.mc-gallery{border:1px solid var(--mc-line)}
+.mc-gallery>.mc-placeholder{border:0;border-right:1px solid var(--mc-line);border-bottom:1px solid var(--mc-line)}
+.mc-gallery>.mc-placeholder:nth-child(3n){border-right:0}
+.mc-contact{border:1px solid var(--mc-line)}
+.mc-contact>a{border:0;border-right:1px solid var(--mc-line);border-bottom:1px solid var(--mc-line)}
+.mc-section .mc-two[style]{margin-top:0!important}
+.mc-two + .mc-two{margin-top:0!important}
+.mc-two + .mc-note,.mc-two + .mc-awards{margin-top:0!important}
+@media(max-width:700px){
+ .mc-gallery>.mc-placeholder:nth-child(3n){border-right:1px solid var(--mc-line)}
+ .mc-gallery>.mc-placeholder:nth-child(2n){border-right:0}
+ .mc-section .mc-two>.mc-panel:nth-child(2n){border-right:0}
+}
+@media(max-width:480px){
+ .mc-section .mc-two{grid-template-columns:1fr}
+ .mc-section .mc-two>.mc-panel{border-right:0!important;border-bottom:1px solid var(--mc-line)!important}
+ .mc-section .mc-two>.mc-panel:last-child{border-bottom:0!important}
+ .mc-gallery>.mc-placeholder:nth-child(2n){border-right:0}
+}
+
 </style>
 </head>
 <body data-page="championships">
