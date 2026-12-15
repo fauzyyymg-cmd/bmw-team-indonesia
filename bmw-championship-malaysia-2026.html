@@ -163,6 +163,24 @@
  .mc-award span{font-size:9px}
 }
 
+
+/* Rapikan seluruh kotak nomor bagian 01–10 dari awal hingga penutup */
+.mc-section{padding-top:14px;padding-bottom:14px}
+.mc-heading{gap:7px;margin-bottom:9px}
+.mc-no{
+  display:inline-flex;align-items:center;justify-content:center;
+  flex:0 0 34px;width:34px;height:34px;
+  background:#191c23;color:#e6c77e;
+  border:1px solid #c6a45e;
+  font:900 22px/1 'Barlow Condensed';
+  margin:0;
+}
+@media(max-width:700px){
+  .mc-section{padding-top:12px;padding-bottom:12px}
+  .mc-heading{gap:6px;margin-bottom:8px}
+  .mc-no{flex-basis:30px;width:30px;height:30px;font-size:20px}
+}
+
 </style>
 </head>
 <body data-page="championships">
