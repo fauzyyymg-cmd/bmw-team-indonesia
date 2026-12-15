@@ -238,6 +238,22 @@
  .mc-gallery>.mc-placeholder:nth-child(2n){border-right:0}
 }
 
+
+/* Proporsi kolom daftar atlet lolos: nomor ringkas, ruang nama diperbesar */
+.mc-athlete-pass-table{width:100%;table-layout:fixed}
+.mc-athlete-pass-table th:nth-child(1),.mc-athlete-pass-table td:nth-child(1){width:7%;text-align:center}
+.mc-athlete-pass-table th:nth-child(2),.mc-athlete-pass-table td:nth-child(2){width:43%;font-weight:700}
+.mc-athlete-pass-table th:nth-child(3),.mc-athlete-pass-table td:nth-child(3){width:22%}
+.mc-athlete-pass-table th:nth-child(4),.mc-athlete-pass-table td:nth-child(4){width:28%}
+.mc-athlete-pass-table td{overflow-wrap:normal;word-break:normal}
+@media(max-width:700px){
+ .mc-athlete-pass-table th:nth-child(1),.mc-athlete-pass-table td:nth-child(1){width:7%}
+ .mc-athlete-pass-table th:nth-child(2),.mc-athlete-pass-table td:nth-child(2){width:43%}
+ .mc-athlete-pass-table th:nth-child(3),.mc-athlete-pass-table td:nth-child(3){width:22%}
+ .mc-athlete-pass-table th:nth-child(4),.mc-athlete-pass-table td:nth-child(4){width:28%}
+ .mc-athlete-pass-table th,.mc-athlete-pass-table td{padding-left:5px;padding-right:5px}
+}
+
 </style>
 </head>
 <body data-page="championships">
@@ -356,7 +372,7 @@
 <tr><td><strong>JUARA UMUM 2</strong></td><td><strong>GELAR PUSAKA PUSAT BANDUNG (GPP)</strong></td><td>42 Emas · 25 Perak · 2 Perunggu<br><strong>Total: 69</strong></td></tr>
 <tr><td><strong>JUARA UMUM 3</strong></td><td><strong>PKMI KAB. BANDUNG</strong></td><td>36 Emas · 7 Perak · 0 Perunggu<br><strong>Total: 43</strong></td></tr>
 </tbody></table></div></div>
-<div class="mc-panel"><h3>Atlet Lolos ke Malaysia 2026</h3><p>Seluruh 11 atlet BMW Team Indonesia V1 yang bertanding pada Piala Cekak Harimau Malaysia Open 2026 merupakan atlet yang lolos melalui jalur BMW Championship 1 Road to Malaysia 2026.</p><div class="mc-table-wrap"><table class="mc-table"><thead><tr><th>NO.</th><th>NAMA ATLET</th><th>KELAS</th><th>PROVINSI</th></tr></thead><tbody>
+<div class="mc-panel"><h3>Atlet Lolos ke Malaysia 2026</h3><p>Seluruh 11 atlet BMW Team Indonesia V1 yang bertanding pada Piala Cekak Harimau Malaysia Open 2026 merupakan atlet yang lolos melalui jalur BMW Championship 1 Road to Malaysia 2026.</p><div class="mc-table-wrap"><table class="mc-table mc-athlete-pass-table"><thead><tr><th>NO.</th><th>NAMA ATLET</th><th>KELAS</th><th>PROVINSI</th></tr></thead><tbody>
 <tr><td>01</td><td>MEISYA ZAHARANIE</td><td>SENI TUNGGAL PUTRI</td><td>JAWA BARAT</td></tr>
 <tr><td>02</td><td>CANTIKA NAILA SARI</td><td>SOLO KREATIF PUTRI</td><td>JAWA BARAT</td></tr>
 <tr><td>03</td><td>IMAN ADI MULYA</td><td>UNDER PUTRA</td><td>SULAWESI TENGAH</td></tr>
