@@ -9,12 +9,20 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css?v=bmw-footer-slogan-size-20261214-v5">
 <style>
-.athlete-v1-page .achievement-roster-grid{display:flex;flex-direction:column;gap:0;margin:0 0 30px}
-.athlete-v1-page .achievement-role{background:transparent;border:0;border-bottom:1px solid #ded8ce;border-top:0;border-radius:0;padding:13px 2px;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:18px;min-width:0}
-.athlete-v1-page .achievement-role:first-child{border-top:1px solid #ded8ce}
-.athlete-v1-page .achievement-role strong{font-size:13px;line-height:1.45;color:#202b3d;flex:1}
-.athlete-v1-page .achievement-role span{font-size:10px;font-weight:900;letter-spacing:1px;color:#8b6d31;text-align:right;flex-shrink:0}
-@media(max-width:600px){.athlete-v1-page .achievement-role{gap:10px;padding:12px 1px}.athlete-v1-page .achievement-role strong{font-size:11px}.athlete-v1-page .achievement-role span{font-size:9px;letter-spacing:.6px}}
+.athlete-v1-page .v1-profile-section{margin:0 0 38px}
+.athlete-v1-page .v1-profile-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.athlete-v1-page .v1-athlete-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.athlete-v1-page .v1-profile-card{min-width:0;background:#fff;border:1px solid #e6dfd4;overflow:hidden}
+.athlete-v1-page .v1-profile-photo{width:100%;aspect-ratio:3/4;background:#f1eee8;overflow:hidden}
+.athlete-v1-page .v1-profile-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top}
+.athlete-v1-page .v1-profile-copy{padding:13px 14px 15px}
+.athlete-v1-page .v1-profile-copy h3{margin:0 0 6px;font-family:'Barlow Condensed',sans-serif;font-size:20px;line-height:1.08;font-weight:800;color:#202b3d}
+.athlete-v1-page .v1-profile-copy p{margin:0;color:#8b6d31;font-size:10px;font-weight:900;letter-spacing:.7px;line-height:1.5}
+.athlete-v1-page .v1-profile-copy .v1-province{display:block;margin-top:5px;color:#77736c;font-size:9px;letter-spacing:.5px}
+.athlete-v1-page .v1-profile-role{display:inline-block;margin-bottom:7px;color:#a20e27;font-size:9px;font-weight:900;letter-spacing:1px}
+.athlete-v1-page .achievement-section-heading{margin-top:30px}
+@media(max-width:900px){.athlete-v1-page .v1-athlete-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.athlete-v1-page .v1-profile-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.athlete-v1-page .v1-athlete-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.athlete-v1-page .v1-profile-copy{padding:10px 9px 12px}.athlete-v1-page .v1-profile-copy h3{font-size:17px}.athlete-v1-page .v1-profile-copy p{font-size:9px}.athlete-v1-page .v1-profile-copy .v1-province{font-size:8px}}
 </style></head>
 <body data-page="athletes"><div id="site-header"></div>
 <main>
@@ -23,13 +31,25 @@
 <a class="athlete-back-link" href="atlet.html">← KEMBALI KE PILIHAN TIM</a>
 <div class="athlete-v1-heading athlete-v1-championship"><div class="athlete-v1-championship-logo"><img src="bmw-pialacekak.png" alt="Logo Piala Cekak Harimau Malaysia Open 2026"></div><div class="athlete-v1-championship-info"><p class="athlete-v1-year">2026</p><h2>PIALA CEKAK HARIMAU MALAYSIA OPEN</h2><p class="athlete-v1-generation">BMW TEAM INDONESIA V1</p></div></div>
 <div class="achievement-section-heading"><div><p class="eyebrow">KONTINGEN PESERTA</p><h2>SUSUNAN TIM</h2><p>BMW TEAM INDONESIA · PIALA CEKAK HARIMAU MALAYSIA OPEN 2026</p></div><span class="achievement-index">01 / TIM</span></div>
-<div class="achievement-roster-grid">
- <article class="achievement-role"><strong>MUHAMMAD FAISAL ALFAYADL</strong><span>MANAGER</span></article>
- <article class="achievement-role"><strong>HADI PURNOMO ROSYIDI</strong><span>HEAD COACH</span></article>
- <article class="achievement-role"><strong>ALYA SABRINA MUJAKIRAHMAH</strong><span>SPORT TERAPIS</span></article>
-</div>
-<div class="achievement-section-heading achievement-athlete-heading"><div><p class="eyebrow">DAFTAR PERSONEL</p><h2>SELURUH ATLET</h2><p>Daftar 11 atlet BMW Team Indonesia yang mengikuti kejuaraan.</p></div><span class="achievement-index">02 / ATLET</span></div>
-<div class="athlete-v1-table-wrap"><table class="athlete-v1-table"><tbody><tr><td>01</td><td>MEISYA ZAHARANIE</td><td>SENI TUNGGAL PUTRI</td><td>JAWA BARAT</td></tr><tr><td>02</td><td>CANTIKA NAILA SARI</td><td>SOLO KREATIF PUTRI</td><td>JAWA BARAT</td></tr><tr><td>03</td><td>IMAN ADI MULYA</td><td>UNDER PUTRA</td><td>SULAWESI TENGAH</td></tr><tr><td>04</td><td>RAHMAT HIDAYAT</td><td>A PUTRA</td><td>SULAWESI TENGAH</td></tr><tr><td>05</td><td>NASYILA KHALIFAH PUTRI ASMARA</td><td>A PUTRI</td><td>JAWA BARAT</td></tr><tr><td>06</td><td>DIAN ESTINING WIJAYANINGSIH</td><td>B PUTRI</td><td>JAWA TENGAH</td></tr><tr><td>07</td><td>KENDLY SAAD ABDILLAH</td><td>C PUTRA</td><td>KALIMANTAN SELATAN</td></tr><tr><td>08</td><td>KHAIRANI NURUL ULFA</td><td>C PUTRI</td><td>JAWA BARAT</td></tr><tr><td>09</td><td>RAHADIAN ADIKUSUMAH PRAWIRA</td><td>D PUTRA</td><td>JAWA BARAT</td></tr><tr><td>10</td><td>MUHAMMAD USMAN BIN AFFAN</td><td>E PUTRA</td><td>JAWA BARAT</td></tr><tr><td>11</td><td>FACHRI RAHMAN AL AHKAM</td><td>F PUTRA</td><td>JAWA TENGAH</td></tr></tbody></table></div>
+<div class="v1-profile-section"><div class="v1-profile-grid">
+<article class="v1-profile-card"><div class="v1-profile-photo"><img src="MUHAMMAD-FAISAL-ALFAYADL.png" alt="Muhammad Faisal Alfayadl"></div><div class="v1-profile-copy"><span class="v1-profile-role">MANAGER</span><h3>MUHAMMAD FAISAL ALFAYADL</h3></div></article>
+<article class="v1-profile-card"><div class="v1-profile-photo"><img src="HADI-PURNOMO-ROSYIDI.png" alt="Hadi Purnomo Rosyidi"></div><div class="v1-profile-copy"><span class="v1-profile-role">HEAD COACH</span><h3>HADI PURNOMO ROSYIDI</h3></div></article>
+<article class="v1-profile-card"><div class="v1-profile-photo"><img src="ALYA-SABRINA-MUJAKIRAHMAH.png" alt="Alya Sabrina Mujakirahmah"></div><div class="v1-profile-copy"><span class="v1-profile-role">SPORT TERAPIS</span><h3>ALYA SABRINA MUJAKIRAHMAH</h3></div></article>
+</div></div>
+<div class="achievement-section-heading achievement-athlete-heading"><div><p class="eyebrow">KONTINGEN PESERTA</p><h2>SELURUH ATLET</h2><p>11 atlet BMW Team Indonesia V1 · Piala Cekak Harimau Malaysia Open 2026</p></div><span class="achievement-index">02 / ATLET</span></div>
+<div class="v1-profile-section"><div class="v1-athlete-grid">
+<article class="v1-profile-card"><div class="v1-profile-photo"><img src="MEISYA-ZAHARANIE.png" alt="Meisya Zaharanie"></div><div class="v1-profile-copy"><h3>MEISYA ZAHARANIE</h3><p>SENI TUNGGAL PUTRI</p><span class="v1-province">JAWA BARAT</span></div></article>
+<article class="v1-profile-card"><div class="v1-profile-photo"><img src="CANTIKA-NAILA-SRI.png" alt="Cantika Naila Sari"></div><div class="v1-profile-copy"><h3>CANTIKA NAILA SARI</h3><p>SOLO KREATIF PUTRI</p><span class="v1-province">JAWA BARAT</span></div></article>
+<article class="v1-profile-card"><div class="v1-profile-photo"><img src="IMAN_ADI_MULYA.png" alt="Iman Adi Mulya"></div><div class="v1-profile-copy"><h3>IMAN ADI MULYA</h3><p>UNDER PUTRA</p><span class="v1-province">SULAWESI TENGAH</span></div></article>
+<article class="v1-profile-card"><div class="v1-profile-photo"><img src="RAHMAT_HIDAYAT.png" alt="Rahmat Hidayat"></div><div class="v1-profile-copy"><h3>RAHMAT HIDAYAT</h3><p>A PUTRA</p><span class="v1-province">SULAWESI TENGAH</span></div></article>
+<article class="v1-profile-card"><div class="v1-profile-photo"><img src="NASYILA_KHALIFAH_PUTRI.png" alt="Nasyila Khalifah Putri Asmara"></div><div class="v1-profile-copy"><h3>NASYILA KHALIFAH PUTRI ASMARA</h3><p>A PUTRI</p><span class="v1-province">JAWA BARAT</span></div></article>
+<article class="v1-profile-card"><div class="v1-profile-photo"><img src="DIAN_ESTINING_WIJAYANINGSIH.png" alt="Dian Estining Wijayaningsih"></div><div class="v1-profile-copy"><h3>DIAN ESTINING WIJAYANINGSIH</h3><p>B PUTRI</p><span class="v1-province">JAWA TENGAH</span></div></article>
+<article class="v1-profile-card"><div class="v1-profile-photo"><img src="KENDLY_SAAD_ABDILLAH.png" alt="Kendly Saad Abdillah"></div><div class="v1-profile-copy"><h3>KENDLY SAAD ABDILLAH</h3><p>C PUTRA</p><span class="v1-province">KALIMANTAN SELATAN</span></div></article>
+<article class="v1-profile-card"><div class="v1-profile-photo"><img src="KHAIRANI_NURUL_ULFA.png" alt="Khairani Nurul Ulfa"></div><div class="v1-profile-copy"><h3>KHAIRANI NURUL ULFA</h3><p>C PUTRI</p><span class="v1-province">JAWA BARAT</span></div></article>
+<article class="v1-profile-card"><div class="v1-profile-photo"><img src="RAHADIAN-ADIKUSUMAH-PRAWIRA.png" alt="Rahadian Adikusumah Prawira"></div><div class="v1-profile-copy"><h3>RAHADIAN ADIKUSUMAH PRAWIRA</h3><p>D PUTRA</p><span class="v1-province">JAWA BARAT</span></div></article>
+<article class="v1-profile-card"><div class="v1-profile-photo"><img src="MUHAMMAD-USMAN-BIN-AFFAN.png" alt="Muhammad Usman Bin Affan"></div><div class="v1-profile-copy"><h3>MUHAMMAD USMAN BIN AFFAN</h3><p>E PUTRA</p><span class="v1-province">JAWA BARAT</span></div></article>
+<article class="v1-profile-card"><div class="v1-profile-photo"><img src="FACHRI-RAHMAN-ALAHKAM.png" alt="Fachri Rahman Al Ahkam"></div><div class="v1-profile-copy"><h3>FACHRI RAHMAN AL AHKAM</h3><p>F PUTRA</p><span class="v1-province">JAWA TENGAH</span></div></article>
+</div></div>
 </div></section>
 </main><div id="site-footer"></div>
 <script src="assets/js/site.js?v=bmw-footer-copyright-slogan-20261214-v2"></script></body></html>
