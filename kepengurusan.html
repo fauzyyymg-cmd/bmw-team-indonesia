@@ -96,6 +96,27 @@
     body[data-page="team"] .branch-tree-role{padding:10px 8px;background:#a9152b;color:#fff;font-size:9px;font-weight:900;letter-spacing:.08em}
     body[data-page="team"] .branch-tree-person{margin:8px 0 0;color:#625d62;font-size:11px;font-weight:700}
     body[data-page="team"] .branch-tree-note{margin:20px auto 0;max-width:700px;color:#777078;font-size:10px;line-height:1.7;text-align:center}
+
+    body[data-page="team"] .branch-tree-root{isolation:isolate;overflow:hidden}
+    body[data-page="team"] .branch-tree-root:before{content:"";position:absolute;z-index:0;inset:0;background:url("assets/images/logo-bmw-indo.png") center/auto 78% no-repeat;opacity:.14;pointer-events:none}
+    body[data-page="team"] .branch-tree-root>*{position:relative;z-index:1}
+    body[data-page="team"] .branch-tree-root h3{margin:8px 0 0}
+    body[data-page="team"] .branch-tree-card{overflow:hidden;isolation:isolate;padding-bottom:42px}
+    body[data-page="team"] .branch-tree-card:after{z-index:0}
+    body[data-page="team"] .branch-tree-card>*:not(.branch-tree-watermarks){position:relative;z-index:2}
+    body[data-page="team"] .branch-tree-role{display:inline-block;position:relative;z-index:2}
+    body[data-page="team"] .branch-tree-watermarks{position:absolute;left:0;bottom:0;width:100%;height:104px;overflow:hidden;pointer-events:none;z-index:1}
+    body[data-page="team"] .branch-tree-watermarks img{position:absolute;bottom:-38px;object-fit:contain;max-width:none;filter:none}
+    body[data-page="team"] .branch-province-mark{left:-27px;width:132px;height:132px;opacity:.13}
+    body[data-page="team"] .branch-bmw-mark{left:48px;width:118px;height:118px;opacity:.10}
+    @media(max-width:520px){
+      body[data-page="team"] .branch-tree-card{padding-bottom:37px}
+      body[data-page="team"] .branch-tree-watermarks{height:86px}
+      body[data-page="team"] .branch-tree-watermarks img{bottom:-34px}
+      body[data-page="team"] .branch-province-mark{left:-25px;width:112px;height:112px}
+      body[data-page="team"] .branch-bmw-mark{left:39px;width:100px;height:100px}
+    }
+
     @media(max-width:760px){body[data-page="team"] .branch-tree-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 12px}body[data-page="team"] .branch-tree-card{grid-column:auto}body[data-page="team"] .branch-tree-card:nth-child(4),body[data-page="team"] .branch-tree-card:nth-child(5){grid-column:auto}body[data-page="team"] .branch-tree-grid:before{left:25%;right:25%}}
     @media(max-width:520px){body[data-page="team"] .branch-tree-root{padding:20px 13px;margin-bottom:45px}body[data-page="team"] .branch-tree-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:27px 6px;padding-top:14px}body[data-page="team"] .branch-tree-card{grid-column:span 2;padding:15px 5px 13px}body[data-page="team"] .branch-tree-card:nth-child(4){grid-column:2 / span 2}body[data-page="team"] .branch-tree-card:nth-child(5){grid-column:4 / span 2}body[data-page="team"] .branch-tree-grid:before{display:block;left:16.66%;right:16.66%}body[data-page="team"] .branch-tree-card:before{height:15px}body[data-page="team"] .branch-tree-card h4{font-size:clamp(10px,3vw,14px);white-space:nowrap;letter-spacing:-.045em;overflow-wrap:normal}body[data-page="team"] .branch-tree-role{font-size:7px;padding:8px 3px}body[data-page="team"] .branch-tree-person{font-size:9px}body[data-page="team"] .branch-tree-sub{text-align:center}body[data-page="team"] .branch-tree-sub span{font-size:8px;overflow-wrap:anywhere}}
     @media(max-width:520px){body[data-page="team"] .team-submenu{gap:5px;padding:5px;margin:26px auto 22px}body[data-page="team"] .team-submenu-btn{min-height:54px;padding:9px 6px;font-size:10px}body[data-page="team"] .team-panel-empty{margin:20px 8px 0;padding:17px;gap:12px}body[data-page="team"] .team-panel-mark{flex-basis:50px;height:50px}}
@@ -133,14 +154,14 @@
         </div>
       </section>
       <section class="team-tab-panel" id="team-panel-cabang" data-team-panel="cabang" hidden>
-        <section class="branch-tree" aria-labelledby="branchTreeTitle"><div class="branch-tree-heading"><h3 id="branchTreeTitle">HIERARKI KEPENGURUSAN CABANG</h3><p>Susunan ketua cabang wilayah di bawah kepemimpinan nasional BMW TEAM INDONESIA.</p></div>
-          <div class="branch-tree-root"><small>KETUA UMUM BMW TEAM INDONESIA</small><h3>ABDUL WACHID</h3><p>PIMPINAN PUSAT BMW TEAM INDONESIA</p></div>
+        <section class="branch-tree" aria-labelledby="branchTreeTitle"><div class="branch-tree-heading"><h3 id="branchTreeTitle">HIERARKI KEPENGURUSAN CABANG</h3><p>Susunan kepengurusan cabang wilayah di bawah kepemimpinan nasional BMW TEAM INDONESIA.</p></div>
+          <div class="branch-tree-root"><small>KEPENGURUSAN</small><h3>BMW TEAM INDONESIA</h3></div>
           <div class="branch-tree-grid">
-            <article class="branch-tree-card"><span class="branch-level">CABANG 01</span><h4>JAWA BARAT</h4><div class="branch-tree-role">KETUA CABANG</div><p class="branch-tree-person">Nama menunggu konfirmasi</p></article>
-            <article class="branch-tree-card"><span class="branch-level">CABANG 02</span><h4>SUMATERA UTARA</h4><div class="branch-tree-role">KETUA CABANG</div><p class="branch-tree-person">Nama menunggu konfirmasi</p></article>
-            <article class="branch-tree-card"><span class="branch-level">CABANG 03</span><h4>BANGKA BELITUNG</h4><div class="branch-tree-role">KETUA CABANG</div><p class="branch-tree-person">M FERDINAND ALFAUZY</p></article>
-            <article class="branch-tree-card"><span class="branch-level">CABANG 04</span><h4>JAKARTA TIMUR</h4><div class="branch-tree-role">KETUA CABANG</div><p class="branch-tree-person">Nama menunggu konfirmasi</p></article>
-            <article class="branch-tree-card"><span class="branch-level">CABANG 05</span><h4>SULAWESI SELATAN</h4><div class="branch-tree-role">KETUA CABANG</div><p class="branch-tree-person">Nama menunggu konfirmasi</p></article>
+            <article class="branch-tree-card"><span class="branch-level">CABANG 01</span><h4>JAWA BARAT</h4><div class="branch-tree-role">KEPENGURUSAN CABANG</div><div class="branch-tree-watermarks" aria-hidden="true"><img class="branch-province-mark" src="jawa-barat.png" alt=""><img class="branch-bmw-mark" src="assets/images/logo-bmw-indo.png" alt=""></div></article>
+            <article class="branch-tree-card"><span class="branch-level">CABANG 02</span><h4>SUMATERA UTARA</h4><div class="branch-tree-role">KEPENGURUSAN CABANG</div><div class="branch-tree-watermarks" aria-hidden="true"><img class="branch-province-mark" src="sumatera-utara.png" alt=""><img class="branch-bmw-mark" src="assets/images/logo-bmw-indo.png" alt=""></div></article>
+            <article class="branch-tree-card"><span class="branch-level">CABANG 03</span><h4>BANGKA BELITUNG</h4><div class="branch-tree-role">KEPENGURUSAN CABANG</div><div class="branch-tree-watermarks" aria-hidden="true"><img class="branch-province-mark" src="bangka-belitung.png" alt=""><img class="branch-bmw-mark" src="assets/images/logo-bmw-indo.png" alt=""></div></article>
+            <article class="branch-tree-card"><span class="branch-level">CABANG 04</span><h4>JAKARTA TIMUR</h4><div class="branch-tree-role">KEPENGURUSAN CABANG</div><div class="branch-tree-watermarks" aria-hidden="true"><img class="branch-province-mark" src="jakarta-timur.png" alt=""><img class="branch-bmw-mark" src="assets/images/logo-bmw-indo.png" alt=""></div></article>
+            <article class="branch-tree-card"><span class="branch-level">CABANG 05</span><h4>SULAWESI SELATAN</h4><div class="branch-tree-role">KEPENGURUSAN CABANG</div><div class="branch-tree-watermarks" aria-hidden="true"><img class="branch-province-mark" src="sulawesi-selatan.png" alt=""><img class="branch-bmw-mark" src="assets/images/logo-bmw-indo.png" alt=""></div></article>
           </div>
         </section>
       </section>
