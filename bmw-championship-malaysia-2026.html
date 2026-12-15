@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=bmw-championship-malaysia-champions-table-20261215-v6">
+<link rel="stylesheet" href="assets/css/style.css?v=bmw-championship-malaysia-award-strip-20261215-v7">
 <title>BMW CHAMPIONSHIP 1 ROAD TO MALAYSIA 2026 | BMW TEAM INDONESIA</title>
 <style>
 :root{--mc-red:#b5122a;--mc-ink:#171a20;--mc-gold:#c6a45e;--mc-muted:#69707c;--mc-line:#e8e2d9}
@@ -147,6 +147,20 @@
  .mc-champions-table th:nth-child(1),.mc-champions-table td:nth-child(1){width:25%}
  .mc-champions-table th:nth-child(2),.mc-champions-table td:nth-child(2){width:35%}
  .mc-champions-table th:nth-child(3),.mc-champions-table td:nth-child(3){width:40%}
+}
+
+
+/* Join numbered award tiles into one compact strip */
+.mc-awards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:8px 0}
+.mc-award{margin:0;min-width:0;padding:12px 14px;border-right:1px solid rgba(230,199,126,.35);border-radius:0}
+.mc-award:last-child{border-right:0}
+.mc-award strong{margin-bottom:2px}
+.mc-award span{display:block;line-height:1.35}
+@media(max-width:480px){
+ .mc-awards{gap:0;margin:7px 0}
+ .mc-award{padding:10px 6px}
+ .mc-award strong{font-size:21px}
+ .mc-award span{font-size:9px}
 }
 
 </style>
