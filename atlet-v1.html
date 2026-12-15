@@ -150,7 +150,9 @@
  document.querySelectorAll('.v1-profile-card').forEach(card=>{
   const copy=card.querySelector('.v1-profile-copy');
   const category=copy&&copy.querySelector('p');
-  if(!category)return;
+  const role=copy&&copy.querySelector('.v1-profile-role');
+  if(!copy||(!category&&!role))return;
+  const isStaff=!!role;
   card.dataset.athletePopup='true';
   card.setAttribute('role','button');
   card.setAttribute('tabindex','0');
@@ -164,14 +166,22 @@
    photoEl.src=photo?.getAttribute('src')||'';
    photoEl.alt=name;
    provinceEl.textContent=province;
-   classEl.textContent=category.textContent.trim();
+   document.querySelector('.v1-modal-generation').textContent=isStaff?'SUSUNAN TIM BMW TEAM INDONESIA V1':'ATLET BMW TEAM INDONESIA V1';
+   document.querySelector('.v1-modal-meta small:last-child').textContent=isStaff?'JABATAN':'KELAS PERTANDINGAN';
+   classEl.textContent=(isStaff?role:category).textContent.trim();
    const provinceLogo=provinceLogos[province];
    watermark.innerHTML=provinceLogo?'<img src="'+provinceLogo+'" alt="Logo '+province+'">':'';
    const result=medalResults[name];
-   if(result){
-    resultEl.innerHTML='<table class="v1-modal-result-table"><thead><tr><th>KATEGORI</th><th>MEDAL</th></tr></thead><tbody><tr><td>'+result[0]+'</td><td><span class="v1-modal-medal '+result[1].toLowerCase()+'">'+result[1]+'</span></td></tr></tbody></table>';
+   const resultsSection=document.querySelector('.v1-modal-results');
+   if(isStaff){
+    resultsSection.style.display='none';
    }else{
-    resultEl.innerHTML='<p class="v1-modal-empty">Belum ada perolehan medali yang tercatat pada daftar hasil Piala Cekak.</p>';
+    resultsSection.style.display='';
+    if(result){
+     resultEl.innerHTML='<table class="v1-modal-result-table"><thead><tr><th>KATEGORI</th><th>MEDAL</th></tr></thead><tbody><tr><td>'+result[0]+'</td><td><span class="v1-modal-medal '+result[1].toLowerCase()+'">'+result[1]+'</span></td></tr></tbody></table>';
+    }else{
+     resultEl.innerHTML='<p class="v1-modal-empty">Belum ada perolehan medali yang tercatat pada daftar hasil Piala Cekak.</p>';
+    }
    }
    modal.classList.add('is-open');
    modal.setAttribute('aria-hidden','false');
