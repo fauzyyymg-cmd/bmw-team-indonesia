@@ -211,14 +211,18 @@ body[data-page="partnership"] .partnership-contact{margin-top:22px;padding:22px;
 
 /* Product menu cards get a dedicated two-column row; remaining cards stay full width */
 body[data-page="partnership"] .partnership-portal{grid-template-columns:repeat(2,minmax(0,1fr))}
-body[data-page="partnership"] .partnership-portal a:not(.portal-product-card){grid-column:1/-1}
-body[data-page="partnership"] .partnership-portal a.portal-product-card{grid-column:span 1}
+body[data-page="partnership"] .partnership-portal a:not(.portal-product-card):not(.portal-partner-card){grid-column:1/-1}
+body[data-page="partnership"] .partnership-portal a.portal-product-card,
+body[data-page="partnership"] .partnership-portal a.portal-partner-card{grid-column:span 1}
 @media(max-width:650px){
  body[data-page="partnership"] .partnership-portal{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
- body[data-page="partnership"] .partnership-portal a:not(.portal-product-card){grid-column:1/-1}
- body[data-page="partnership"] .partnership-portal a.portal-product-card{grid-column:span 1;min-height:100px;padding:14px 42px 14px 14px}
- body[data-page="partnership"] .partnership-portal a.portal-product-card strong{white-space:normal;overflow:visible;text-overflow:clip;font-size:clamp(15px,4vw,20px);line-height:1.05}
- body[data-page="partnership"] .partnership-portal a.portal-product-card .portal-desc{white-space:normal;overflow:visible;text-overflow:clip;font-size:8px}
+ body[data-page="partnership"] .partnership-portal a:not(.portal-product-card):not(.portal-partner-card){grid-column:1/-1}
+ body[data-page="partnership"] .partnership-portal a.portal-product-card,
+ body[data-page="partnership"] .partnership-portal a.portal-partner-card{grid-column:span 1;min-height:100px;padding:14px 42px 14px 14px}
+ body[data-page="partnership"] .partnership-portal a.portal-product-card strong,
+ body[data-page="partnership"] .partnership-portal a.portal-partner-card strong{white-space:normal;overflow:visible;text-overflow:clip;font-size:clamp(15px,4vw,20px);line-height:1.05}
+ body[data-page="partnership"] .partnership-portal a.portal-product-card .portal-desc,
+ body[data-page="partnership"] .partnership-portal a.portal-partner-card .portal-desc{white-space:normal;overflow:visible;text-overflow:clip;font-size:8px}
 }
 </style>
 </head>
@@ -235,11 +239,11 @@ body[data-page="partnership"] .partnership-portal a.portal-product-card{grid-col
 </section>
 <section class="content-wrap"><div class="container"><nav class="partnership-portal" aria-label="Menu Partnership"><a class="portal-product-card" href="official-products.html"><small>PRODUK RESMI</small><strong>BMW OFFICIAL PRODUCTS</strong><span class="portal-desc">Jersey resmi &amp; pangsi BMW TEAM INDONESIA.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
 <a class="portal-product-card" href="partner-products.html"><small>PRODUK MITRA</small><strong>PARTNER PRODUCTS</strong><span class="portal-desc">Produk resmi mitra yang telah disetujui.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
+<a class="portal-partner-card" href="sponsors.html"><small>SPONSOR</small><strong>SPONSORS &amp; SUPPORTING PARTNERS</strong><span class="portal-desc">Sponsor &amp; pihak pendukung yang disetujui.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
+<a class="portal-partner-card" href="official-partners.html"><small>MITRA RESMI</small><strong>OUR OFFICIAL PARTNERS</strong><span class="portal-desc">Identitas mitra resmi BMW TEAM INDONESIA.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
 <a href="partnership-info.html"><small>KEMITRAAN</small><strong>TENTANG PARTNERSHIP</strong><span class="portal-desc">Kemitraan strategis, sponsor &amp; kolaborasi.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
 <a href="partner-services.html"><small>LAYANAN MITRA</small><strong>PARTNER SERVICES</strong><span class="portal-desc">Layanan olahraga &amp; atlet dari mitra resmi.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
 <a href="exclusive-offers.html"><small>PROMO MITRA</small><strong>EXCLUSIVE OFFERS</strong><span class="portal-desc">Promo khusus dari mitra resmi.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
-<a href="official-partners.html"><small>MITRA RESMI</small><strong>OUR OFFICIAL PARTNERS</strong><span class="portal-desc">Identitas mitra resmi BMW TEAM INDONESIA.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
-<a href="sponsors.html"><small>SPONSOR</small><strong>SPONSORS &amp; SUPPORTING PARTNERS</strong><span class="portal-desc">Sponsor &amp; pihak pendukung yang disetujui.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
 <a href="partnership-process.html"><small>PROSES</small><strong>ALUR KERJA SAMA</strong><span class="portal-desc">Komunikasi, pembahasan &amp; kesepakatan.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
 <a href="partnership-faq.html"><small>PUSAT INFORMASI</small><strong>FAQ &amp; INFORMASI</strong><span class="portal-desc">Pemesanan produk &amp; ketentuan kemitraan.</span><i class="portal-arrow" aria-hidden="true">↗</i></a>
 <a href="partnership-contact.html"><small>KONTAK</small><strong>HUBUNGI KEPENGURUSAN</strong><span class="portal-desc">Kontak pemesanan &amp; penjajakan kerja sama.</span><i class="portal-arrow" aria-hidden="true">↗</i></a></nav><style>.partnership-portal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.partnership-portal a{min-height:112px;padding:20px 22px;display:flex;flex-direction:column;justify-content:center;gap:7px;background:#171a20;color:#fff;text-decoration:none;border-left:4px solid #b5122a;font:900 24px/1 'Barlow Condensed';transition:transform .2s,background .2s}.partnership-portal a:nth-child(3n+2){border-left-color:#c6a45e}.partnership-portal a small{font:800 8px Manrope;letter-spacing:1.4px;color:#e3c27b}.partnership-portal a span{font:600 10px/1.6 Manrope;color:#d4d7dc}.partnership-portal a:hover{transform:translateY(-3px);background:#282d37}@media(max-width:650px){.partnership-portal{grid-template-columns:1fr}.partnership-portal a{min-height:88px;padding:16px 18px;font-size:22px}}
