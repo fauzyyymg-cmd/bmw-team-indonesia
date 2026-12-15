@@ -198,7 +198,31 @@ body[data-page="partnership"] .partnership-contact{margin-top:22px;padding:22px;
  body[data-page="partnership"] .portal-panel>.part-section,
  body[data-page="partnership"] .portal-panel>.partnership-process{padding:14px}
 }
-body[data-page="partnership"] .content-wrap{padding:24px 0 48px}.subpage-back{display:inline-flex;margin:0 0 16px;color:#a10e29;font-size:11px;font-weight:900;text-decoration:none}.subpage-title{font:900 clamp(30px,5vw,48px)/.95 'Barlow Condensed';margin:0 0 16px;color:#171a20}.subpage-title em{font-style:normal;color:#b5122a}</style></head><body data-page="partnership"><div id="site-header"></div><main><section class="page-hero">
+body[data-page="partnership"] .content-wrap{padding:24px 0 48px}.subpage-back{display:inline-flex;margin:0 0 16px;color:#a10e29;font-size:11px;font-weight:900;text-decoration:none}.subpage-title{font:900 clamp(30px,5vw,48px)/.95 'Barlow Condensed';margin:0 0 16px;color:#171a20}.subpage-title em{font-style:normal;color:#b5122a}
+/* Compact product cards + product detail popup */
+.product-grid{gap:18px}
+.product-card{cursor:pointer;transition:transform .2s ease,box-shadow .2s ease;min-height:0}
+.product-card:hover,.product-card:focus-visible{transform:translateY(-4px);box-shadow:0 16px 34px rgba(20,15,20,.14);outline:2px solid #c6a45e;outline-offset:2px}
+.product-photo{min-height:205px!important;height:205px}
+.product-info{padding:15px 18px 16px;gap:0}
+.product-info h3{font-size:23px;margin:0 0 6px;line-height:1.05}
+.product-price{font-size:24px;margin:0 0 9px}
+.product-hint{display:flex;justify-content:space-between;align-items:center;width:100%;padding-top:10px;border-top:1px solid #eee7dc;color:#a10e29;font-size:9px;font-weight:900;letter-spacing:.8px}
+.product-hint b{font-size:16px}
+.product-detail-modal{position:fixed;inset:0;z-index:9999;background:rgba(10,12,17,.72);display:none;align-items:center;justify-content:center;padding:18px}
+.product-detail-modal.is-open{display:flex}
+.product-detail-box{position:relative;width:min(100%,440px);max-height:90vh;overflow:auto;background:#fff;border-top:5px solid #b5122a;padding:25px 24px 22px;box-shadow:0 24px 70px rgba(0,0,0,.3)}
+.product-detail-close{position:absolute;right:12px;top:10px;width:34px;height:34px;border:0;background:#f3eee7;color:#222;font-size:22px;cursor:pointer}
+.product-detail-box .detail-kicker{font-size:9px;letter-spacing:1.4px;font-weight:900;color:#a10e29}
+.product-detail-box h3{font:900 30px/1 'Barlow Condensed';color:#171a20;margin:9px 35px 8px 0}
+.product-detail-price{font:900 28px 'Barlow Condensed';color:#a10e29;margin:0 0 13px}
+.product-detail-box p{font-size:11px;line-height:1.75;color:#626975;margin:0 0 12px}
+.product-detail-facts{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 15px}
+.product-detail-facts span{background:#f5f1e9;padding:7px 9px;color:#655638;font-size:9px;font-weight:800}
+.product-detail-box .btn{display:flex;justify-content:center;width:100%;margin-top:5px}
+.product-detail-note{font-size:9px!important;color:#858b94!important;margin:10px 0 0!important}
+@media(max-width:650px){.product-grid{grid-template-columns:1fr!important;gap:13px}.product-card{display:grid;grid-template-columns:42% 58%;align-items:stretch}.product-photo{height:auto!important;min-height:145px!important;font-size:19px;padding:10px}.product-info{padding:14px 13px}.product-info h3{font-size:20px}.product-price{font-size:22px}.product-hint{font-size:8px}.product-detail-box{padding:23px 18px 19px}}
+</style></head><body data-page="partnership"><div id="site-header"></div><main><section class="page-hero">
  <div class="container">
   <div class="breadcrumb">BMW TEAM INDONESIA　/　PARTNERSHIP</div>
   <p class="eyebrow light">KEMITRAAN & KOLABORASI</p>
@@ -209,7 +233,43 @@ body[data-page="partnership"] .content-wrap{padding:24px 0 48px}.subpage-back{di
 <section class="content-wrap"><div class="container"><a class="subpage-back" href="partnership.html">← KEMBALI KE PARTNERSHIP</a><p class="eyebrow">PRODUK RESMI</p><h2 class="subpage-title">BMW <em>OFFICIAL PRODUCTS</em></h2><section class="part-section" id="produk-resmi">
   <div class="part-heading"><p>Produk resmi BMW TEAM INDONESIA tersedia untuk anggota, atlet, dan masyarakat umum melalui sistem pre-order.</p></div>
   <div class="product-grid">
-   <article class="product-card"><div class="product-photo">FOTO RESMI JERSEY<small>SLOT FOTO PRODUK</small></div><div class="product-info"><span class="product-kicker">OFFICIAL TEAM APPAREL</span><h3>JERSEY RESMI BMW TEAM INDONESIA</h3><div class="product-price">Rp130.000</div><p>Satu desain untuk kebutuhan pertandingan maupun latihan. Tersedia dalam berbagai ukuran.</p><div class="product-meta"><span>PRE-ORDER</span><span>BERBAGAI UKURAN</span><span>HARGA TETAP</span></div><a class="btn btn-red" target="_blank" rel="noopener noreferrer" href="https://wa.me/6289664262810?text=Halo%20Pengelola%20BMW%20TEAM%20INDONESIA%2C%20saya%20ingin%20menanyakan%20informasi%20gelombang%20PO%20Jersey%20Resmi.%20Mohon%20informasi%20status%20PO%20dan%20cara%20pemesanan.">TANYAKAN PO VIA WHATSAPP ↗</a><p class="po-note">Status gelombang PO mengikuti pengumuman pengelola. Harga belum termasuk ongkos kirim.</p></div></article>
-   <article class="product-card"><div class="product-photo">FOTO RESMI PANGSI<small>SLOT FOTO PRODUK</small></div><div class="product-info"><span class="product-kicker">OFFICIAL TEAM APPAREL</span><h3>BAJU SILAT (PANGSI) BMW TEAM INDONESIA</h3><div class="product-price">Rp325.000</div><p>Baju silat resmi BMW TEAM INDONESIA. Tersedia dalam berbagai ukuran.</p><div class="product-meta"><span>PRE-ORDER</span><span>BERBAGAI UKURAN</span><span>HARGA TETAP</span></div><a class="btn btn-red" target="_blank" rel="noopener noreferrer" href="https://wa.me/6289664262810?text=Halo%20Pengelola%20BMW%20TEAM%20INDONESIA%2C%20saya%20ingin%20menanyakan%20informasi%20gelombang%20PO%20Baju%20Silat%20(Pangsi).%20Mohon%20informasi%20status%20PO%20dan%20cara%20pemesanan.">TANYAKAN PO VIA WHATSAPP ↗</a><p class="po-note">Status gelombang PO mengikuti pengumuman pengelola. Harga belum termasuk ongkos kirim.</p></div></article>
+   <article class="product-card" role="button" tabindex="0" data-product="jersey" aria-label="Lihat detail Jersey Resmi BMW Team Indonesia">
+    <div class="product-photo">FOTO JERSEY<small>BMW TEAM INDONESIA</small></div>
+    <div class="product-info"><h3>JERSEY RESMI BMW TEAM INDONESIA</h3><div class="product-price">Rp130.000</div><span class="product-hint">LIHAT DETAIL PRODUK <b>↗</b></span></div>
+   </article>
+   <article class="product-card" role="button" tabindex="0" data-product="pangsi" aria-label="Lihat detail Baju Silat Pangsi BMW Team Indonesia">
+    <div class="product-photo">FOTO PANGSI<small>BMW TEAM INDONESIA</small></div>
+    <div class="product-info"><h3>BAJU SILAT (PANGSI) BMW TEAM INDONESIA</h3><div class="product-price">Rp325.000</div><span class="product-hint">LIHAT DETAIL PRODUK <b>↗</b></span></div>
+   </article>
   </div>
- </section></div></section></main><div id="site-footer"></div><script src="assets/js/site.js?v=bmw-partnership-pages-20261215"></script></body></html>
+ </section></div></section></main>
+<div class="product-detail-modal" id="productDetailModal" aria-hidden="true">
+ <section class="product-detail-box" role="dialog" aria-modal="true" aria-labelledby="productDetailTitle">
+  <button class="product-detail-close" type="button" aria-label="Tutup" id="productDetailClose">×</button>
+  <span class="detail-kicker">BMW TEAM INDONESIA • OFFICIAL PRODUCTS</span>
+  <h3 id="productDetailTitle"></h3><div class="product-detail-price" id="productDetailPrice"></div>
+  <p id="productDetailDescription"></p>
+  <div class="product-detail-facts"><span>PRE-ORDER</span><span>BERBAGAI UKURAN</span></div>
+  <a class="btn btn-red" id="productDetailOrder" href="#" target="_blank" rel="noopener noreferrer">LANJUTKAN PEMBELIAN VIA WHATSAPP ↗</a>
+  <p class="product-detail-note">Konfirmasi ketersediaan gelombang PO kepada pengelola. Harga belum termasuk ongkos kirim.</p>
+ </section>
+</div>
+<script>
+(()=> {
+ const modal=document.getElementById('productDetailModal');
+ const title=document.getElementById('productDetailTitle');
+ const price=document.getElementById('productDetailPrice');
+ const description=document.getElementById('productDetailDescription');
+ const order=document.getElementById('productDetailOrder');
+ const close=document.getElementById('productDetailClose');
+ const products={
+  jersey:{title:'JERSEY RESMI BMW TEAM INDONESIA',price:'Rp130.000',description:'Jersey resmi BMW TEAM INDONESIA untuk kebutuhan pertandingan maupun latihan. Tersedia dalam berbagai ukuran.',message:'Halo Pengelola BMW TEAM INDONESIA, saya ingin melanjutkan pembelian Jersey Resmi. Mohon informasi ukuran dan status PO.'},
+  pangsi:{title:'BAJU SILAT (PANGSI) BMW TEAM INDONESIA',price:'Rp325.000',description:'Baju silat (pangsi) resmi BMW TEAM INDONESIA. Tersedia dalam berbagai ukuran.',message:'Halo Pengelola BMW TEAM INDONESIA, saya ingin melanjutkan pembelian Baju Silat (Pangsi). Mohon informasi ukuran dan status PO.'}
+ };
+ function openProduct(key){const p=products[key];if(!p)return;title.textContent=p.title;price.textContent=p.price;description.textContent=p.description;order.href='https://wa.me/6289664262810?text='+encodeURIComponent(p.message);modal.classList.add('is-open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';close.focus();}
+ function closeModal(){modal.classList.remove('is-open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';}
+ document.querySelectorAll('.product-card[data-product]').forEach(card=>{card.addEventListener('click',()=>openProduct(card.dataset.product));card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openProduct(card.dataset.product);}});});
+ close.addEventListener('click',closeModal);modal.addEventListener('click',e=>{if(e.target===modal)closeModal();});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('is-open'))closeModal();});
+})();
+</script>
+<div id="site-footer"></div><script src="assets/js/site.js?v=bmw-partnership-pages-20261215"></script></body></html>
