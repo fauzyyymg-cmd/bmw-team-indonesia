@@ -37,7 +37,7 @@
 .v1-modal-photo{position:relative;z-index:1;min-height:220px;background:#eee9df}
 .v1-modal-photo img{width:100%;height:100%;min-height:220px;object-fit:cover;object-position:center top;display:block}
 .v1-modal-identity{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:center;gap:9px;padding:24px 24px 22px;overflow:hidden}
-.v1-modal-watermark{position:absolute;z-index:-1;right:-12px;top:50%;transform:translateY(-50%);width:210px;height:210px;opacity:.12;display:flex;align-items:center;justify-content:center;text-align:center;color:#a20e27;font-family:'Barlow Condensed',sans-serif;font-size:27px;font-weight:900;line-height:1.02;letter-spacing:1px;border:9px double currentColor;border-radius:48% 48% 42% 42%;clip-path:polygon(50% 0,95% 16%,91% 68%,50% 100%,9% 68%,5% 16%)}
+.v1-modal-watermark{position:absolute;z-index:-1;right:-12px;top:50%;transform:translateY(-50%);width:210px;height:210px;opacity:.16;display:flex;align-items:center;justify-content:center;pointer-events:none}.v1-modal-watermark img{display:block;width:100%;height:100%;object-fit:contain;filter:grayscale(1)}
 .v1-modal-name{position:relative;margin:0;color:#202b3d;font-family:'Barlow Condensed',sans-serif;font-size:clamp(24px,4vw,36px);font-weight:900;line-height:1.02}
 .v1-modal-generation{margin:0;color:#a20e27;font-size:10px;font-weight:900;letter-spacing:1.1px}
 .v1-modal-meta{display:grid;gap:8px;margin-top:5px}
@@ -52,7 +52,7 @@
 .v1-modal-medal{white-space:nowrap;font-size:10px;font-weight:900;letter-spacing:.5px}
 .v1-modal-medal.gold{color:#9a701b}.v1-modal-medal.silver{color:#68717c}.v1-modal-medal.bronze{color:#98613e}
 .v1-modal-empty{padding:14px;background:#fff;color:#77736c;font-size:12px}
-@media(max-width:520px){.v1-modal{padding:10px}.v1-modal-dialog{max-height:92vh}.v1-modal-head{grid-template-columns:112px 1fr;min-height:190px}.v1-modal-photo,.v1-modal-photo img{min-height:190px}.v1-modal-identity{padding:18px 14px}.v1-modal-watermark{width:145px;height:145px;font-size:19px;right:-15px}.v1-modal-name{font-size:24px}.v1-modal-meta strong{font-size:11px}.v1-modal-results{padding:17px 14px 20px}.v1-modal-result-table th,.v1-modal-result-table td{padding:10px 8px;font-size:11px}}
+@media(max-width:520px){.v1-modal{padding:10px}.v1-modal-dialog{max-height:92vh}.v1-modal-head{grid-template-columns:112px 1fr;min-height:190px}.v1-modal-photo,.v1-modal-photo img{min-height:190px}.v1-modal-identity{padding:18px 14px}.v1-modal-watermark{width:145px;height:145px;right:-15px}.v1-modal-name{font-size:24px}.v1-modal-meta strong{font-size:11px}.v1-modal-results{padding:17px 14px 20px}.v1-modal-result-table th,.v1-modal-result-table td{padding:10px 8px;font-size:11px}}
 @media(prefers-reduced-motion:reduce){.v1-profile-card[data-athlete-popup="true"]{transition:none}}
 
 /* Profile popup fills the card area; close X floats above it */
@@ -139,6 +139,12 @@
  const provinceEl=document.getElementById('v1ModalProvince');
  const classEl=document.getElementById('v1ModalClass');
  const watermark=document.getElementById('v1ModalWatermark');
+ const provinceLogos={
+  'JAWA BARAT':'jawa-barat.png',
+  'JAWA TENGAH':'jawa-tengah.png',
+  'SULAWESI TENGAH':'sukawesi-tengah.png',
+  'KALIMANTAN SELATAN':'kalimantan-selatan.png'
+ };
  const resultEl=document.getElementById('v1ModalResultContent');
  let lastTrigger=null;
  document.querySelectorAll('.v1-profile-card').forEach(card=>{
@@ -159,7 +165,8 @@
    photoEl.alt=name;
    provinceEl.textContent=province;
    classEl.textContent=category.textContent.trim();
-   watermark.textContent=province;
+   const provinceLogo=provinceLogos[province];
+   watermark.innerHTML=provinceLogo?'<img src="'+provinceLogo+'" alt="Logo '+province+'">':'';
    const result=medalResults[name];
    if(result){
     resultEl.innerHTML='<table class="v1-modal-result-table"><thead><tr><th>KATEGORI</th><th>MEDAL</th></tr></thead><tbody><tr><td>'+result[0]+'</td><td><span class="v1-modal-medal '+result[1].toLowerCase()+'">'+result[1]+'</span></td></tr></tbody></table>';
