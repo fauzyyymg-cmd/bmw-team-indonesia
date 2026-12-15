@@ -114,6 +114,18 @@
     @media(max-width:760px){body[data-page="team"] .branch-tree-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 12px}body[data-page="team"] .branch-tree-card{grid-column:auto}body[data-page="team"] .branch-tree-card:nth-child(4),body[data-page="team"] .branch-tree-card:nth-child(5){grid-column:auto}body[data-page="team"] .branch-tree-grid:before{left:25%;right:25%}}
     @media(max-width:520px){body[data-page="team"] .branch-tree-root{padding:20px 13px;margin-bottom:45px}body[data-page="team"] .branch-tree-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:27px 6px;padding-top:14px}body[data-page="team"] .branch-tree-card{grid-column:span 2;padding:15px 5px 13px}body[data-page="team"] .branch-tree-card:nth-child(4){grid-column:2 / span 2}body[data-page="team"] .branch-tree-card:nth-child(5){grid-column:4 / span 2}body[data-page="team"] .branch-tree-grid:before{display:block;left:16.66%;right:16.66%}body[data-page="team"] .branch-tree-card:before{height:15px}body[data-page="team"] .branch-tree-card h4{font-size:clamp(10px,3vw,14px);white-space:nowrap;letter-spacing:-.045em;overflow-wrap:normal}body[data-page="team"] .branch-tree-role{font-size:7px;padding:8px 3px}body[data-page="team"] .branch-tree-person{font-size:9px}body[data-page="team"] .branch-tree-sub{text-align:center}body[data-page="team"] .branch-tree-sub span{font-size:8px;overflow-wrap:anywhere}}
     @media(max-width:520px){body[data-page="team"] .team-submenu{gap:5px;padding:5px;margin:26px auto 22px}body[data-page="team"] .team-submenu-btn{min-height:54px;padding:9px 6px;font-size:10px}body[data-page="team"] .team-panel-empty{margin:20px 8px 0;padding:17px;gap:12px}body[data-page="team"] .team-panel-mark{flex-basis:50px;height:50px}}
+
+    /* Penegasan khusus hierarki cabang: jalur tersambung dan watermark BMW lebih dominan */
+    body[data-page="team"] .branch-tree-root:after{height:49px;border-left:4px solid #a87922}
+    body[data-page="team"] .branch-tree-grid:before{border-top:4px solid #a87922}
+    body[data-page="team"] .branch-tree-card:before{height:20px;border-left:4px solid #a87922}
+    body[data-page="team"] .branch-tree-root:before{
+      background-image:url("assets/images/logo-bmw-indo.png");
+      background-position:right -14px bottom 8px;
+      background-size:auto 178%;
+      background-repeat:no-repeat;
+      opacity:.32;
+    }
   </style>
 </head>
 <body data-page="team">
