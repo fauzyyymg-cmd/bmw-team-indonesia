@@ -24,6 +24,36 @@
 .athlete-v1-page .achievement-section-heading{margin-top:30px}
 
 @media(max-width:600px){.athlete-v1-page .v1-profile-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.athlete-v1-page .v1-profile-copy{padding:10px 9px 12px}.athlete-v1-page .v1-profile-copy h3{font-size:17px}.athlete-v1-page .v1-profile-copy p{font-size:9px}.athlete-v1-page .v1-profile-copy .v1-province{font-size:8px}}
+
+/* V1 athlete profile popup */
+.v1-profile-card[data-athlete-popup="true"]{cursor:pointer;transition:transform .2s ease,box-shadow .2s ease}
+.v1-profile-card[data-athlete-popup="true"]:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(32,43,61,.12)}
+.v1-profile-card[data-athlete-popup="true"]:focus-visible{outline:3px solid #b5122a;outline-offset:3px}
+.v1-modal{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(15,20,29,.72);backdrop-filter:blur(5px)}
+.v1-modal.is-open{display:flex}
+.v1-modal-dialog{position:relative;width:min(720px,100%);max-height:min(88vh,820px);overflow:auto;background:#fbfaf7;border:1px solid #d8cdb8;box-shadow:0 24px 70px rgba(0,0,0,.3)}
+.v1-modal-close{position:sticky;top:10px;float:right;z-index:4;margin:10px 10px -42px 0;width:34px;height:34px;border:0;border-radius:50%;background:#202b3d;color:#fff;font-size:22px;cursor:pointer}
+.v1-modal-head{position:relative;display:grid;grid-template-columns:minmax(120px,36%) 1fr;gap:0;min-height:220px;background:#fff;overflow:hidden}
+.v1-modal-photo{position:relative;z-index:1;min-height:220px;background:#eee9df}
+.v1-modal-photo img{width:100%;height:100%;min-height:220px;object-fit:cover;object-position:center top;display:block}
+.v1-modal-identity{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:center;gap:9px;padding:24px 24px 22px;overflow:hidden}
+.v1-modal-watermark{position:absolute;z-index:-1;right:-12px;top:50%;transform:translateY(-50%);width:210px;height:210px;opacity:.12;display:flex;align-items:center;justify-content:center;text-align:center;color:#a20e27;font-family:'Barlow Condensed',sans-serif;font-size:27px;font-weight:900;line-height:1.02;letter-spacing:1px;border:9px double currentColor;border-radius:48% 48% 42% 42%;clip-path:polygon(50% 0,95% 16%,91% 68%,50% 100%,9% 68%,5% 16%)}
+.v1-modal-name{position:relative;margin:0;color:#202b3d;font-family:'Barlow Condensed',sans-serif;font-size:clamp(24px,4vw,36px);font-weight:900;line-height:1.02}
+.v1-modal-generation{margin:0;color:#a20e27;font-size:10px;font-weight:900;letter-spacing:1.1px}
+.v1-modal-meta{display:grid;gap:8px;margin-top:5px}
+.v1-modal-meta small{display:block;color:#82786a;font-size:9px;font-weight:800;letter-spacing:1px}
+.v1-modal-meta strong{display:block;margin-top:2px;color:#293448;font-size:13px;font-weight:800}
+.v1-modal-results{padding:20px 24px 24px}
+.v1-modal-results h3{margin:0 0 13px;color:#202b3d;font-family:'Barlow Condensed',sans-serif;font-size:23px;font-weight:900;letter-spacing:1px}
+.v1-modal-result-table{width:100%;border-collapse:collapse;background:#fff}
+.v1-modal-result-table th,.v1-modal-result-table td{padding:11px 12px;border-bottom:1px solid #eee7dc;text-align:left;font-size:12px}
+.v1-modal-result-table th{color:#82786a;font-size:9px;letter-spacing:1px}
+.v1-modal-result-table td{color:#293448;font-weight:700}
+.v1-modal-medal{white-space:nowrap;font-size:10px;font-weight:900;letter-spacing:.5px}
+.v1-modal-medal.gold{color:#9a701b}.v1-modal-medal.silver{color:#68717c}.v1-modal-medal.bronze{color:#98613e}
+.v1-modal-empty{padding:14px;background:#fff;color:#77736c;font-size:12px}
+@media(max-width:520px){.v1-modal{padding:10px}.v1-modal-dialog{max-height:92vh}.v1-modal-head{grid-template-columns:112px 1fr;min-height:190px}.v1-modal-photo,.v1-modal-photo img{min-height:190px}.v1-modal-identity{padding:18px 14px}.v1-modal-watermark{width:145px;height:145px;font-size:19px;right:-15px}.v1-modal-name{font-size:24px}.v1-modal-meta strong{font-size:11px}.v1-modal-results{padding:17px 14px 20px}.v1-modal-result-table th,.v1-modal-result-table td{padding:10px 8px;font-size:11px}}
+@media(prefers-reduced-motion:reduce){.v1-profile-card[data-athlete-popup="true"]{transition:none}}
 </style></head>
 <body data-page="athletes"><div id="site-header"></div>
 <main>
@@ -53,5 +83,93 @@
 </div></div>
 </div></section>
 </main><div id="site-footer"></div>
-<script src="assets/js/site.js?v=bmw-footer-copyright-slogan-20261214-v2"></script></body></html>
+<script src="assets/js/site.js?v=bmw-footer-copyright-slogan-20261214-v2"></script>
+<div class="v1-modal" id="v1AthleteModal" aria-hidden="true">
+ <section class="v1-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="v1ModalName">
+  <button class="v1-modal-close" type="button" aria-label="Tutup pop-up">&times;</button>
+  <div class="v1-modal-head">
+   <div class="v1-modal-photo"><img id="v1ModalPhoto" src="" alt=""></div>
+   <div class="v1-modal-identity">
+    <div class="v1-modal-watermark" id="v1ModalWatermark" aria-hidden="true"></div>
+    <h2 class="v1-modal-name" id="v1ModalName"></h2>
+    <p class="v1-modal-generation">ATLET BMW TEAM INDONESIA V1</p>
+    <div class="v1-modal-meta">
+     <div><small>PROVINSI</small><strong id="v1ModalProvince"></strong></div>
+     <div><small>KELAS PERTANDINGAN</small><strong id="v1ModalClass"></strong></div>
+    </div>
+   </div>
+  </div>
+  <div class="v1-modal-results">
+   <h3>HASIL</h3>
+   <div id="v1ModalResultContent"></div>
+  </div>
+ </section>
+</div>
+<script>
+(function(){
+ const modal=document.getElementById('v1AthleteModal');
+ if(!modal)return;
+ const medalResults={
+  'MEISYA ZAHARANIE':['SENI TUNGGAL PUTRI','GOLD'],
+  'IMAN ADI MULYA':['UNDER PUTRA','GOLD'],
+  'RAHMAT HIDAYAT':['A PUTRA','GOLD'],
+  'NASYILA KHALIFAH PUTRI ASMARA':['A PUTRI','SILVER'],
+  'DIAN ESTINING WIJAYANINGSIH':['B PUTRI','SILVER'],
+  'KENDLY SAAD ABDILLAH':['C PUTRA','BRONZE'],
+  'KHAIRANI NURUL ULFA':['C PUTRI','BRONZE'],
+  'MUHAMMAD USMAN BIN AFFAN':['E PUTRA','GOLD'],
+  'FACHRI RAHMAN AL AHKAM':['F PUTRA','BRONZE']
+ };
+ const nameEl=document.getElementById('v1ModalName');
+ const photoEl=document.getElementById('v1ModalPhoto');
+ const provinceEl=document.getElementById('v1ModalProvince');
+ const classEl=document.getElementById('v1ModalClass');
+ const watermark=document.getElementById('v1ModalWatermark');
+ const resultEl=document.getElementById('v1ModalResultContent');
+ let lastTrigger=null;
+ document.querySelectorAll('.v1-profile-card').forEach(card=>{
+  const copy=card.querySelector('.v1-profile-copy');
+  const category=copy&&copy.querySelector('p');
+  if(!category)return;
+  card.dataset.athletePopup='true';
+  card.setAttribute('role','button');
+  card.setAttribute('tabindex','0');
+  card.setAttribute('aria-haspopup','dialog');
+  const open=()=>{
+   lastTrigger=card;
+   const name=copy.querySelector('h3')?.textContent.trim()||'';
+   const province=copy.querySelector('.v1-province')?.textContent.trim()||'';
+   const photo=card.querySelector('.v1-profile-photo img');
+   nameEl.textContent=name;
+   photoEl.src=photo?.getAttribute('src')||'';
+   photoEl.alt=name;
+   provinceEl.textContent=province;
+   classEl.textContent=category.textContent.trim();
+   watermark.textContent=province;
+   const result=medalResults[name];
+   if(result){
+    resultEl.innerHTML='<table class="v1-modal-result-table"><thead><tr><th>KATEGORI</th><th>MEDAL</th></tr></thead><tbody><tr><td>'+result[0]+'</td><td><span class="v1-modal-medal '+result[1].toLowerCase()+'">'+result[1]+'</span></td></tr></tbody></table>';
+   }else{
+    resultEl.innerHTML='<p class="v1-modal-empty">Belum ada perolehan medali yang tercatat pada daftar hasil Piala Cekak.</p>';
+   }
+   modal.classList.add('is-open');
+   modal.setAttribute('aria-hidden','false');
+   document.body.style.overflow='hidden';
+   modal.querySelector('.v1-modal-close').focus();
+  };
+  card.addEventListener('click',open);
+  card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+ });
+ function close(){
+  modal.classList.remove('is-open');
+  modal.setAttribute('aria-hidden','true');
+  document.body.style.overflow='';
+  if(lastTrigger)lastTrigger.focus();
+ }
+ modal.querySelector('.v1-modal-close').addEventListener('click',close);
+ modal.addEventListener('click',e=>{if(e.target===modal)close();});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('is-open'))close();});
+})();
+</script>
+</body></html>
 <!-- Publish retry after transient GitHub Pages artifact lookup failure -->
