@@ -54,6 +54,20 @@
 .v1-modal-empty{padding:14px;background:#fff;color:#77736c;font-size:12px}
 @media(max-width:520px){.v1-modal{padding:10px}.v1-modal-dialog{max-height:92vh}.v1-modal-head{grid-template-columns:112px 1fr;min-height:190px}.v1-modal-photo,.v1-modal-photo img{min-height:190px}.v1-modal-identity{padding:18px 14px}.v1-modal-watermark{width:145px;height:145px;font-size:19px;right:-15px}.v1-modal-name{font-size:24px}.v1-modal-meta strong{font-size:11px}.v1-modal-results{padding:17px 14px 20px}.v1-modal-result-table th,.v1-modal-result-table td{padding:10px 8px;font-size:11px}}
 @media(prefers-reduced-motion:reduce){.v1-profile-card[data-athlete-popup="true"]{transition:none}}
+
+/* Profile popup fills the card area; close X floats above it */
+.v1-modal{padding:6px}
+.v1-modal-dialog{position:relative;width:min(860px,calc(100vw - 12px));max-height:94vh;overflow:auto}
+.v1-modal-close{position:absolute;top:10px;right:10px;float:none;margin:0;z-index:10}
+.v1-modal-head{width:100%;min-height:250px}
+.v1-modal-photo,.v1-modal-photo img{min-height:250px}
+@media(max-width:520px){
+ .v1-modal{padding:4px}
+ .v1-modal-dialog{width:calc(100vw - 8px);max-height:96vh}
+ .v1-modal-head{width:100%;min-height:210px}
+ .v1-modal-photo,.v1-modal-photo img{min-height:210px}
+ .v1-modal-identity{padding-right:34px}
+}
 </style></head>
 <body data-page="athletes"><div id="site-header"></div>
 <main>
