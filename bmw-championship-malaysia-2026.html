@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=bmw-championship-malaysia-results-20261215-v3">
+<link rel="stylesheet" href="assets/css/style.css?v=bmw-championship-malaysia-compact-20261215-v4">
 <title>BMW CHAMPIONSHIP 1 ROAD TO MALAYSIA 2026 | BMW TEAM INDONESIA</title>
 <style>
 :root{--mc-red:#b5122a;--mc-ink:#171a20;--mc-gold:#c6a45e;--mc-muted:#69707c;--mc-line:#e8e2d9}
@@ -40,6 +40,83 @@
 .mc-closing{background:#191c23;color:#fff;padding:clamp(23px,4vw,38px);border-top:4px solid var(--mc-gold)}.mc-closing h2{font:900 clamp(30px,5vw,44px)/.95 'Barlow Condensed';margin:0 0 17px;color:#e6c77e}.mc-closing h3{font:900 19px 'Barlow Condensed';margin:17px 0 5px}.mc-closing p{font-size:11px;line-height:1.9;color:#d9dce1;margin:0}.mc-final{font:900 19px 'Barlow Condensed';letter-spacing:.7px;color:#fff!important;margin-top:20px!important}
 @media(max-width:700px){.mc-page{padding:20px 0 48px}.mc-facts{grid-template-columns:1fr 1fr}.mc-fact:nth-child(2){border-right:0}.mc-fact:nth-child(-n+2){border-bottom:1px solid var(--mc-line)}.mc-two,.mc-identity{grid-template-columns:1fr}.mc-gallery{grid-template-columns:1fr 1fr}.mc-contact{grid-template-columns:1fr}.mc-heading{align-items:center}.mc-heading p{max-width:105px}.mc-panel{padding:16px}.mc-table{font-size:10px}.mc-table th,.mc-table td{padding:9px 8px}}
 @media(max-width:420px){.mc-gallery{grid-template-columns:1fr 1fr}.mc-placeholder{min-height:125px}.mc-placeholder.poster{min-height:210px}}
+
+/* Compact editorial layout refresh */
+.mc-page{padding:20px 0 42px}
+.mc-back{margin-bottom:12px}
+.mc-hero{padding:clamp(20px,3.4vw,38px);border-bottom-width:3px}
+.mc-kicker{margin-bottom:8px}
+.mc-hero .mc-tagline{margin-top:12px;line-height:1.5}
+.mc-facts .mc-fact{padding:12px 15px}
+.mc-fact small{margin-bottom:4px}
+.mc-section{padding:21px 0}
+.mc-heading{gap:10px;margin-bottom:12px}
+.mc-no{font-size:25px}
+.mc-heading h2{font-size:clamp(22px,3.3vw,31px)}
+.mc-lead{font-size:12px;line-height:1.65}
+.mc-two{gap:9px}
+.mc-panel{padding:14px 15px;border-radius:3px}
+.mc-panel h3{font-size:19px;margin-bottom:6px}
+.mc-panel p,.mc-panel li{font-size:10.5px;line-height:1.6;margin-top:5px;margin-bottom:5px}
+.mc-list{padding-left:16px}
+.mc-list li+li{margin-top:3px}
+.mc-table{font-size:10px}
+.mc-table th{padding:8px 9px;font-size:8px}
+.mc-table td{padding:7px 9px;line-height:1.4}
+.mc-identity{gap:9px}
+.mc-placeholder.poster{min-height:210px}
+.mc-placeholder.logo{min-height:125px}
+.mc-placeholder.logo img{min-height:125px;max-height:210px}
+.mc-awards{gap:8px;margin:9px 0}
+.mc-award{padding:12px}
+.mc-award strong{font-size:25px}
+.mc-money{padding:12px 15px;margin:9px 0}
+.mc-note{padding:10px 13px;margin-top:9px;line-height:1.6}
+.mc-contact{gap:7px}
+.mc-contact a{padding:10px 12px}
+.mc-gallery{gap:8px}
+.mc-closing{padding:22px}
+.mc-closing h3{margin:11px 0 4px}
+.mc-closing p{line-height:1.65}
+.mc-final{margin-top:12px!important}
+/* Break the repeated white-card rhythm with restrained editorial accents */
+.mc-page>.mc-section:nth-of-type(even){background:#faf8f4}
+.mc-page>.mc-section:nth-of-type(even) .mc-panel{background:#fffdf9}
+.mc-page>.mc-section:nth-of-type(odd) .mc-panel{border-top:2px solid #c6a45e}
+.mc-page>.mc-section:nth-of-type(4n) .mc-panel:nth-child(2){background:#f3eee5;border-color:#e5d8c1}
+.mc-page>.mc-section:nth-of-type(4n) .mc-panel:nth-child(2) h3{color:#765b2d}
+.mc-page>.mc-section:nth-of-type(5n) .mc-panel:first-child{background:#191c23;color:#fff;border-color:#191c23}
+.mc-page>.mc-section:nth-of-type(5n) .mc-panel:first-child h3{color:#e6c77e}
+.mc-page>.mc-section:nth-of-type(5n) .mc-panel:first-child p,
+.mc-page>.mc-section:nth-of-type(5n) .mc-panel:first-child li{color:#d9dce1}
+@media(max-width:700px){
+ .mc-page{padding:14px 0 30px}
+ .mc-section{padding:16px 0}
+ .mc-heading{margin-bottom:9px}
+ .mc-heading p{font-size:8px}
+ .mc-two,.mc-identity{grid-template-columns:1fr 1fr}
+ .mc-panel{padding:11px}
+ .mc-panel h3{font-size:17px}
+ .mc-panel p,.mc-panel li{font-size:10px;line-height:1.5}
+ .mc-table{min-width:0}
+ .mc-table th,.mc-table td{padding:6px 6px;font-size:9px}
+ .mc-identity .mc-placeholder.poster{min-height:145px}
+ .mc-identity .mc-placeholder.logo{min-height:110px}
+ .mc-contact{grid-template-columns:1fr 1fr}
+}
+@media(max-width:480px){
+ .mc-two{grid-template-columns:1fr 1fr}
+ .mc-two>.mc-panel:only-child{grid-column:1/-1}
+ .mc-identity{grid-template-columns:1fr 1fr}
+ .mc-contact{grid-template-columns:1fr}
+ .mc-heading h2{font-size:23px}
+ .mc-heading p{max-width:88px}
+ .mc-award{padding:10px 8px}
+ .mc-award strong{font-size:22px}
+ .mc-table-wrap{overflow-x:auto}
+ .mc-table{min-width:420px}
+}
+
 </style>
 </head>
 <body data-page="championships">
