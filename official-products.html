@@ -222,8 +222,11 @@ body[data-page="partnership"] .content-wrap{padding:24px 0 48px}.subpage-back{di
 .product-detail-box .btn{display:flex;justify-content:center;width:100%;margin-top:5px}
 .product-detail-note{font-size:9px!important;color:#858b94!important;margin:10px 0 0!important}
 @media(max-width:650px){.product-grid{grid-template-columns:1fr!important;gap:13px}.product-card{display:grid;grid-template-columns:42% 58%;align-items:stretch}.product-photo{height:auto!important;min-height:145px!important;font-size:19px;padding:10px}.product-info{padding:14px 13px}.product-info h3{font-size:20px}.product-price{font-size:22px}.product-hint{font-size:8px}.product-detail-box{padding:23px 18px 19px}}
- .product-photo{padding:0!important;overflow:hidden;background:#f7f5f1!important;display:flex!important;align-items:center;justify-content:center}.product-photo img{display:block;width:100%;height:100%;min-height:205px;max-height:260px;object-fit:contain;object-position:center;background:#f7f5f1}
-@media(max-width:650px){.product-photo img{min-height:190px;max-height:230px}}
+ .product-photo{padding:0!important;overflow:hidden;background:#f7f5f1!important;display:flex!important;align-items:center;justify-content:center;aspect-ratio:4/5;height:auto!important;min-height:0!important}
+.product-photo img{display:block;width:100%;height:100%;min-height:0!important;max-height:none!important;object-fit:contain;object-position:center;background:#f7f5f1}
+.product-detail-image{width:100%;aspect-ratio:4/5;max-height:42vh;overflow:hidden;background:#f7f5f1;margin:0 0 16px;display:flex;align-items:center;justify-content:center}
+.product-detail-image img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+@media(max-width:650px){.product-card{grid-template-columns:42% 58%}.product-photo{aspect-ratio:4/5;height:auto!important;min-height:0!important}.product-photo img{min-height:0!important;max-height:none!important}.product-detail-image{max-height:36vh}}
 </style></head><body data-page="partnership"><div id="site-header"></div><main><section class="page-hero">
  <div class="container">
   <div class="breadcrumb">BMW TEAM INDONESIA　/　PARTNERSHIP</div>
@@ -249,6 +252,7 @@ body[data-page="partnership"] .content-wrap{padding:24px 0 48px}.subpage-back{di
  <section class="product-detail-box" role="dialog" aria-modal="true" aria-labelledby="productDetailTitle">
   <button class="product-detail-close" type="button" aria-label="Tutup" id="productDetailClose">×</button>
   <span class="detail-kicker">BMW TEAM INDONESIA • OFFICIAL PRODUCTS</span>
+  <div class="product-detail-image"><img id="productDetailImage" src="official-bmw.png" alt="Foto produk resmi BMW Team Indonesia"></div>
   <h3 id="productDetailTitle"></h3><div class="product-detail-price" id="productDetailPrice"></div>
   <p id="productDetailDescription"></p>
   <div class="product-detail-facts"><span>PRE-ORDER</span><span>BERBAGAI UKURAN</span></div>
@@ -260,15 +264,16 @@ body[data-page="partnership"] .content-wrap{padding:24px 0 48px}.subpage-back{di
 (()=> {
  const modal=document.getElementById('productDetailModal');
  const title=document.getElementById('productDetailTitle');
+ const productImage=document.getElementById('productDetailImage');
  const price=document.getElementById('productDetailPrice');
  const description=document.getElementById('productDetailDescription');
  const order=document.getElementById('productDetailOrder');
  const close=document.getElementById('productDetailClose');
  const products={
-  jersey:{title:'JERSEY RESMI BMW TEAM INDONESIA',price:'Rp130.000',description:'Jersey resmi BMW TEAM INDONESIA untuk kebutuhan pertandingan maupun latihan. Tersedia dalam berbagai ukuran.',message:'Halo Pengelola BMW TEAM INDONESIA, saya ingin melanjutkan pembelian Jersey Resmi. Mohon informasi ukuran dan status PO.'},
-  pangsi:{title:'BAJU SILAT (PANGSI) BMW TEAM INDONESIA',price:'Rp325.000',description:'Baju silat (pangsi) resmi BMW TEAM INDONESIA. Tersedia dalam berbagai ukuran.',message:'Halo Pengelola BMW TEAM INDONESIA, saya ingin melanjutkan pembelian Baju Silat (Pangsi). Mohon informasi ukuran dan status PO.'}
+  jersey:{image:'official-bmw.png',title:'JERSEY RESMI BMW TEAM INDONESIA',price:'Rp130.000',description:'Jersey resmi BMW TEAM INDONESIA untuk kebutuhan pertandingan maupun latihan. Tersedia dalam berbagai ukuran.',message:'Halo Pengelola BMW TEAM INDONESIA, saya ingin melanjutkan pembelian Jersey Resmi. Mohon informasi ukuran dan status PO.'},
+  pangsi:{image:'official-bmw1.png',title:'BAJU SILAT (PANGSI) BMW TEAM INDONESIA',price:'Rp325.000',description:'Baju silat (pangsi) resmi BMW TEAM INDONESIA. Tersedia dalam berbagai ukuran.',message:'Halo Pengelola BMW TEAM INDONESIA, saya ingin melanjutkan pembelian Baju Silat (Pangsi). Mohon informasi ukuran dan status PO.'}
  };
- function openProduct(key){const p=products[key];if(!p)return;title.textContent=p.title;price.textContent=p.price;description.textContent=p.description;order.href='https://wa.me/6289664262810?text='+encodeURIComponent(p.message);modal.classList.add('is-open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';close.focus();}
+ function openProduct(key){const p=products[key];if(!p)return;productImage.src=p.image;productImage.alt='Foto '+p.title;title.textContent=p.title;price.textContent=p.price;description.textContent=p.description;order.href='https://wa.me/6289664262810?text='+encodeURIComponent(p.message);modal.classList.add('is-open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';close.focus();}
  function closeModal(){modal.classList.remove('is-open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';}
  document.querySelectorAll('.product-card[data-product]').forEach(card=>{card.addEventListener('click',()=>openProduct(card.dataset.product));card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openProduct(card.dataset.product);}});});
  close.addEventListener('click',closeModal);modal.addEventListener('click',e=>{if(e.target===modal)closeModal();});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('is-open'))closeModal();});
