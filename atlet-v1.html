@@ -166,7 +166,7 @@
    photoEl.src=photo?.getAttribute('src')||'';
    photoEl.alt=name;
    provinceEl.textContent=province;
-   document.querySelector('.v1-modal-generation').textContent=isStaff?'SUSUNAN TIM BMW TEAM INDONESIA V1':'ATLET BMW TEAM INDONESIA V1';
+   document.querySelector('.v1-modal-generation').textContent=isStaff?'STAFF BMW TEAM INDONESIA V1':'ATLET BMW TEAM INDONESIA V1';
    document.querySelector('.v1-modal-meta div:last-child small').textContent=isStaff?'JABATAN':'KELAS PERTANDINGAN';
    classEl.textContent=(isStaff?role:category).textContent.trim();
    const provinceLogo=provinceLogos[province];
