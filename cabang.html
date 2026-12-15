@@ -63,7 +63,7 @@
 .branch-modal-list{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
 .branch-modal-item{padding:14px 0;border-bottom:1px solid #eee8df;font-size:12px;font-weight:900;letter-spacing:.45px}
 .branch-modal-empty{padding:18px 0;color:#737b87;font-size:12px;line-height:1.7}
-.branch-modal-social{margin-top:18px;padding-top:16px;border-top:1px solid #eee8df}.branch-modal-social-label{display:block;margin-bottom:9px;font-size:9px;font-weight:900;letter-spacing:1.3px;color:#777e89}.branch-modal-instagram{display:inline-flex;align-items:center;gap:9px;color:#c13584;text-decoration:none;font-size:12px;font-weight:900}.branch-modal-instagram:hover{text-decoration:underline}.branch-modal-instagram svg{width:17px;height:17px;flex:0 0 17px}.branch-modal-item{display:flex;flex-direction:column;gap:6px}.branch-modal-item-name{font-size:12px;font-weight:900;letter-spacing:.45px}.branch-modal-item-account{font-size:10px;font-weight:800;color:#777e89}.branch-modal-item-account a{color:#c13584;text-decoration:none}.branch-modal-item-account a:hover{text-decoration:underline}
+.branch-modal-social{margin-top:12px;padding-top:11px;border-top:1px solid #eee8df}.branch-modal-social-label{display:block;margin-bottom:6px;font-size:9px;font-weight:900;letter-spacing:1.3px;color:#777e89}.branch-modal-instagram{display:inline-flex;align-items:center;gap:7px;color:#c13584;text-decoration:none;font-size:12px;font-weight:900}.branch-modal-instagram:hover{text-decoration:underline}.branch-modal-instagram svg{width:17px;height:17px;flex:0 0 17px}.branch-modal-item{display:flex;flex-direction:column;gap:2px;padding:9px 0;border-bottom:1px solid #eee8df}.branch-modal-item-name{font-size:12px;font-weight:900;letter-spacing:.45px}.branch-modal-item-account{font-size:10px;font-weight:800;color:#777e89}.branch-modal-item-account a{color:#c13584;text-decoration:none}.branch-modal-item-account a:hover{text-decoration:underline}
 @media(max-width:520px){.branch-modal{padding:14px}.branch-modal-panel{padding:21px}.branch-modal-logo{width:66px;height:66px;flex-basis:66px}.branch-modal-list{grid-template-columns:1fr 1fr}}
 </style></head><body data-page="branches"><div id="site-header"></div><main><section class="page-hero"><div class="container"><div class="breadcrumb">BMW TEAM INDONESIA　/　CABANG</div><p class="eyebrow light">JARINGAN BMW TEAM INDONESIA</p><h1>CABANG BMW TEAM INDONESIA</h1><p>Lima wilayah induk cabang BMW TEAM INDONESIA. Setiap wilayah dapat memiliki subcabang yang akan ditampilkan di dalamnya.</p></div></section><section class="content-wrap"><div class="container"><div class="branch-intro"><div class="branch-stat"><b>05</b><span>WILAYAH INDUK CABANG</span></div><div class="branch-stat"><b>INDONESIA</b><span>JARINGAN NASIONAL</span></div><div class="branch-stat"><b>BERKEMBANG</b><span>STRUKTUR CABANG BERTINGKAT</span></div></div><div class="branch-section"><div class="section-heading"><div><p class="eyebrow">JARINGAN ORGANISASI</p><h2>TERHUBUNG DALAM<br><em>SEMANGAT PRESTASI.</em></h2></div><p>BMW TEAM INDONESIA hadir melalui jaringan cabang di berbagai wilayah Indonesia.</p></div><div class="branch-grid">
 <article class="branch-card" data-index="01"><div class="branch-card-top"><span class="branch-number">CABANG 01</span><span class="branch-status">INDUK WILAYAH</span></div><div class="branch-card-main"><h2>JAWA<br>BARAT</h2><div class="branch-card-watermark" aria-hidden="true"><img src="jawa-barat.png" alt=""></div></div><div class="branch-subbranches"><span>CIMAHI</span><span>SUBANG</span><span>PURWAKARTA</span><span>MAJALENGKA</span></div><div class="branch-card-foot"><i></i> WILAYAH CABANG</div></article>
@@ -100,7 +100,12 @@
   '05':{account:'@bmwteam.sulsel',url:'https://www.instagram.com/bmwteam.sulsel/',subs:{}}
  };
  function makeInstagramLink(username,url){
-  const link=document.createElement('a');link.href=url||('https://www.instagram.com/'+username.replace(/^@/, '')+'/');link.target='_blank';link.rel='noopener noreferrer';link.textContent=username;return link;
+  const link=document.createElement('a');link.className='branch-modal-instagram';link.href=url||('https://www.instagram.com/'+username.replace(/^@/, '')+'/');link.target='_blank';link.rel='noopener noreferrer';
+  const ns='http://www.w3.org/2000/svg';const svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('fill','none');svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','1.8');svg.setAttribute('stroke-linecap','round');svg.setAttribute('stroke-linejoin','round');
+  const rect=document.createElementNS(ns,'rect');rect.setAttribute('x','3');rect.setAttribute('y','3');rect.setAttribute('width','18');rect.setAttribute('height','18');rect.setAttribute('rx','5');
+  const circle=document.createElementNS(ns,'circle');circle.setAttribute('cx','12');circle.setAttribute('cy','12');circle.setAttribute('r','4');
+  const dot=document.createElementNS(ns,'circle');dot.setAttribute('cx','17.5');dot.setAttribute('cy','6.5');dot.setAttribute('r','0.8');dot.setAttribute('fill','currentColor');
+  svg.append(rect,circle,dot);link.append(svg,document.createTextNode(username));return link;
  }
  function openPanel(card){
   previous=card;
@@ -111,22 +116,18 @@
   else{logo.removeAttribute('src');logo.alt='';logo.hidden=true;}
   list.replaceChildren();social.replaceChildren();
   const data=instagramData[card.dataset.index]||{account:null,subs:{}};
-  const label=document.createElement('span');label.className='branch-modal-social-label';label.textContent='INSTAGRAM RESMI CABANG';
-  social.appendChild(label);
-  if(data.account){social.appendChild(makeInstagramLink(data.account,data.url));}
-  else{const status=document.createElement('span');status.className='branch-modal-item-account';status.textContent='BELUM ADA';social.appendChild(status);}
-  social.hidden=false;
+  if(data.account){const label=document.createElement('span');label.className='branch-modal-social-label';label.textContent='INSTAGRAM RESMI CABANG';social.append(label,makeInstagramLink(data.account,data.url));social.hidden=false;}
+  else{social.hidden=true;}
   const names=Array.from(card.querySelectorAll('.branch-subbranches span')).map(el=>el.textContent.trim()).filter(Boolean);
   if(names.length){names.forEach(name=>{
    const item=document.createElement('div');item.className='branch-modal-item';
    const nameEl=document.createElement('span');nameEl.className='branch-modal-item-name';nameEl.textContent=name;
-   const accountEl=document.createElement('span');accountEl.className='branch-modal-item-account';
    const account=data.subs[name];
-   if(account)accountEl.appendChild(makeInstagramLink(account));
-   else accountEl.textContent='BELUM ADA';
-   item.append(nameEl,accountEl);list.appendChild(item);
+   item.appendChild(nameEl);
+   if(account){const accountEl=document.createElement('span');accountEl.className='branch-modal-item-account';accountEl.appendChild(makeInstagramLink(account));item.appendChild(accountEl);}
+   list.appendChild(item);
   });}
-  else{const empty=document.createElement('p');empty.className='branch-modal-empty';empty.textContent='BELUM ADA SUBCABANG';list.appendChild(empty);}
+  
   modal.hidden=false;modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';close.focus();
  }
  function closePanel(){modal.hidden=true;modal.setAttribute('aria-hidden','true');document.body.style.overflow='';if(previous)previous.focus();}
