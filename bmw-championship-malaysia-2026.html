@@ -254,6 +254,26 @@
  .mc-athlete-pass-table th,.mc-athlete-pass-table td{padding-left:5px;padding-right:5px}
 }
 
+
+/* Pastikan label NO. tidak terpotong menjadi beberapa baris */
+.mc-athlete-pass-table th:first-child,
+.mc-athlete-pass-table td:first-child{
+  width:12%!important;
+  min-width:42px;
+  white-space:nowrap!important;
+  word-break:keep-all!important;
+  overflow-wrap:normal!important;
+  text-align:center;
+}
+.mc-athlete-pass-table th:nth-child(2),
+.mc-athlete-pass-table td:nth-child(2){width:38%!important}
+@media(max-width:700px){
+  .mc-athlete-pass-table th:first-child,
+  .mc-athlete-pass-table td:first-child{width:12%!important;min-width:42px;white-space:nowrap!important}
+  .mc-athlete-pass-table th:nth-child(2),
+  .mc-athlete-pass-table td:nth-child(2){width:38%!important}
+}
+
 </style>
 </head>
 <body data-page="championships">
