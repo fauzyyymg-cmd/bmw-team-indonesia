@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=bmw-championship-malaysia-compact-20261215-v4">
+<link rel="stylesheet" href="assets/css/style.css?v=bmw-championship-malaysia-no-horizontal-20261215-v5">
 <title>BMW CHAMPIONSHIP 1 ROAD TO MALAYSIA 2026 | BMW TEAM INDONESIA</title>
 <style>
 :root{--mc-red:#b5122a;--mc-ink:#171a20;--mc-gold:#c6a45e;--mc-muted:#69707c;--mc-line:#e8e2d9}
@@ -115,6 +115,24 @@
  .mc-award strong{font-size:22px}
  .mc-table-wrap{overflow-x:auto}
  .mc-table{min-width:420px}
+}
+
+
+/* Mobile: prevent horizontal scrolling; fit all content to viewport */
+@media(max-width:700px){
+ .mc-page,.mc-page .container{max-width:100%;min-width:0}
+ .mc-table-wrap{width:100%;max-width:100%;overflow-x:hidden}
+ .mc-table{width:100%;min-width:0!important;table-layout:fixed}
+ .mc-table th,.mc-table td{white-space:normal;overflow-wrap:anywhere;word-break:break-word}
+}
+@media(max-width:480px){
+ .mc-table{min-width:0!important;font-size:8px}
+ .mc-table th,.mc-table td{padding:6px 3px;font-size:8px;line-height:1.3}
+ .mc-two{grid-template-columns:1fr}
+ .mc-two>.mc-panel{min-width:0}
+ .mc-identity{grid-template-columns:1fr 1fr}
+ .mc-awards{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .mc-contact{grid-template-columns:1fr}
 }
 
 </style>
