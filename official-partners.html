@@ -206,11 +206,21 @@ body[data-page="partnership"] .content-wrap{padding:24px 0 48px}.subpage-back{di
 </section>
 <section class="content-wrap"><div class="container"><a class="subpage-back" href="partnership.html">← KEMBALI KE PARTNERSHIP</a><p class="eyebrow">NETWORK & COLLABORATION</p><h2 class="subpage-title">OUR OFFICIAL PARTNERS</h2><section class="part-section" id="official-partners">
   <style>
-  .official-partner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}
-  .official-partner-card{background:#fff;border:1px solid #e8e1d8;border-top:4px solid #b5122a;display:grid;grid-template-columns:145px 1fr;gap:20px;padding:22px;align-items:center;box-shadow:0 10px 26px rgba(20,15,20,.05)}
+  .official-partner-marquee{position:relative;overflow:hidden;margin:20px 0 25px;padding:13px 0;background:#171a20;border-top:2px solid #c6a45e;border-bottom:2px solid #b5122a}
+  .official-partner-marquee:before,.official-partner-marquee:after{content:"";position:absolute;top:0;bottom:0;width:34px;z-index:2;pointer-events:none}
+  .official-partner-marquee:before{left:0;background:linear-gradient(90deg,#171a20,transparent)}
+  .official-partner-marquee:after{right:0;background:linear-gradient(270deg,#171a20,transparent)}
+  .official-partner-track{display:flex;width:max-content;animation:officialPartnerMove 24s linear infinite}
+  .official-partner-marquee:hover .official-partner-track{animation-play-state:paused}
+  .official-partner-set{display:flex;align-items:center;gap:18px;padding-right:18px}
+  .official-partner-marquee-item{width:220px;height:104px;flex:none;display:flex;align-items:center;justify-content:center;padding:12px 22px;background:#fff;border:1px solid rgba(198,164,94,.65)}
+  .official-partner-marquee-item img{display:block;width:100%;height:100%;max-width:176px;max-height:78px;object-fit:contain;object-position:center}
+  @keyframes officialPartnerMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .official-partner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px;align-items:stretch}
+  .official-partner-card{background:#fff;border:1px solid #e8e1d8;border-top:4px solid #b5122a;display:grid;grid-template-columns:160px minmax(0,1fr);gap:20px;padding:22px;align-items:start;box-shadow:0 10px 26px rgba(20,15,20,.05);min-width:0}
   .official-partner-card:nth-child(2){border-top-color:#c6a45e}
-  .official-partner-logo{height:142px;display:grid;place-items:center;background:#f7f5f1;padding:14px}
-  .official-partner-logo img{display:block;width:100%;height:100%;object-fit:contain}
+  .official-partner-logo{width:160px;height:150px;display:flex;align-items:center;justify-content:center;background:#fff;padding:12px;border:1px solid #eee8df;overflow:hidden}
+  .official-partner-logo img{display:block;width:100%;height:100%;max-width:136px;max-height:124px;object-fit:contain;object-position:center}
   .official-partner-card h3{font:900 29px/1 'Barlow Condensed';margin:0 0 7px;color:#171a20}
   .official-partner-card .partner-field{font-size:10px;font-weight:900;letter-spacing:.8px;color:#b5122a;text-transform:uppercase;margin:0 0 12px}
   .official-partner-card p{font-size:11px;line-height:1.75;color:#626975;margin:0 0 9px}
@@ -218,10 +228,23 @@ body[data-page="partnership"] .content-wrap{padding:24px 0 48px}.subpage-back{di
   .official-partner-links{display:flex;flex-wrap:wrap;gap:8px}
   .official-partner-links a{font-size:9px;font-weight:900;color:#a10e29;text-decoration:none;border-bottom:1px solid #c6a45e;padding:5px 0}
   .official-partner-status{display:inline-block;margin-top:12px;font-size:8px;letter-spacing:1px;font-weight:900;color:#286348;background:#eaf3ed;padding:6px 9px}
-  @media(max-width:700px){.official-partner-grid{grid-template-columns:1fr;gap:12px}.official-partner-card{grid-template-columns:100px 1fr;gap:13px;padding:15px}.official-partner-logo{height:105px;padding:9px}.official-partner-card h3{font-size:25px}}
-  @media(max-width:390px){.official-partner-card{grid-template-columns:1fr}.official-partner-logo{height:125px}}
+  @media(max-width:760px){.official-partner-grid{grid-template-columns:1fr;gap:13px}.official-partner-card{grid-template-columns:124px minmax(0,1fr);gap:15px;padding:16px}.official-partner-logo{width:124px;height:124px;padding:9px}.official-partner-logo img{max-width:106px;max-height:106px}.official-partner-card h3{font-size:26px}}
+  @media(max-width:420px){.official-partner-card{grid-template-columns:1fr}.official-partner-logo{width:100%;height:142px}.official-partner-logo img{max-width:190px;max-height:118px}.official-partner-marquee-item{width:180px;height:90px}.official-partner-set{gap:12px;padding-right:12px}}
+  @media(prefers-reduced-motion:reduce){.official-partner-track{animation:none}}
   </style>
   <div class="part-heading"><div><p class="eyebrow">NETWORK & COLLABORATION</p><h2>OUR OFFICIAL <em>PARTNERS</em></h2></div><p>Mitra resmi yang mendukung kebutuhan perlengkapan dan pengembangan aktivitas BMW TEAM INDONESIA.</p></div>
+  <div class="official-partner-marquee" aria-label="Logo Official Partners BMW Team Indonesia">
+    <div class="official-partner-track">
+      <div class="official-partner-set">
+        <div class="official-partner-marquee-item"><img src="3-BOY-LOGO.png" alt="3 BOY"></div>
+        <div class="official-partner-marquee-item"><img src="BMW-SPORTWEAR-LOGO.png" alt="BMW SPORTWEAR"></div>
+      </div>
+      <div class="official-partner-set" aria-hidden="true">
+        <div class="official-partner-marquee-item"><img src="3-BOY-LOGO.png" alt=""></div>
+        <div class="official-partner-marquee-item"><img src="BMW-SPORTWEAR-LOGO.png" alt=""></div>
+      </div>
+    </div>
+  </div>
   <div class="official-partner-grid">
     <article class="official-partner-card">
       <div class="official-partner-logo"><img src="3-BOY-LOGO.png" alt="Logo 3 BOY" loading="lazy"></div>
