@@ -126,6 +126,69 @@
       background-repeat:no-repeat;
       opacity:.32;
     }
+
+    /* Final refinement: logo diturunkan agar bentuknya terbaca utuh; konektor cabang dibuat satu jalur */
+    body[data-page="team"] .branch-tree-root:before{
+      background-position:right -20px bottom -24px;
+      background-size:auto 132%;
+      opacity:.27;
+    }
+    body[data-page="team"] .branch-tree-root:after{
+      height:42px;
+      border-left:4px solid #a87922;
+      z-index:3;
+    }
+    body[data-page="team"] .branch-tree-grid{
+      grid-template-columns:repeat(5,minmax(0,1fr));
+      gap:24px 12px;
+      padding-top:18px;
+    }
+    body[data-page="team"] .branch-tree-grid:before{
+      top:0;
+      left:10%;
+      right:10%;
+      border-top:4px solid #a87922;
+      z-index:1;
+    }
+    body[data-page="team"] .branch-tree-card,
+    body[data-page="team"] .branch-tree-card:nth-child(4),
+    body[data-page="team"] .branch-tree-card:nth-child(5){
+      grid-column:auto;
+    }
+    body[data-page="team"] .branch-tree-card:before{
+      height:20px;
+      border-left:4px solid #a87922;
+      z-index:2;
+    }
+    @media(max-width:760px){
+      body[data-page="team"] .branch-tree-grid{
+        grid-template-columns:1fr;
+        gap:22px;
+        padding:0 0 0 26px;
+      }
+      body[data-page="team"] .branch-tree-grid:before{
+        top:0;
+        bottom:0;
+        left:9px;
+        right:auto;
+        border-top:0;
+        border-left:4px solid #a87922;
+      }
+      body[data-page="team"] .branch-tree-card,
+      body[data-page="team"] .branch-tree-card:nth-child(4),
+      body[data-page="team"] .branch-tree-card:nth-child(5){
+        grid-column:1;
+      }
+      body[data-page="team"] .branch-tree-card:before{
+        left:-17px;
+        bottom:auto;
+        top:24px;
+        width:17px;
+        height:0;
+        border-left:0;
+        border-top:4px solid #a87922;
+      }
+    }
   </style>
 </head>
 <body data-page="team">
