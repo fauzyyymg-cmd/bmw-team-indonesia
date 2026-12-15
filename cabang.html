@@ -63,6 +63,7 @@
 .branch-modal-list{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
 .branch-modal-item{padding:14px 0;border-bottom:1px solid #eee8df;font-size:12px;font-weight:900;letter-spacing:.45px}
 .branch-modal-empty{padding:18px 0;color:#737b87;font-size:12px;line-height:1.7}
+.branch-modal-social{margin-top:18px;padding-top:16px;border-top:1px solid #eee8df}.branch-modal-social-label{display:block;margin-bottom:9px;font-size:9px;font-weight:900;letter-spacing:1.3px;color:#777e89}.branch-modal-instagram{display:inline-flex;align-items:center;gap:9px;color:#c13584;text-decoration:none;font-size:12px;font-weight:900}.branch-modal-instagram:hover{text-decoration:underline}.branch-modal-instagram svg{width:17px;height:17px;flex:0 0 17px}
 @media(max-width:520px){.branch-modal{padding:14px}.branch-modal-panel{padding:21px}.branch-modal-logo{width:66px;height:66px;flex-basis:66px}.branch-modal-list{grid-template-columns:1fr 1fr}}
 </style></head><body data-page="branches"><div id="site-header"></div><main><section class="page-hero"><div class="container"><div class="breadcrumb">BMW TEAM INDONESIA　/　CABANG</div><p class="eyebrow light">JARINGAN BMW TEAM INDONESIA</p><h1>CABANG BMW TEAM INDONESIA</h1><p>Lima wilayah induk cabang BMW TEAM INDONESIA. Setiap wilayah dapat memiliki subcabang yang akan ditampilkan di dalamnya.</p></div></section><section class="content-wrap"><div class="container"><div class="branch-intro"><div class="branch-stat"><b>05</b><span>WILAYAH INDUK CABANG</span></div><div class="branch-stat"><b>INDONESIA</b><span>JARINGAN NASIONAL</span></div><div class="branch-stat"><b>BERKEMBANG</b><span>STRUKTUR CABANG BERTINGKAT</span></div></div><div class="branch-section"><div class="section-heading"><div><p class="eyebrow">JARINGAN ORGANISASI</p><h2>TERHUBUNG DALAM<br><em>SEMANGAT PRESTASI.</em></h2></div><p>BMW TEAM INDONESIA hadir melalui jaringan cabang di berbagai wilayah Indonesia.</p></div><div class="branch-grid">
 <article class="branch-card" data-index="01"><div class="branch-card-top"><span class="branch-number">CABANG 01</span><span class="branch-status">INDUK WILAYAH</span></div><div class="branch-card-main"><h2>JAWA<br>BARAT</h2><div class="branch-card-watermark" aria-hidden="true"><img src="jawa-barat.png" alt=""></div></div><div class="branch-subbranches"><span>CIMAHI</span><span>SUBANG</span><span>PURWAKARTA</span></div><div class="branch-card-foot"><i></i> WILAYAH CABANG</div></article>
@@ -76,7 +77,7 @@
   <div class="section-heading map-heading"><div><p class="eyebrow">JANGKAUAN ORGANISASI</p><h2>JEJAK CABANG<br><em>DI NUSANTARA.</em></h2></div><p>Peta menunjukkan wilayah induk cabang. Subcabang akan ditampilkan di bawah wilayah induknya setelah datanya ditambahkan.</p></div>
   <div class="map-shell"><div class="map-shell-head"><strong>BMW TEAM INDONESIA <span style="color:var(--red)">/ NETWORK MAP</span></strong><span>INDONESIA • SEBARAN SEMENTARA</span></div><div id="branchMap" class="branch-map" role="application" aria-label="Peta persebaran sementara cabang BMW Team Indonesia"></div><div class="map-shell-foot"><span>Titik penanda menunjukkan perkiraan pusat wilayah dan dapat berubah setelah lokasi resmi dikonfirmasi.</span><span class="map-legend"><i class="map-dot"></i> CABANG SEMENTARA</span></div></div>
 </div>
-</div></section></main><div class="branch-modal" id="branchModal" hidden aria-hidden="true"><section class="branch-modal-panel" role="dialog" aria-modal="true" aria-labelledby="branchModalTitle"><button class="branch-modal-close" id="branchModalClose" type="button" aria-label="Tutup">&times;</button><div class="branch-modal-head"><div><p class="branch-modal-kicker">DAFTAR SUBCABANG</p><h2 class="branch-modal-title" id="branchModalTitle"></h2></div><img class="branch-modal-logo" id="branchModalLogo" alt="" hidden></div><div class="branch-modal-divider"></div><div class="branch-modal-list" id="branchModalList"></div></section></div><div id="site-footer"></div>
+</div></section></main><div class="branch-modal" id="branchModal" hidden aria-hidden="true"><section class="branch-modal-panel" role="dialog" aria-modal="true" aria-labelledby="branchModalTitle"><button class="branch-modal-close" id="branchModalClose" type="button" aria-label="Tutup">&times;</button><div class="branch-modal-head"><div><p class="branch-modal-kicker">DAFTAR SUBCABANG</p><h2 class="branch-modal-title" id="branchModalTitle"></h2></div><img class="branch-modal-logo" id="branchModalLogo" alt="" hidden></div><div class="branch-modal-divider"></div><div class="branch-modal-list" id="branchModalList"></div><div class="branch-modal-social" id="branchModalSocial" hidden></div></section></div><div id="site-footer"></div>
 <script>
 (function(){
  const modal=document.getElementById('branchModal');
@@ -84,6 +85,7 @@
  const title=document.getElementById('branchModalTitle');
  const logo=document.getElementById('branchModalLogo');
  const list=document.getElementById('branchModalList');
+ const social=document.getElementById('branchModalSocial');
  const close=document.getElementById('branchModalClose');
  let previous=null;
  function openPanel(card){
@@ -94,6 +96,13 @@
   if(image&&image.getAttribute('src')){logo.src=image.getAttribute('src');logo.alt='Logo '+title.textContent;logo.hidden=false;}
   else{logo.removeAttribute('src');logo.alt='';logo.hidden=true;}
   list.replaceChildren();
+  social.replaceChildren();social.hidden=true;
+  if(card.dataset.index==='01'){
+   const label=document.createElement('span');label.className='branch-modal-social-label';label.textContent='INSTAGRAM RESMI CABANG';
+   const link=document.createElement('a');link.className='branch-modal-instagram';link.href='https://www.instagram.com/official.bmwteamindonesia/';link.target='_blank';link.rel='noopener noreferrer';link.setAttribute('aria-label','Instagram resmi Cabang Jawa Barat');
+   link.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"></circle></svg><span>@official.bmwteamindonesia</span>';
+   social.append(label,link);social.hidden=false;
+  }
   const names=Array.from(card.querySelectorAll('.branch-subbranches span')).map(el=>el.textContent.trim()).filter(Boolean);
   if(names.length){names.forEach(name=>{const item=document.createElement('div');item.className='branch-modal-item';item.textContent=name;list.appendChild(item);});}
   else{const empty=document.createElement('p');empty.className='branch-modal-empty';empty.textContent='BELUM ADA SUBCABANG';list.appendChild(empty);}
